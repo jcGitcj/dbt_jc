@@ -1,0 +1,1994 @@
+Nombre,Servicios,Genero,Fecha Nacimiento,Localidad,Fecha factura,Importe factura,Satisfacción,IdComercial
+Cliente 1,Móvil,Masculino,24/12/1969,Madrid,feb-20,"  93,84 € ",10,7
+Cliente 10,Voz IP,Femenino,26/6/1989,Baleares,feb-20,"  80,00 € ",4,4
+Cliente 100,ADSL,Masculino,23/9/1989,Madrid,feb-20,"  50,96 € ",7,9
+Cliente 1003,Móvil,Masculino,28/1/1963,Castilla La Mancha,feb-20,"  36,36 € ",10,5
+Cliente 1004,Móvil,Femenino,13/3/1972,Santander,feb-20,"  37,00 € ",4,7
+Cliente 1005,Móvil + Fijo,Masculino,18/11/1972,Asturias,feb-20,"  54,08 € ",8,3
+Cliente 1006,Fibra,Femenino,21/6/1953,Barcelona,feb-20,"  92,00 € ",3,5
+Cliente 1007,Fibra,Masculino,19/2/1957,Valencia,feb-20,"  87,87 € ",10,3
+,,,,,,,,
+Cliente 1008,ADSL,Masculino,19/12/1983,Madrid,feb-20,"  55,00 € ",4,8
+Cliente 1009,Móvil + Fijo,Femenino,27/9/1951,Barcelona,feb-20,"  50,00 € ",2,1
+Cliente 101,Móvil + Fijo,Femenino,3/6/1952,Barcelona,feb-20,"  52,00 € ",2,2
+Cliente 1010,ADSL,Femenino,29/11/1953,Barcelona,feb-20,"  69,30 € ",6,4
+Cliente 1014,Fibra,Masculino,31/12/1962,Andalucía,feb-20,"  87,00 € ",1,7
+Cliente 1015,Fibra,Femenino,22/8/1977,Baleares,feb-20,"  83,00 € ",2,6
+,,,,,,,,
+Cliente 1016,Móvil,Masculino,2/10/1984,Barcelona,feb-20,"  42,23 € ",8,8
+Cliente 1017,Móvil + Fijo,Masculino,28/5/1992,Castilla y León,feb-20,"  53,00 € ",3,7
+Cliente 1018,Móvil,Femenino,9/9/1950,Valencia,feb-20,"  31,20 € ",9,2
+Cliente 1019,ADSL,Masculino,4/5/1978,Baleares,feb-20,"  40,00 € ",1,4
+Cliente 102,Fibra,Masculino,10/1/1984,Madrid,feb-20,"  92,82 € ",7,3
+Cliente 1020,Móvil + Fijo,Femenino,16/1/1971,Andalucía,feb-20,"  56,00 € ",1,9
+Cliente 1021,Móvil + Fijo,Masculino,18/5/1975,Castilla La Mancha,feb-20,"  60,77 € ",5,5
+Cliente 1022,ADSL,Femenino,13/8/1990,Barcelona,feb-20,"  41,60 € ",9,2
+Cliente 1023,Móvil,Masculino,14/2/1960,Castilla y León,feb-20,"  27,81 € ",6,6
+Cliente 1024,Móvil + Fijo,Masculino,11/4/1968,Madrid,feb-20,"  56,00 € ",0,8
+Cliente 1025,ADSL,Masculino,13/5/1960,Bilbao,feb-20,"  42,00 € ",3,9
+Cliente 1026,ADSL,Masculino,30/12/1955,Castilla La Mancha,feb-20,"  64,00 € ",0,8
+Cliente 1027,ADSL,Femenino,20/11/1989,Barcelona,feb-20,"  57,75 € ",10,2
+Cliente 1030,Móvil,Masculino,22/3/1991,Santander,feb-20,"  33,00 € ",3,7
+,,,,,,,,
+Cliente 1031,Móvil,Femenino,10/2/1980,Madrid,feb-20,"  22,44 € ",6,2
+Cliente 1032,Móvil,Masculino,6/11/1961,Barcelona,feb-20,"  38,76 € ",10,1
+Cliente 1033,Voz IP,Masculino,12/6/1984,Baleares,feb-20,"  9,00 € ",1,7
+Cliente 1034,ADSL,Masculino,8/11/1987,Andalucía,feb-20,"  55,00 € ",4,1
+,,,,,,,,
+Cliente 1035,Móvil + Fijo,Femenino,13/11/1976,Madrid,feb-20,"  58,58 € ",8,2
+Cliente 1036,Móvil,Femenino,16/4/1967,Barcelona,feb-20,"  28,00 € ",2,6
+Cliente 1037,ADSL,Masculino,20/5/1991,Galicia,feb-20,"  61,00 € ",0,2
+Cliente 1038,Voz IP,Masculino,9/2/1952,Barcelona,feb-20,"  19,00 € ",4,8
+Cliente 1039,Móvil,Masculino,22/12/1961,Madrid,feb-20,"  55,08 € ",9,3
+Cliente 104,Móvil,Masculino,1/11/1953,Baleares,feb-20,"  43,00 € ",0,5
+Cliente 1040,Móvil,Masculino,29/5/1978,Castilla La Mancha,feb-20,"  27,81 € ",5,8
+Cliente 1041,Móvil + Fijo,Masculino,29/6/1971,Barcelona,feb-20,"  52,00 € ",1,7
+Cliente 1042,Móvil,Femenino,28/6/1957,Santander,feb-20,"  59,85 € ",5,7
+Cliente 1043,Móvil,Femenino,28/10/1973,Barcelona,feb-20,"  59,59 € ",8,3
+Cliente 1044,Móvil,Masculino,15/10/1955,Andalucía,feb-20,"  29,40 € ",5,4
+Cliente 1045,Móvil + Fijo,Masculino,6/4/1981,Barcelona,feb-20,"  55,00 € ",0,7
+Cliente 1046,Móvil,Masculino,16/4/1956,Galicia,feb-20,"  48,00 € ",2,8
+Cliente 1047,Móvil,Femenino,19/11/1974,Valencia,feb-20,"  42,00 € ",1,7
+,,,,,,,,
+Cliente 1048,Móvil,Femenino,30/8/1967,Madrid,feb-20,"  27,00 € ",1,8
+Cliente 1049,Móvil,Masculino,27/1/1954,Madrid,feb-20,"  56,56 € ",10,3
+Cliente 105,Móvil + Fijo,Femenino,4/8/1978,Barcelona,feb-20,"  52,53 € ",7,5
+,,,,,,,,
+Cliente 1050,Móvil + Fijo,Masculino,4/1/1962,Galicia,feb-20,"  58,00 € ",3,5
+Cliente 1051,Móvil + Fijo,Femenino,1/4/1951,Andalucía,feb-20,"  60,00 € ",0,9
+Cliente 1052,Móvil,Femenino,29/8/1977,Baleares,feb-20,"  49,00 € ",1,8
+Cliente 1056,ADSL,Femenino,31/1/1981,Andalucía,feb-20,"  61,95 € ",10,7
+Cliente 1057,Móvil + Fijo,Femenino,4/9/1956,Barcelona,feb-20,"  56,00 € ",4,5
+Cliente 1058,ADSL,Femenino,26/4/1957,Madrid,feb-20,"  45,00 € ",4,9
+Cliente 1059,ADSL,Masculino,19/2/1968,Bilbao,feb-20,"  48,96 € ",9,4
+Cliente 106,Móvil,Masculino,26/11/1956,Galicia,feb-20,"  27,04 € ",7,9
+Cliente 1060,Móvil,Femenino,30/11/1951,Barcelona,feb-20,"  23,00 € ",4,1
+Cliente 1061,Móvil,Masculino,4/9/1958,Madrid,feb-20,"  46,46 € ",7,5
+Cliente 1062,Móvil + Fijo,Femenino,10/6/1962,Galicia,feb-20,"  60,00 € ",2,7
+Cliente 1063,Móvil,Masculino,20/4/1981,Barcelona,feb-20,"  47,00 € ",3,9
+Cliente 1064,Móvil + Fijo,Masculino,22/10/1986,Valencia,feb-20,"  53,04 € ",6,8
+Cliente 1065,Móvil,Femenino,7/4/1957,Baleares,feb-20,"  43,05 € ",9,4
+Cliente 1066,Móvil,Femenino,9/5/1962,Andalucía,feb-20,"  27,81 € ",5,8
+Cliente 1067,Móvil + Fijo,Masculino,17/1/1966,Galicia,feb-20,"  62,40 € ",10,9
+Cliente 1068,Móvil + Fijo,Femenino,15/9/1956,Bilbao,feb-20,"  58,24 € ",7,1
+Cliente 1069,Móvil + Fijo,Masculino,14/11/1967,Madrid,feb-20,"  56,00 € ",1,3
+Cliente 107,Móvil,Masculino,22/9/1989,Valencia,feb-20,"  26,78 € ",5,4
+Cliente 1070,Voz IP,Masculino,29/11/1968,Castilla La Mancha,feb-20,"  67,00 € ",3,2
+Cliente 1071,Móvil,Masculino,7/8/1977,Madrid,feb-20,"  47,38 € ",10,2
+Cliente 1072,Móvil + Fijo,Femenino,4/10/1976,Galicia,feb-20,"  54,54 € ",5,8
+Cliente 1073,Móvil + Fijo,Femenino,28/7/1994,Andalucía,feb-20,"  58,71 € ",10,8
+Cliente 1074,Móvil + Fijo,Femenino,19/11/1972,Baleares,feb-20,"  54,00 € ",3,9
+Cliente 1075,Fibra,Masculino,18/6/1990,Barcelona,feb-20,"  76,00 € ",3,9
+Cliente 1079,Móvil,Femenino,5/2/1994,Bilbao,feb-20,"  25,50 € ",10,2
+Cliente 108,ADSL,Femenino,16/2/1992,Valencia,feb-20,"  62,00 € ",3,4
+Cliente 1080,Móvil,Masculino,27/4/1960,Valencia,feb-20,"  52,50 € ",10,3
+Cliente 1081,Móvil + Fijo,Masculino,17/11/1983,Castilla La Mancha,feb-20,"  58,00 € ",1,3
+Cliente 1082,Móvil,Masculino,2/8/1957,Bilbao,feb-20,"  26,25 € ",9,8
+Cliente 1083,Móvil,Masculino,3/1/1974,Castilla y León,feb-20,"  22,88 € ",6,7
+Cliente 1084,Móvil + Fijo,Femenino,3/11/1962,Castilla La Mancha,feb-20,"  55,65 € ",8,6
+Cliente 1085,Móvil,Femenino,29/7/1986,Madrid,feb-20,"  42,00 € ",2,8
+Cliente 1086,ADSL,Femenino,27/9/1953,Bilbao,feb-20,"  49,35 € ",5,2
+Cliente 1087,Móvil + Fijo,Masculino,8/6/1950,Castilla La Mancha,feb-20,"  53,00 € ",3,8
+Cliente 1088,Móvil + Fijo,Masculino,7/3/1970,Baleares,feb-20,"  58,71 € ",8,9
+Cliente 1089,Móvil,Masculino,25/12/1962,Madrid,feb-20,"  22,05 € ",9,3
+Cliente 109,ADSL,Masculino,25/1/1988,Madrid,feb-20,"  46,92 € ",8,7
+Cliente 1090,ADSL,Masculino,9/2/1991,Castilla La Mancha,feb-20,"  69,30 € ",6,1
+Cliente 1091,Fibra,Femenino,27/2/1972,Castilla y León,feb-20,"  96,00 € ",4,8
+Cliente 1092,Móvil + Fijo,Masculino,27/8/1994,Galicia,feb-20,"  53,00 € ",1,6
+Cliente 1093,Móvil,Femenino,19/8/1966,Asturias,feb-20,"  34,34 € ",7,7
+Cliente 1094,ADSL,Masculino,22/8/1971,Andalucía,feb-20,"  62,62 € ",10,5
+Cliente 1095,ADSL,Masculino,5/12/1957,Baleares,feb-20,"  49,35 € ",9,9
+Cliente 1096,Móvil + Fijo,Femenino,2/2/1982,Madrid,feb-20,"  58,80 € ",10,6
+Cliente 1097,Móvil,Femenino,8/3/1991,Castilla La Mancha,feb-20,"  20,00 € ",2,4
+Cliente 1098,Móvil + Fijo,Femenino,16/8/1962,Bilbao,feb-20,"  50,00 € ",3,6
+Cliente 1099,ADSL,Masculino,10/6/1978,Madrid,feb-20,"  57,00 € ",2,3
+Cliente 11,ADSL,Masculino,10/9/1978,Madrid,feb-20,"  61,80 € ",10,7
+Cliente 110,ADSL,Masculino,19/9/1992,Castilla y León,feb-20,"  52,00 € ",2,3
+Cliente 1100,Móvil,Masculino,18/4/1974,Barcelona,feb-20,"  36,00 € ",3,9
+Cliente 1101,Móvil + Fijo,Masculino,29/8/1967,Asturias,feb-20,"  58,00 € ",0,6
+Cliente 1102,ADSL,Masculino,18/3/1977,Asturias,feb-20,"  63,00 € ",6,7
+Cliente 1103,Móvil,Femenino,29/1/1957,Galicia,feb-20,"  28,00 € ",2,7
+Cliente 1104,Móvil + Fijo,Femenino,2/11/1960,Castilla y León,feb-20,"  52,02 € ",9,8
+Cliente 1105,Móvil,Masculino,23/1/1955,Barcelona,feb-20,"  25,25 € ",7,6
+Cliente 1106,Móvil + Fijo,Masculino,28/2/1967,Bilbao,feb-20,"  56,70 € ",7,9
+Cliente 1107,Móvil + Fijo,Femenino,15/4/1993,Barcelona,feb-20,"  52,00 € ",2,5
+Cliente 1108,Móvil,Masculino,19/8/1993,Valencia,feb-20,"  29,00 € ",2,2
+Cliente 1109,ADSL,Masculino,31/3/1967,Madrid,feb-20,"  45,32 € ",9,9
+Cliente 111,ADSL,Masculino,30/12/1981,Madrid,feb-20,"  53,56 € ",8,4
+Cliente 1110,Fibra,Femenino,3/3/1974,Bilbao,feb-20,"  83,00 € ",1,7
+Cliente 1111,ADSL,Femenino,24/4/1979,Barcelona,feb-20,"  53,56 € ",9,5
+Cliente 1112,Móvil + Fijo,Femenino,2/3/1986,Asturias,feb-20,"  61,95 € ",10,7
+Cliente 1113,Móvil,Femenino,8/10/1961,Valencia,feb-20,"  38,00 € ",2,5
+Cliente 1114,Móvil + Fijo,Femenino,2/2/1980,Santander,feb-20,"  56,16 € ",5,6
+Cliente 1115,Móvil,Femenino,18/10/1981,Madrid,feb-20,"  23,00 € ",0,1
+Cliente 1116,Móvil,Masculino,25/11/1987,Andalucía,feb-20,"  43,26 € ",9,5
+Cliente 1117,Móvil + Fijo,Masculino,26/6/1974,Baleares,feb-20,"  54,00 € ",1,8
+Cliente 1118,Móvil + Fijo,Masculino,7/3/1977,Barcelona,feb-20,"  52,00 € ",4,8
+Cliente 1119,ADSL,Masculino,24/3/1978,Santander,feb-20,"  46,20 € ",6,4
+Cliente 112,ADSL,Femenino,12/8/1989,Santander,feb-20,"  65,52 € ",7,6
+Cliente 1120,Móvil,Femenino,22/10/1968,Bilbao,feb-20,"  28,00 € ",1,5
+Cliente 1121,Móvil + Fijo,Femenino,5/9/1991,Castilla La Mancha,feb-20,"  60,32 € ",5,3
+Cliente 1122,Móvil,Femenino,5/7/1972,Madrid,feb-20,"  48,00 € ",3,7
+Cliente 1123,Móvil,Masculino,18/6/1955,Valencia,feb-20,"  44,72 € ",10,7
+Cliente 1124,Móvil + Fijo,Femenino,5/8/1966,Baleares,feb-20,"  56,16 € ",8,7
+Cliente 1125,Móvil,Masculino,5/8/1983,Castilla La Mancha,feb-20,"  43,00 € ",1,7
+Cliente 1126,Móvil,Masculino,26/7/1971,Barcelona,feb-20,"  30,00 € ",2,7
+Cliente 1127,ADSL,Masculino,1/2/1972,Barcelona,feb-20,"  63,00 € ",4,2
+Cliente 1128,ADSL,Masculino,3/3/1983,Santander,feb-20,"  41,82 € ",7,8
+Cliente 1129,Móvil,Masculino,11/5/1991,Barcelona,feb-20,"  46,80 € ",8,3
+Cliente 113,Móvil + Fijo,Femenino,28/2/1982,Castilla La Mancha,feb-20,"  53,53 € ",5,2
+Cliente 1130,Voz IP,Masculino,13/2/1988,Madrid,feb-20,"  73,13 € ",5,5
+Cliente 1131,Móvil,Femenino,9/12/1951,Galicia,feb-20,"  24,00 € ",1,3
+Cliente 1132,Fibra,Femenino,4/7/1959,Castilla La Mancha,feb-20,"  96,00 € ",2,6
+Cliente 1133,Móvil,Masculino,22/7/1960,Castilla La Mancha,feb-20,"  21,00 € ",1,1
+Cliente 1134,Voz IP,Masculino,3/4/1971,Asturias,feb-20,"  96,90 € ",6,1
+Cliente 1135,Móvil,Femenino,4/11/1994,Santander,feb-20,"  43,00 € ",3,2
+Cliente 1136,Voz IP,Masculino,7/11/1952,Madrid,feb-20,"  6,00 € ",2,3
+Cliente 1137,Móvil + Fijo,Femenino,9/10/1953,Galicia,feb-20,"  56,00 € ",3,6
+Cliente 1138,Móvil + Fijo,Femenino,28/9/1968,Santander,feb-20,"  56,10 € ",5,7
+Cliente 1139,Fibra,Femenino,19/7/1958,Asturias,feb-20,"  75,75 € ",9,7
+Cliente 114,Móvil,Masculino,26/11/1957,Madrid,feb-20,"  32,00 € ",3,5
+Cliente 1140,ADSL,Femenino,26/3/1963,Galicia,feb-20,"  55,00 € ",1,7
+Cliente 1141,ADSL,Femenino,27/12/1983,Madrid,feb-20,"  68,00 € ",4,8
+Cliente 1142,Móvil,Masculino,27/3/1987,Galicia,feb-20,"  57,20 € ",7,7
+Cliente 1143,Móvil + Fijo,Masculino,20/9/1983,Madrid,feb-20,"  59,59 € ",6,6
+Cliente 1144,Móvil,Masculino,29/8/1977,Bilbao,feb-20,"  27,00 € ",3,1
+Cliente 1145,ADSL,Masculino,29/11/1970,Madrid,feb-20,"  49,35 € ",8,8
+Cliente 1146,Móvil + Fijo,Femenino,8/12/1963,Barcelona,feb-20,"  52,00 € ",4,9
+Cliente 1147,Móvil,Masculino,30/6/1992,Castilla y León,feb-20,"  54,60 € ",8,8
+Cliente 1148,Voz IP,Femenino,19/7/1974,Baleares,feb-20,"  37,80 € ",8,2
+Cliente 1149,Móvil,Femenino,9/12/1963,Madrid,feb-20,"  38,00 € ",1,7
+Cliente 115,Móvil + Fijo,Femenino,11/11/1993,Bilbao,feb-20,"  57,20 € ",7,1
+Cliente 1150,Móvil,Masculino,12/3/1984,Asturias,feb-20,"  48,96 € ",6,4
+Cliente 1151,Móvil + Fijo,Masculino,3/4/1951,Madrid,feb-20,"  53,53 € ",10,3
+Cliente 1152,Móvil,Masculino,22/10/1967,Barcelona,feb-20,"  36,36 € ",5,5
+Cliente 1153,Fibra,Femenino,13/9/1979,Asturias,feb-20,"  83,64 € ",6,7
+Cliente 1154,Móvil,Femenino,19/8/1990,Barcelona,feb-20,"  39,00 € ",3,5
+Cliente 1155,Voz IP,Femenino,16/1/1951,Bilbao,feb-20,"  32,00 € ",3,3
+Cliente 1156,Móvil + Fijo,Masculino,2/6/1958,Madrid,feb-20,"  55,00 € ",3,9
+Cliente 1157,ADSL,Femenino,8/12/1972,Valencia,feb-20,"  56,00 € ",0,8
+Cliente 1158,Voz IP,Femenino,24/8/1992,Madrid,feb-20,"  96,90 € ",7,9
+Cliente 1159,ADSL,Femenino,16/2/1985,Galicia,feb-20,"  54,08 € ",6,8
+Cliente 116,Fibra,Femenino,6/6/1982,Barcelona,feb-20,"  73,00 € ",4,4
+Cliente 1160,Móvil,Femenino,17/12/1951,Galicia,feb-20,"  24,96 € ",9,5
+Cliente 1164,Móvil,Femenino,27/9/1977,Castilla La Mancha,feb-20,"  45,15 € ",7,5
+Cliente 1165,Móvil + Fijo,Masculino,24/2/1950,Madrid,feb-20,"  59,00 € ",4,9
+Cliente 1166,ADSL,Femenino,13/2/1990,Madrid,feb-20,"  56,00 € ",0,1
+Cliente 1167,Móvil,Masculino,24/8/1963,Barcelona,feb-20,"  44,10 € ",9,1
+Cliente 1168,Móvil,Femenino,11/5/1956,Madrid,feb-20,"  40,80 € ",5,7
+Cliente 1169,ADSL,Femenino,18/11/1981,Castilla y León,feb-20,"  57,20 € ",8,9
+Cliente 117,ADSL,Masculino,17/3/1980,Baleares,feb-20,"  43,43 € ",6,3
+Cliente 1170,Móvil,Femenino,24/9/1991,Barcelona,feb-20,"  24,48 € ",8,4
+Cliente 1171,ADSL,Femenino,6/10/1987,Bilbao,feb-20,"  69,36 € ",8,6
+Cliente 1172,Móvil,Femenino,13/11/1964,Castilla y León,feb-20,"  28,08 € ",5,4
+Cliente 1173,Móvil,Masculino,30/1/1954,Madrid,feb-20,"  41,41 € ",8,8
+Cliente 1174,ADSL,Femenino,27/8/1954,Castilla La Mancha,feb-20,"  47,00 € ",1,3
+Cliente 1175,Fibra,Masculino,25/8/1956,Galicia,feb-20,"  83,00 € ",2,6
+Cliente 1176,ADSL,Femenino,24/5/1985,Barcelona,feb-20,"  66,30 € ",9,7
+Cliente 1177,Móvil,Femenino,16/5/1953,Galicia,feb-20,"  30,45 € ",9,6
+Cliente 1178,Fibra,Masculino,19/4/1954,Galicia,feb-20,"  76,50 € ",5,7
+Cliente 1179,ADSL,Femenino,12/6/1957,Asturias,feb-20,"  50,47 € ",7,8
+Cliente 118,Móvil,Femenino,2/1/1972,Madrid,feb-20,"  41,00 € ",4,3
+Cliente 1180,Móvil,Masculino,16/5/1972,Santander,feb-20,"  26,78 € ",7,1
+Cliente 1181,Fibra,Femenino,14/4/1984,Madrid,feb-20,"  95,95 € ",5,9
+Cliente 1182,Móvil,Femenino,14/12/1974,Castilla La Mancha,feb-20,"  23,00 € ",2,1
+Cliente 1183,Móvil,Femenino,5/3/1968,Madrid,feb-20,"  60,60 € ",10,8
+Cliente 1184,Fibra,Masculino,1/9/1961,Madrid,feb-20,"  95,55 € ",6,1
+Cliente 1185,Móvil,Femenino,10/11/1970,Asturias,feb-20,"  45,00 € ",2,3
+Cliente 1186,Móvil + Fijo,Masculino,23/1/1971,Castilla La Mancha,feb-20,"  51,00 € ",9,9
+Cliente 1187,Fibra,Femenino,3/5/1960,Valencia,feb-20,"  100,94 € ",8,2
+Cliente 1188,ADSL,Masculino,6/9/1969,Santander,feb-20,"  66,00 € ",2,3
+Cliente 1189,Móvil,Femenino,4/11/1952,Valencia,feb-20,"  38,11 € ",7,2
+Cliente 119,Móvil,Masculino,22/1/1989,Santander,feb-20,"  41,82 € ",7,4
+Cliente 1190,Móvil,Femenino,27/2/1960,Baleares,feb-20,"  43,43 € ",7,7
+Cliente 1191,Móvil + Fijo,Femenino,26/1/1956,Andalucía,feb-20,"  52,00 € ",2,2
+Cliente 1192,Fibra,Masculino,12/5/1980,Galicia,feb-20,"  99,96 € ",6,4
+Cliente 1193,ADSL,Femenino,9/11/1966,Andalucía,feb-20,"  60,00 € ",3,7
+Cliente 1194,Móvil,Masculino,1/8/1972,Valencia,feb-20,"  34,32 € ",5,3
+Cliente 1195,ADSL,Femenino,3/9/1972,Madrid,feb-20,"  68,00 € ",1,4
+Cliente 1196,Móvil,Femenino,30/7/1976,Castilla y León,feb-20,"  46,92 € ",6,6
+Cliente 1197,Móvil + Fijo,Femenino,5/2/1987,Asturias,feb-20,"  59,85 € ",5,6
+Cliente 1198,Móvil,Femenino,18/8/1982,Castilla La Mancha,feb-20,"  47,00 € ",4,4
+Cliente 1199,Voz IP,Femenino,27/8/1988,Castilla y León,feb-20,"  42,00 € ",10,3
+Cliente 1201,ADSL,Masculino,30/7/1959,Castilla y León,feb-20,"  57,68 € ",5,1
+Cliente 1202,ADSL,Masculino,24/10/1958,Castilla La Mancha,feb-20,"  61,95 € ",8,6
+Cliente 1203,Móvil + Fijo,Femenino,7/2/1978,Bilbao,feb-20,"  51,00 € ",3,3
+Cliente 1204,ADSL,Femenino,6/12/1992,Bilbao,feb-20,"  67,00 € ",4,4
+Cliente 1205,ADSL,Femenino,7/5/1974,Castilla y León,feb-20,"  49,00 € ",2,1
+Cliente 1206,Móvil + Fijo,Masculino,16/8/1969,Andalucía,feb-20,"  59,59 € ",5,5
+Cliente 1207,Móvil,Femenino,20/9/1983,Galicia,feb-20,"  34,32 € ",7,9
+Cliente 1208,Móvil,Femenino,30/3/1974,Baleares,feb-20,"  54,60 € ",10,8
+Cliente 1209,Móvil,Femenino,10/10/1986,Barcelona,feb-20,"  59,00 € ",1,4
+Cliente 121,Voz IP,Femenino,3/3/1971,Bilbao,feb-20,"  75,48 € ",5,6
+Cliente 1210,Móvil + Fijo,Masculino,27/6/1959,Bilbao,feb-20,"  54,00 € ",2,5
+Cliente 1211,Móvil,Femenino,24/10/1963,Madrid,feb-20,"  59,16 € ",7,8
+Cliente 1212,Móvil,Masculino,17/1/1986,Madrid,feb-20,"  28,28 € ",5,7
+Cliente 1213,Móvil,Femenino,27/2/1951,Galicia,feb-20,"  56,00 € ",4,2
+Cliente 1214,ADSL,Femenino,26/12/1983,Bilbao,feb-20,"  57,00 € ",3,1
+Cliente 1215,Móvil,Femenino,2/8/1950,Bilbao,feb-20,"  39,78 € ",6,8
+Cliente 1216,Voz IP,Femenino,22/3/1981,Galicia,feb-20,"  87,00 € ",2,5
+Cliente 1217,Móvil,Masculino,9/10/1955,Bilbao,feb-20,"  40,95 € ",9,9
+Cliente 1218,Móvil,Femenino,12/11/1954,Asturias,feb-20,"  29,00 € ",2,1
+Cliente 1219,Móvil,Masculino,29/11/1987,Baleares,feb-20,"  52,53 € ",7,9
+Cliente 122,Móvil,Masculino,23/10/1980,Madrid,feb-20,"  24,96 € ",7,4
+Cliente 1220,Fibra,Femenino,13/1/1968,Andalucía,feb-20,"  70,70 € ",10,3
+Cliente 1221,Móvil,Femenino,11/1/1991,Santander,feb-20,"  39,00 € ",1,6
+Cliente 1222,ADSL,Masculino,26/1/1971,Barcelona,feb-20,"  61,00 € ",1,4
+Cliente 1223,Móvil + Fijo,Femenino,31/1/1987,Barcelona,feb-20,"  56,16 € ",6,9
+Cliente 1224,Móvil,Femenino,19/2/1956,Castilla y León,feb-20,"  28,35 € ",6,5
+Cliente 1225,Móvil,Masculino,8/2/1967,Madrid,feb-20,"  37,00 € ",4,6
+Cliente 1226,Móvil,Femenino,6/2/1964,Andalucía,feb-20,"  38,00 € ",3,7
+Cliente 1227,Móvil,Masculino,18/3/1967,Asturias,feb-20,"  52,00 € ",7,7
+Cliente 1228,Móvil,Masculino,17/2/1982,Barcelona,feb-20,"  56,00 € ",1,1
+Cliente 1229,Móvil + Fijo,Masculino,21/3/1992,Castilla La Mancha,feb-20,"  59,00 € ",1,8
+Cliente 123,Móvil + Fijo,Masculino,8/6/1958,Barcelona,feb-20,"  60,18 € ",10,3
+Cliente 1233,Móvil,Femenino,1/12/1976,Santander,feb-20,"  54,60 € ",10,7
+Cliente 1234,Móvil,Masculino,28/7/1990,Barcelona,feb-20,"  56,00 € ",0,6
+Cliente 1235,Móvil + Fijo,Masculino,23/3/1964,Santander,feb-20,"  57,00 € ",1,3
+Cliente 1236,ADSL,Femenino,8/6/1993,Castilla La Mancha,feb-20,"  48,41 € ",9,2
+Cliente 1237,Móvil + Fijo,Masculino,2/7/1984,Madrid,feb-20,"  59,16 € ",6,5
+Cliente 1238,Móvil,Masculino,28/9/1962,Galicia,feb-20,"  44,00 € ",1,8
+Cliente 1239,Móvil,Femenino,20/7/1981,Madrid,feb-20,"  61,80 € ",5,5
+Cliente 124,Móvil,Femenino,23/8/1970,Valencia,feb-20,"  40,00 € ",3,3
+Cliente 1240,Voz IP,Masculino,14/9/1986,Andalucía,feb-20,"  9,09 € ",10,8
+Cliente 1241,Móvil,Femenino,20/5/1981,Asturias,feb-20,"  40,00 € ",4,5
+Cliente 1242,ADSL,Masculino,23/1/1980,Baleares,feb-20,"  63,00 € ",6,2
+Cliente 1243,ADSL,Masculino,3/9/1978,Castilla y León,feb-20,"  67,98 € ",10,3
+Cliente 1244,Móvil,Masculino,2/1/1991,Andalucía,feb-20,"  36,40 € ",10,3
+Cliente 1245,Móvil,Femenino,8/7/1965,Valencia,feb-20,"  39,00 € ",3,1
+Cliente 1246,Móvil,Femenino,10/4/1951,Castilla La Mancha,feb-20,"  44,00 € ",1,1
+Cliente 1247,Móvil + Fijo,Masculino,19/11/1966,Santander,feb-20,"  51,51 € ",6,1
+Cliente 1248,Móvil,Femenino,29/5/1970,Valencia,feb-20,"  59,00 € ",1,4
+Cliente 1249,Móvil,Masculino,7/11/1981,Madrid,feb-20,"  37,44 € ",9,9
+Cliente 125,Móvil,Masculino,20/10/1960,Baleares,feb-20,"  22,00 € ",2,5
+Cliente 1250,Móvil + Fijo,Femenino,13/9/1969,Castilla y León,feb-20,"  55,55 € ",8,5
+Cliente 1251,ADSL,Masculino,27/7/1963,Andalucía,feb-20,"  52,53 € ",10,5
+Cliente 1252,Voz IP,Masculino,2/10/1970,Castilla La Mancha,feb-20,"  69,68 € ",10,5
+Cliente 1253,Móvil + Fijo,Femenino,7/10/1984,Santander,feb-20,"  57,68 € ",5,3
+Cliente 1257,Móvil,Femenino,4/9/1960,Castilla y León,feb-20,"  28,28 € ",7,9
+Cliente 1258,Móvil,Femenino,17/1/1965,Castilla La Mancha,feb-20,"  27,81 € ",8,9
+Cliente 1259,Móvil,Femenino,27/10/1956,Madrid,feb-20,"  34,32 € ",8,9
+Cliente 126,Móvil,Femenino,24/4/1992,Castilla y León,feb-20,"  20,60 € ",5,3
+Cliente 1260,Voz IP,Masculino,8/8/1992,Bilbao,feb-20,"  9,09 € ",5,1
+Cliente 1261,Móvil,Masculino,6/9/1985,Santander,feb-20,"  41,00 € ",4,2
+Cliente 1262,Voz IP,Femenino,27/1/1993,Galicia,feb-20,"  69,30 € ",6,9
+Cliente 1263,Móvil + Fijo,Masculino,22/1/1950,Andalucía,feb-20,"  60,32 € ",5,8
+Cliente 1264,Móvil,Femenino,9/12/1966,Asturias,feb-20,"  28,84 € ",5,7
+Cliente 1265,Voz IP,Femenino,12/8/1978,Santander,feb-20,"  56,00 € ",1,9
+Cliente 1266,Voz IP,Masculino,5/9/1992,Galicia,feb-20,"  36,72 € ",6,9
+Cliente 1267,Móvil,Masculino,17/4/1978,Andalucía,feb-20,"  31,00 € ",1,5
+Cliente 1268,Móvil + Fijo,Masculino,26/2/1964,Valencia,feb-20,"  51,51 € ",5,1
+Cliente 1269,Móvil,Masculino,26/7/1956,Santander,feb-20,"  25,50 € ",8,8
+Cliente 127,ADSL,Masculino,23/11/1986,Madrid,feb-20,"  46,00 € ",2,3
+Cliente 1270,Móvil,Masculino,29/4/1977,Andalucía,feb-20,"  57,00 € ",2,2
+Cliente 1271,Móvil,Femenino,4/6/1967,Madrid,feb-20,"  25,00 € ",0,5
+Cliente 1272,Fibra,Masculino,15/12/1964,Galicia,feb-20,"  87,00 € ",3,7
+Cliente 1276,Móvil + Fijo,Masculino,21/2/1986,Baleares,feb-20,"  58,00 € ",0,2
+Cliente 1277,ADSL,Femenino,18/4/1975,Galicia,feb-20,"  57,00 € ",2,9
+Cliente 1278,ADSL,Femenino,2/11/1982,Castilla y León,feb-20,"  61,20 € ",9,8
+Cliente 1279,ADSL,Masculino,29/1/1979,Galicia,feb-20,"  52,02 € ",5,3
+Cliente 128,Fibra,Femenino,29/5/1991,Santander,feb-20,"  77,70 € ",5,8
+Cliente 1280,Voz IP,Femenino,23/4/1971,Asturias,feb-20,"  95,00 € ",0,8
+Cliente 1281,Móvil,Femenino,13/2/1966,Castilla La Mancha,feb-20,"  30,00 € ",3,7
+Cliente 1282,Móvil + Fijo,Masculino,11/1/1974,Asturias,feb-20,"  54,06 € ",10,3
+Cliente 1283,Móvil + Fijo,Femenino,4/10/1953,Bilbao,feb-20,"  53,04 € ",5,3
+Cliente 1284,Móvil,Femenino,4/11/1988,Bilbao,feb-20,"  40,40 € ",6,6
+Cliente 1285,Móvil,Masculino,14/3/1991,Galicia,feb-20,"  26,00 € ",1,5
+Cliente 1286,ADSL,Masculino,27/12/1975,Barcelona,feb-20,"  66,00 € ",4,7
+Cliente 1287,Móvil,Masculino,16/9/1988,Santander,feb-20,"  30,90 € ",6,9
+Cliente 1288,Móvil + Fijo,Femenino,26/8/1960,Asturias,feb-20,"  52,52 € ",9,4
+Cliente 1289,Móvil,Masculino,17/2/1991,Santander,feb-20,"  23,00 € ",1,9
+Cliente 129,Móvil + Fijo,Femenino,1/2/1984,Barcelona,feb-20,"  55,62 € ",6,7
+Cliente 1290,Móvil,Masculino,24/10/1955,Asturias,feb-20,"  24,00 € ",0,3
+Cliente 1291,Fibra,Masculino,8/3/1968,Asturias,feb-20,"  72,72 € ",7,6
+Cliente 1292,Móvil,Femenino,5/4/1961,Baleares,feb-20,"  30,00 € ",3,9
+Cliente 1293,Voz IP,Masculino,29/9/1951,Asturias,feb-20,"  86,86 € ",7,1
+Cliente 1294,ADSL,Masculino,12/2/1968,Andalucía,feb-20,"  63,00 € ",9,7
+Cliente 1295,Móvil + Fijo,Femenino,4/8/1982,Madrid,feb-20,"  51,00 € ",4,1
+Cliente 1296,Voz IP,Masculino,24/5/1970,Barcelona,feb-20,"  21,00 € ",5,5
+Cliente 1297,Móvil,Masculino,6/3/1951,Madrid,feb-20,"  27,00 € ",4,2
+Cliente 1298,Móvil,Masculino,5/11/1984,Barcelona,feb-20,"  45,15 € ",8,1
+Cliente 1299,Móvil + Fijo,Masculino,12/5/1992,Castilla La Mancha,feb-20,"  59,00 € ",3,8
+Cliente 13,Móvil,Femenino,23/8/1983,Galicia,feb-20,"  54,60 € ",10,2
+Cliente 130,Móvil,Masculino,10/12/1955,Andalucía,feb-20,"  30,00 € ",1,1
+Cliente 1300,Móvil + Fijo,Femenino,19/1/1990,Madrid,feb-20,"  59,00 € ",4,3
+Cliente 1301,Móvil,Masculino,18/9/1957,Madrid,feb-20,"  33,28 € ",10,9
+Cliente 1302,Móvil,Femenino,3/6/1980,Bilbao,feb-20,"  27,54 € ",8,8
+Cliente 1303,Móvil,Femenino,24/6/1959,Madrid,feb-20,"  28,08 € ",7,3
+Cliente 1304,ADSL,Masculino,30/5/1974,Madrid,feb-20,"  44,29 € ",10,8
+Cliente 1305,Móvil,Femenino,14/7/1991,Castilla y León,feb-20,"  29,00 € ",4,1
+Cliente 1306,Móvil + Fijo,Masculino,4/4/1972,Madrid,feb-20,"  55,12 € ",8,2
+Cliente 1307,Móvil,Femenino,25/2/1963,Barcelona,feb-20,"  29,87 € ",7,3
+Cliente 1308,Móvil + Fijo,Femenino,21/10/1974,Bilbao,feb-20,"  58,24 € ",8,6
+Cliente 1309,Fibra,Femenino,15/8/1974,Madrid,feb-20,"  71,00 € ",1,6
+Cliente 131,ADSL,Femenino,8/4/1976,Barcelona,feb-20,"  47,84 € ",5,8
+Cliente 1310,Móvil,Femenino,9/6/1974,Asturias,feb-20,"  58,71 € ",9,2
+Cliente 1311,Móvil,Femenino,5/9/1991,Andalucía,feb-20,"  40,00 € ",3,3
+Cliente 1313,Móvil,Masculino,11/11/1956,Bilbao,feb-20,"  47,84 € ",9,2
+Cliente 1314,ADSL,Masculino,4/2/1987,Barcelona,feb-20,"  43,43 € ",8,9
+Cliente 1315,ADSL,Femenino,2/11/1986,Castilla La Mancha,feb-20,"  68,00 € ",1,4
+Cliente 1317,Móvil,Masculino,2/12/1968,Madrid,feb-20,"  29,00 € ",1,2
+Cliente 1318,Móvil,Femenino,16/9/1984,Andalucía,feb-20,"  22,44 € ",7,9
+Cliente 132,Móvil,Femenino,10/5/1993,Baleares,feb-20,"  24,15 € ",9,8
+Cliente 1320,Fibra,Masculino,3/11/1972,Baleares,feb-20,"  96,60 € ",5,4
+Cliente 1321,ADSL,Femenino,23/1/1980,Barcelona,feb-20,"  66,66 € ",7,3
+Cliente 1322,Móvil,Femenino,4/5/1962,Barcelona,feb-20,"  48,96 € ",9,8
+Cliente 1323,Móvil + Fijo,Masculino,21/2/1968,Baleares,feb-20,"  60,32 € ",7,9
+Cliente 1324,Fibra,Masculino,23/7/1994,Madrid,feb-20,"  92,00 € ",0,4
+Cliente 1325,Móvil + Fijo,Masculino,20/2/1956,Baleares,feb-20,"  54,06 € ",6,4
+Cliente 1326,Móvil + Fijo,Masculino,5/1/1953,Asturias,feb-20,"  59,00 € ",3,8
+Cliente 1327,ADSL,Femenino,2/1/1979,Castilla y León,feb-20,"  58,71 € ",10,4
+Cliente 1328,ADSL,Femenino,12/5/1953,Castilla y León,feb-20,"  66,30 € ",6,6
+Cliente 1329,Móvil,Masculino,22/1/1972,Galicia,feb-20,"  57,57 € ",6,2
+Cliente 133,ADSL,Femenino,26/8/1986,Asturias,feb-20,"  43,00 € ",0,8
+Cliente 1330,Móvil,Femenino,16/11/1971,Madrid,feb-20,"  60,32 € ",6,1
+Cliente 1331,Móvil,Masculino,8/4/1972,Asturias,feb-20,"  28,00 € ",0,5
+Cliente 1332,ADSL,Femenino,30/9/1955,Galicia,feb-20,"  71,40 € ",9,8
+Cliente 1333,Móvil,Masculino,22/6/1976,Barcelona,feb-20,"  48,00 € ",3,2
+Cliente 1334,Móvil,Masculino,25/5/1975,Barcelona,feb-20,"  60,32 € ",8,7
+Cliente 1335,ADSL,Femenino,23/6/1990,Madrid,feb-20,"  61,61 € ",7,8
+Cliente 1336,Móvil + Fijo,Masculino,18/11/1951,Barcelona,feb-20,"  50,00 € ",3,5
+Cliente 1337,Fibra,Masculino,16/9/1950,Andalucía,feb-20,"  97,00 € ",2,2
+Cliente 1338,Móvil + Fijo,Femenino,14/12/1992,Castilla y León,feb-20,"  61,20 € ",6,4
+Cliente 1339,Móvil + Fijo,Masculino,14/2/1975,Asturias,feb-20,"  52,00 € ",5,1
+Cliente 134,Móvil,Femenino,22/11/1958,Baleares,feb-20,"  25,00 € ",4,3
+Cliente 1340,ADSL,Femenino,30/7/1994,Andalucía,feb-20,"  65,00 € ",2,6
+Cliente 1341,Móvil,Femenino,24/9/1974,Andalucía,feb-20,"  34,00 € ",1,4
+Cliente 1342,Móvil,Masculino,18/9/1962,Barcelona,feb-20,"  23,23 € ",8,5
+Cliente 1343,Voz IP,Masculino,24/11/1968,Baleares,feb-20,"  95,95 € ",5,4
+Cliente 1347,Móvil,Femenino,21/12/1987,Madrid,feb-20,"  29,12 € ",7,3
+Cliente 1348,Móvil,Femenino,21/9/1966,Castilla y León,feb-20,"  30,60 € ",9,9
+Cliente 1349,Móvil,Femenino,17/8/1975,Madrid,feb-20,"  57,68 € ",8,5
+Cliente 135,Móvil,Femenino,18/2/1954,Santander,feb-20,"  54,00 € ",2,2
+Cliente 1350,Móvil + Fijo,Femenino,27/9/1978,Castilla y León,feb-20,"  59,74 € ",10,5
+Cliente 1351,Voz IP,Femenino,29/7/1992,Valencia,feb-20,"  18,00 € ",3,5
+Cliente 1352,ADSL,Masculino,4/6/1962,Andalucía,feb-20,"  54,59 € ",10,1
+Cliente 1353,Móvil,Femenino,13/12/1951,Bilbao,feb-20,"  25,00 € ",1,3
+Cliente 1354,Móvil + Fijo,Femenino,22/6/1993,Santander,feb-20,"  57,75 € ",5,5
+Cliente 1355,ADSL,Femenino,7/7/1956,Galicia,feb-20,"  50,00 € ",2,3
+Cliente 1356,Móvil,Femenino,25/9/1975,Barcelona,feb-20,"  20,00 € ",4,7
+Cliente 1357,Móvil,Masculino,28/6/1992,Barcelona,feb-20,"  55,08 € ",10,1
+Cliente 1358,ADSL,Masculino,10/4/1979,Bilbao,feb-20,"  52,00 € ",3,3
+Cliente 1359,ADSL,Femenino,22/6/1985,Galicia,feb-20,"  40,00 € ",0,1
+Cliente 136,Móvil,Femenino,27/1/1975,Madrid,feb-20,"  33,00 € ",0,1
+Cliente 1360,ADSL,Masculino,7/5/1980,Valencia,feb-20,"  67,00 € ",0,2
+Cliente 1361,Móvil + Fijo,Femenino,9/2/1990,Asturias,feb-20,"  52,00 € ",2,8
+Cliente 1362,ADSL,Masculino,20/6/1990,Castilla La Mancha,feb-20,"  55,55 € ",5,7
+Cliente 1363,ADSL,Femenino,1/5/1981,Asturias,feb-20,"  57,75 € ",9,9
+Cliente 1364,Móvil + Fijo,Femenino,4/4/1957,Andalucía,feb-20,"  60,60 € ",9,9
+Cliente 1365,ADSL,Masculino,10/8/1965,Bilbao,feb-20,"  49,44 € ",8,9
+Cliente 1366,Móvil,Femenino,2/4/1974,Andalucía,feb-20,"  57,12 € ",6,4
+Cliente 1367,Móvil,Masculino,22/1/1975,Castilla La Mancha,feb-20,"  42,00 € ",2,1
+Cliente 1368,Móvil + Fijo,Masculino,19/7/1952,Castilla La Mancha,feb-20,"  58,24 € ",6,2
+Cliente 1369,Móvil,Femenino,4/4/1958,Valencia,feb-20,"  42,84 € ",10,8
+Cliente 137,Voz IP,Masculino,10/10/1956,Valencia,feb-20,"  16,32 € ",7,9
+Cliente 1370,ADSL,Masculino,4/11/1973,Madrid,feb-20,"  58,00 € ",3,1
+Cliente 1371,ADSL,Masculino,25/10/1969,Asturias,feb-20,"  51,45 € ",6,2
+Cliente 1372,ADSL,Femenino,12/1/1963,Madrid,feb-20,"  70,72 € ",7,9
+Cliente 1373,Móvil + Fijo,Femenino,2/8/1974,Galicia,feb-20,"  57,12 € ",6,5
+Cliente 1374,Móvil + Fijo,Masculino,28/4/1956,Barcelona,feb-20,"  54,08 € ",8,1
+Cliente 1376,ADSL,Masculino,13/5/1970,Castilla y León,feb-20,"  45,32 € ",9,9
+Cliente 1378,ADSL,Masculino,22/3/1959,Barcelona,feb-20,"  51,00 € ",3,7
+Cliente 138,Móvil,Femenino,23/6/1987,Bilbao,feb-20,"  59,85 € ",7,5
+Cliente 1380,Móvil,Masculino,13/4/1971,Castilla y León,feb-20,"  56,16 € ",10,2
+Cliente 1381,Móvil,Femenino,17/2/1970,Santander,feb-20,"  57,68 € ",5,1
+Cliente 1382,Voz IP,Femenino,13/12/1959,Castilla y León,feb-20,"  35,70 € ",7,8
+Cliente 1383,Móvil,Masculino,17/5/1991,Valencia,feb-20,"  52,02 € ",7,8
+Cliente 1384,ADSL,Masculino,18/10/1972,Barcelona,feb-20,"  61,00 € ",3,4
+Cliente 1385,Móvil,Femenino,15/5/1992,Madrid,feb-20,"  40,95 € ",7,7
+Cliente 1386,ADSL,Femenino,16/9/1957,Barcelona,feb-20,"  59,00 € ",0,3
+Cliente 1387,Móvil,Femenino,11/5/1962,Galicia,feb-20,"  50,47 € ",10,3
+Cliente 1388,ADSL,Masculino,24/12/1977,Castilla La Mancha,feb-20,"  55,00 € ",3,5
+Cliente 1389,ADSL,Femenino,18/4/1962,Bilbao,feb-20,"  42,00 € ",3,9
+Cliente 139,Móvil + Fijo,Masculino,18/2/1989,Santander,feb-20,"  53,00 € ",4,7
+Cliente 1390,Móvil + Fijo,Masculino,6/4/1956,Andalucía,feb-20,"  56,65 € ",10,6
+Cliente 1391,Móvil + Fijo,Masculino,22/9/1981,Madrid,feb-20,"  54,54 € ",8,3
+Cliente 1392,Móvil,Femenino,16/5/1989,Galicia,feb-20,"  28,00 € ",4,4
+Cliente 1393,Móvil + Fijo,Femenino,22/3/1981,Barcelona,feb-20,"  50,00 € ",4,6
+Cliente 1394,Móvil + Fijo,Masculino,5/3/1977,Castilla La Mancha,feb-20,"  53,00 € ",4,4
+Cliente 1395,ADSL,Femenino,26/9/1967,Galicia,feb-20,"  51,00 € ",10,7
+Cliente 1396,Móvil,Masculino,19/2/1953,Andalucía,feb-20,"  38,11 € ",6,5
+Cliente 1397,Fibra,Masculino,31/10/1973,Asturias,feb-20,"  86,00 € ",0,6
+Cliente 1398,Móvil + Fijo,Femenino,19/5/1964,Asturias,feb-20,"  54,59 € ",6,4
+Cliente 1399,Móvil,Femenino,21/4/1974,Barcelona,feb-20,"  54,00 € ",3,6
+Cliente 14,Móvil + Fijo,Masculino,15/3/1958,Asturias,feb-20,"  59,16 € ",9,7
+Cliente 1402,Móvil + Fijo,Femenino,15/5/1994,Castilla La Mancha,feb-20,"  58,58 € ",10,2
+Cliente 1403,Móvil + Fijo,Femenino,23/3/1950,Bilbao,feb-20,"  53,00 € ",4,1
+Cliente 1404,Móvil,Masculino,19/11/1968,Madrid,feb-20,"  58,58 € ",5,9
+Cliente 1405,Móvil + Fijo,Masculino,7/11/1991,Bilbao,feb-20,"  52,00 € ",1,9
+Cliente 1406,Móvil,Masculino,24/1/1950,Madrid,feb-20,"  21,00 € ",7,8
+Cliente 1407,ADSL,Masculino,31/12/1957,Baleares,feb-20,"  66,00 € ",1,8
+Cliente 1408,Móvil,Masculino,23/9/1966,Valencia,feb-20,"  43,43 € ",7,4
+Cliente 1409,Fibra,Femenino,1/3/1963,Barcelona,feb-20,"  86,00 € ",3,8
+Cliente 141,Móvil,Masculino,20/7/1990,Andalucía,feb-20,"  40,56 € ",8,6
+Cliente 1410,Móvil + Fijo,Femenino,10/12/1964,Asturias,feb-20,"  50,50 € ",6,2
+Cliente 1411,Móvil,Masculino,27/3/1956,Barcelona,feb-20,"  54,00 € ",0,5
+Cliente 1412,ADSL,Femenino,18/12/1953,Santander,feb-20,"  56,00 € ",4,2
+Cliente 1413,Móvil + Fijo,Femenino,15/4/1974,Castilla y León,feb-20,"  55,62 € ",10,7
+Cliente 1414,Móvil,Masculino,4/2/1989,Castilla La Mancha,feb-20,"  42,00 € ",9,4
+Cliente 1415,ADSL,Femenino,1/5/1983,Andalucía,feb-20,"  69,00 € ",0,6
+Cliente 1416,ADSL,Masculino,4/3/1971,Valencia,feb-20,"  64,00 € ",1,3
+Cliente 1417,ADSL,Masculino,7/5/1964,Castilla La Mancha,feb-20,"  63,00 € ",9,2
+Cliente 1418,Fibra,Masculino,7/5/1978,Castilla y León,feb-20,"  96,60 € ",10,5
+Cliente 1419,Móvil + Fijo,Masculino,19/7/1964,Castilla y León,feb-20,"  61,20 € ",8,4
+Cliente 142,ADSL,Masculino,26/7/1976,Asturias,feb-20,"  55,12 € ",8,4
+Cliente 1420,ADSL,Femenino,15/7/1983,Galicia,feb-20,"  45,45 € ",6,6
+Cliente 1421,ADSL,Femenino,22/1/1985,Barcelona,feb-20,"  47,00 € ",0,7
+Cliente 1422,Móvil,Femenino,23/2/1961,Madrid,feb-20,"  32,00 € ",2,5
+Cliente 1423,Voz IP,Masculino,1/3/1974,Bilbao,feb-20,"  94,86 € ",5,8
+Cliente 1424,ADSL,Masculino,30/3/1984,Galicia,feb-20,"  42,00 € ",1,8
+Cliente 1425,Móvil,Masculino,4/8/1963,Barcelona,feb-20,"  35,70 € ",5,1
+Cliente 1426,ADSL,Femenino,3/10/1963,Bilbao,feb-20,"  70,38 € ",10,9
+Cliente 1427,Móvil + Fijo,Femenino,15/4/1962,Asturias,feb-20,"  59,16 € ",6,5
+Cliente 1428,Fibra,Femenino,29/3/1950,Barcelona,feb-20,"  73,73 € ",6,1
+Cliente 1429,Voz IP,Femenino,14/8/1994,Baleares,feb-20,"  91,00 € ",0,4
+Cliente 1430,Móvil + Fijo,Femenino,5/4/1991,Barcelona,feb-20,"  51,00 € ",0,6
+Cliente 1431,Móvil,Masculino,26/5/1975,Castilla y León,feb-20,"  31,62 € ",8,4
+Cliente 1432,ADSL,Masculino,4/9/1977,Barcelona,feb-20,"  52,50 € ",5,6
+Cliente 1433,Móvil,Masculino,24/10/1985,Valencia,feb-20,"  28,56 € ",10,5
+Cliente 1435,Móvil + Fijo,Femenino,27/9/1964,Madrid,feb-20,"  54,00 € ",1,4
+Cliente 1436,Voz IP,Masculino,18/10/1953,Bilbao,feb-20,"  80,80 € ",6,7
+Cliente 1437,Fibra,Femenino,5/9/1965,Madrid,feb-20,"  90,30 € ",5,6
+Cliente 1438,ADSL,Masculino,21/9/1978,Castilla La Mancha,feb-20,"  51,00 € ",4,1
+Cliente 144,Voz IP,Masculino,5/2/1993,Castilla y León,feb-20,"  71,76 € ",6,4
+Cliente 1440,Móvil + Fijo,Femenino,25/12/1972,Madrid,feb-20,"  52,00 € ",9,6
+Cliente 1441,Móvil,Masculino,16/7/1984,Baleares,feb-20,"  38,11 € ",6,2
+Cliente 1442,Móvil,Femenino,19/7/1980,Barcelona,feb-20,"  53,55 € ",7,1
+Cliente 1443,ADSL,Masculino,10/1/1960,Bilbao,feb-20,"  54,00 € ",0,1
+Cliente 1444,Móvil + Fijo,Femenino,16/2/1985,Castilla y León,feb-20,"  54,54 € ",9,9
+Cliente 1445,Móvil,Femenino,11/2/1958,Baleares,feb-20,"  55,00 € ",0,3
+Cliente 1446,Móvil + Fijo,Masculino,18/8/1979,Asturias,feb-20,"  55,62 € ",9,7
+Cliente 1447,Móvil,Femenino,1/4/1992,Bilbao,feb-20,"  40,00 € ",2,2
+Cliente 1448,Móvil,Femenino,14/9/1991,Castilla y León,feb-20,"  34,32 € ",6,2
+Cliente 1449,Móvil,Femenino,22/8/1980,Bilbao,feb-20,"  52,00 € ",1,2
+Cliente 145,Voz IP,Femenino,20/12/1968,Barcelona,feb-20,"  44,44 € ",9,8
+Cliente 1450,Móvil,Masculino,22/3/1991,Castilla La Mancha,feb-20,"  33,28 € ",8,6
+Cliente 1451,Móvil,Femenino,14/5/1986,Madrid,feb-20,"  42,42 € ",10,5
+Cliente 1452,ADSL,Masculino,17/9/1963,Castilla La Mancha,feb-20,"  57,00 € ",3,1
+Cliente 1453,Móvil,Masculino,7/4/1961,Galicia,feb-20,"  55,55 € ",6,2
+Cliente 1454,Móvil,Femenino,26/10/1962,Andalucía,feb-20,"  27,00 € ",0,4
+Cliente 1455,Móvil,Masculino,18/5/1969,Baleares,feb-20,"  36,00 € ",0,7
+Cliente 1456,Móvil,Femenino,12/5/1977,Andalucía,feb-20,"  32,32 € ",9,3
+Cliente 1457,Móvil + Fijo,Masculino,5/3/1972,Barcelona,feb-20,"  50,00 € ",1,1
+Cliente 1458,Móvil + Fijo,Femenino,22/4/1950,Castilla y León,feb-20,"  50,00 € ",3,7
+Cliente 1459,Fibra,Masculino,7/9/1990,Madrid,feb-20,"  92,40 € ",5,8
+Cliente 146,Voz IP,Masculino,14/11/1968,Madrid,feb-20,"  30,90 € ",7,6
+Cliente 1460,Móvil + Fijo,Masculino,20/7/1978,Bilbao,feb-20,"  57,12 € ",6,8
+Cliente 1461,Voz IP,Femenino,22/4/1958,Madrid,feb-20,"  76,00 € ",1,7
+Cliente 1462,Móvil + Fijo,Masculino,23/9/1982,Valencia,feb-20,"  53,00 € ",2,4
+Cliente 1463,Móvil,Masculino,8/1/1951,Bilbao,feb-20,"  61,36 € ",8,7
+Cliente 1465,Móvil,Masculino,29/11/1991,Andalucía,feb-20,"  35,00 € ",1,8
+Cliente 1466,Fibra,Masculino,9/2/1985,Castilla y León,feb-20,"  95,95 € ",9,9
+Cliente 1468,Móvil,Femenino,24/6/1972,Barcelona,feb-20,"  44,44 € ",5,4
+Cliente 1469,Voz IP,Femenino,14/2/1967,Asturias,feb-20,"  34,00 € ",1,2
+Cliente 147,ADSL,Masculino,15/10/1969,Valencia,feb-20,"  43,00 € ",3,2
+Cliente 1471,Fibra,Femenino,28/11/1976,Barcelona,feb-20,"  99,75 € ",6,4
+Cliente 1472,Móvil + Fijo,Femenino,30/12/1962,Castilla y León,feb-20,"  60,00 € ",3,2
+Cliente 1473,ADSL,Masculino,29/9/1955,Castilla y León,feb-20,"  43,26 € ",6,8
+Cliente 1474,Móvil,Masculino,13/6/1967,Valencia,feb-20,"  27,81 € ",10,3
+Cliente 1475,Móvil + Fijo,Masculino,14/11/1954,Valencia,feb-20,"  54,00 € ",3,6
+Cliente 1477,Fibra,Masculino,6/1/1953,Andalucía,feb-20,"  83,00 € ",3,8
+Cliente 1478,Voz IP,Masculino,17/8/1976,Andalucía,feb-20,"  58,24 € ",6,9
+Cliente 1479,Móvil + Fijo,Femenino,7/8/1983,Madrid,feb-20,"  58,00 € ",1,6
+Cliente 148,Móvil,Femenino,10/2/1964,Bilbao,feb-20,"  28,08 € ",10,9
+Cliente 1480,ADSL,Femenino,28/3/1971,Baleares,feb-20,"  53,55 € ",10,7
+Cliente 1481,Móvil + Fijo,Femenino,31/12/1992,Castilla La Mancha,feb-20,"  60,00 € ",0,4
+Cliente 1482,Móvil + Fijo,Femenino,22/4/1988,Andalucía,feb-20,"  50,00 € ",0,7
+Cliente 1483,Voz IP,Femenino,3/10/1974,Barcelona,feb-20,"  16,00 € ",4,6
+Cliente 1484,Móvil + Fijo,Masculino,22/7/1978,Bilbao,feb-20,"  56,00 € ",0,1
+Cliente 1485,Móvil,Femenino,8/2/1977,Castilla y León,feb-20,"  56,00 € ",1,1
+Cliente 1486,Móvil + Fijo,Femenino,6/12/1978,Madrid,feb-20,"  59,16 € ",5,5
+Cliente 1487,Móvil + Fijo,Femenino,21/4/1969,Galicia,feb-20,"  59,00 € ",2,8
+Cliente 1489,Fibra,Masculino,23/3/1960,Barcelona,feb-20,"  96,00 € ",0,7
+Cliente 149,Móvil + Fijo,Masculino,13/2/1955,Barcelona,feb-20,"  59,85 € ",8,1
+Cliente 1490,Móvil + Fijo,Femenino,26/12/1991,Castilla La Mancha,feb-20,"  55,55 € ",5,9
+Cliente 1491,ADSL,Masculino,17/1/1961,Galicia,feb-20,"  66,00 € ",0,1
+Cliente 1492,ADSL,Masculino,18/2/1986,Castilla La Mancha,feb-20,"  68,00 € ",1,4
+Cliente 1493,Móvil,Femenino,31/3/1976,Barcelona,feb-20,"  52,00 € ",6,1
+Cliente 1494,Móvil,Masculino,10/10/1976,Madrid,feb-20,"  59,00 € ",3,2
+Cliente 1495,Fibra,Femenino,7/1/1978,Galicia,feb-20,"  71,00 € ",4,3
+Cliente 1496,Móvil,Femenino,5/7/1956,Valencia,feb-20,"  26,78 € ",7,5
+Cliente 1497,Móvil,Femenino,8/2/1951,Castilla La Mancha,feb-20,"  32,32 € ",5,6
+Cliente 1499,Móvil + Fijo,Femenino,12/11/1994,Galicia,feb-20,"  55,00 € ",3,9
+Cliente 15,Móvil,Femenino,5/9/1952,Madrid,feb-20,"  35,00 € ",1,5
+Cliente 150,Móvil,Masculino,2/7/1974,Barcelona,feb-20,"  39,14 € ",10,9
+Cliente 1500,Móvil,Masculino,29/1/1980,Barcelona,feb-20,"  58,14 € ",5,9
+Cliente 1501,Móvil + Fijo,Femenino,4/4/1989,Baleares,feb-20,"  58,00 € ",2,8
+Cliente 1502,Voz IP,Femenino,22/11/1958,Galicia,feb-20,"  44,00 € ",2,1
+Cliente 1503,Móvil,Femenino,15/2/1989,Madrid,feb-20,"  31,93 € ",6,6
+Cliente 1504,Móvil,Femenino,26/2/1950,Valencia,feb-20,"  30,00 € ",2,6
+Cliente 1505,Fibra,Femenino,4/9/1987,Barcelona,feb-20,"  90,30 € ",10,5
+Cliente 1506,Móvil,Masculino,28/4/1952,Barcelona,feb-20,"  43,86 € ",7,2
+Cliente 1507,ADSL,Masculino,28/9/1993,Santander,feb-20,"  50,96 € ",8,8
+Cliente 1508,Móvil,Masculino,19/2/1958,Valencia,feb-20,"  34,00 € ",1,5
+Cliente 1509,Móvil + Fijo,Femenino,16/10/1955,Bilbao,feb-20,"  50,00 € ",4,6
+Cliente 151,Móvil + Fijo,Femenino,5/11/1956,Castilla La Mancha,feb-20,"  57,20 € ",10,7
+Cliente 1511,Móvil,Masculino,13/6/1958,Valencia,feb-20,"  32,32 € ",8,1
+Cliente 1512,Voz IP,Femenino,9/6/1984,Castilla La Mancha,feb-20,"  86,00 € ",4,9
+Cliente 1513,Voz IP,Femenino,8/11/1961,Madrid,feb-20,"  99,75 € ",6,1
+Cliente 1514,Móvil,Masculino,9/11/1962,Castilla La Mancha,feb-20,"  27,00 € ",0,3
+Cliente 1515,Móvil + Fijo,Masculino,10/2/1957,Barcelona,feb-20,"  55,00 € ",3,3
+Cliente 1516,Móvil + Fijo,Masculino,16/2/1965,Asturias,feb-20,"  59,00 € ",1,4
+Cliente 1517,Móvil,Femenino,23/12/1978,Asturias,feb-20,"  56,65 € ",5,4
+Cliente 1518,Móvil,Femenino,1/2/1982,Madrid,feb-20,"  21,00 € ",4,2
+Cliente 152,Móvil + Fijo,Femenino,2/4/1980,Asturias,feb-20,"  59,28 € ",7,9
+Cliente 1520,Móvil,Masculino,24/5/1969,Galicia,feb-20,"  23,23 € ",5,6
+Cliente 1521,Móvil,Femenino,10/8/1983,Baleares,feb-20,"  31,20 € ",6,4
+Cliente 1522,ADSL,Femenino,5/3/1980,Barcelona,feb-20,"  58,00 € ",2,3
+Cliente 1523,Móvil,Masculino,3/3/1951,Valencia,feb-20,"  36,75 € ",9,7
+Cliente 1524,Móvil,Femenino,18/12/1977,Asturias,feb-20,"  49,00 € ",1,1
+Cliente 1525,Móvil + Fijo,Femenino,4/7/1965,Madrid,feb-20,"  58,00 € ",2,2
+Cliente 1526,Móvil,Femenino,23/2/1984,Valencia,feb-20,"  51,00 € ",6,1
+Cliente 1527,Móvil,Masculino,20/6/1981,Bilbao,feb-20,"  56,56 € ",7,6
+Cliente 1528,Móvil,Femenino,24/2/1953,Asturias,feb-20,"  46,35 € ",9,2
+Cliente 1529,Móvil,Femenino,2/12/1977,Valencia,feb-20,"  60,00 € ",2,5
+Cliente 1530,Móvil,Masculino,6/2/1959,Barcelona,feb-20,"  59,00 € ",1,1
+Cliente 1531,ADSL,Femenino,2/4/1954,Andalucía,feb-20,"  41,41 € ",10,8
+Cliente 1532,Móvil,Masculino,4/10/1980,Andalucía,feb-20,"  46,35 € ",5,7
+Cliente 1533,Móvil + Fijo,Femenino,8/11/1957,Andalucía,feb-20,"  53,53 € ",6,7
+Cliente 1534,Móvil,Femenino,3/6/1963,Barcelona,feb-20,"  53,55 € ",7,9
+Cliente 1535,ADSL,Masculino,30/5/1958,Baleares,feb-20,"  59,00 € ",4,2
+Cliente 1536,ADSL,Masculino,28/11/1967,Valencia,feb-20,"  69,69 € ",7,2
+Cliente 1537,Móvil,Masculino,1/4/1988,Andalucía,feb-20,"  51,00 € ",5,3
+Cliente 1539,ADSL,Femenino,8/8/1969,Bilbao,feb-20,"  50,47 € ",10,8
+Cliente 154,ADSL,Masculino,15/9/1985,Castilla y León,feb-20,"  49,98 € ",5,5
+Cliente 1540,Móvil,Femenino,10/6/1977,Valencia,feb-20,"  40,00 € ",0,1
+Cliente 1541,Móvil,Femenino,19/8/1984,Andalucía,feb-20,"  37,00 € ",2,2
+Cliente 1542,Móvil + Fijo,Masculino,30/10/1975,Galicia,feb-20,"  51,00 € ",0,4
+Cliente 1543,Móvil + Fijo,Femenino,17/5/1979,Barcelona,feb-20,"  58,00 € ",0,3
+Cliente 1544,Móvil,Femenino,20/5/1967,Madrid,feb-20,"  45,45 € ",6,2
+Cliente 1545,Voz IP,Femenino,14/3/1977,Asturias,feb-20,"  70,38 € ",7,9
+Cliente 1546,Móvil,Femenino,13/11/1990,Castilla La Mancha,feb-20,"  41,60 € ",10,6
+Cliente 1547,Móvil + Fijo,Femenino,29/10/1980,Valencia,feb-20,"  58,80 € ",6,2
+Cliente 1548,ADSL,Femenino,23/4/1974,Galicia,feb-20,"  55,00 € ",1,8
+Cliente 1549,Voz IP,Masculino,16/4/1974,Barcelona,feb-20,"  3,00 € ",1,8
+Cliente 155,Móvil,Masculino,13/11/1978,Valencia,feb-20,"  49,44 € ",6,4
+Cliente 1550,Móvil + Fijo,Masculino,13/10/1963,Barcelona,feb-20,"  58,00 € ",4,1
+Cliente 1551,Móvil,Femenino,13/10/1960,Madrid,feb-20,"  52,00 € ",1,6
+Cliente 1552,Móvil + Fijo,Masculino,6/6/1963,Andalucía,feb-20,"  51,00 € ",3,5
+Cliente 1553,ADSL,Femenino,8/8/1969,Castilla La Mancha,feb-20,"  49,44 € ",10,2
+Cliente 1555,Móvil,Masculino,4/9/1950,Valencia,feb-20,"  38,00 € ",3,7
+Cliente 1556,ADSL,Masculino,26/10/1984,Castilla La Mancha,feb-20,"  42,64 € ",7,2
+Cliente 1557,Móvil + Fijo,Femenino,5/5/1960,Galicia,feb-20,"  55,12 € ",5,1
+Cliente 1558,Móvil,Masculino,28/6/1990,Madrid,feb-20,"  26,52 € ",5,5
+Cliente 1559,Móvil + Fijo,Femenino,7/2/1975,Andalucía,feb-20,"  60,60 € ",5,6
+Cliente 156,Fibra,Femenino,2/12/1977,Valencia,feb-20,"  78,75 € ",8,1
+Cliente 1560,Móvil + Fijo,Femenino,18/11/1988,Bilbao,feb-20,"  58,24 € ",8,9
+Cliente 1561,Fibra,Masculino,9/8/1993,Valencia,feb-20,"  84,24 € ",7,1
+Cliente 1563,Móvil + Fijo,Masculino,18/12/1959,Bilbao,feb-20,"  53,00 € ",1,5
+Cliente 1564,Móvil,Femenino,29/10/1982,Santander,feb-20,"  49,44 € ",9,7
+Cliente 1565,ADSL,Femenino,5/4/1950,Castilla La Mancha,feb-20,"  44,10 € ",10,2
+Cliente 1566,ADSL,Masculino,3/8/1981,Barcelona,feb-20,"  66,00 € ",2,2
+Cliente 1567,Móvil,Masculino,23/10/1950,Valencia,feb-20,"  29,00 € ",3,6
+Cliente 1568,Fibra,Femenino,29/3/1977,Bilbao,feb-20,"  90,48 € ",7,5
+Cliente 1569,ADSL,Masculino,14/4/1952,Andalucía,feb-20,"  44,44 € ",10,9
+Cliente 157,ADSL,Masculino,9/8/1956,Galicia,feb-20,"  57,75 € ",10,3
+Cliente 1570,Móvil + Fijo,Femenino,27/1/1952,Madrid,feb-20,"  53,53 € ",8,7
+Cliente 1571,Móvil,Masculino,18/11/1957,Galicia,feb-20,"  36,72 € ",8,4
+Cliente 1572,ADSL,Femenino,12/3/1958,Barcelona,feb-20,"  46,00 € ",0,9
+Cliente 1573,Móvil,Femenino,9/7/1952,Bilbao,feb-20,"  59,85 € ",7,1
+Cliente 1574,ADSL,Femenino,28/2/1950,Baleares,feb-20,"  73,50 € ",5,3
+Cliente 1575,Móvil,Masculino,14/3/1990,Madrid,feb-20,"  38,00 € ",2,7
+Cliente 1576,Móvil,Femenino,13/1/1950,Castilla La Mancha,feb-20,"  30,00 € ",3,3
+Cliente 1577,Móvil,Femenino,23/8/1960,Barcelona,feb-20,"  36,00 € ",3,1
+Cliente 1578,Móvil,Femenino,11/6/1950,Castilla y León,feb-20,"  59,28 € ",10,4
+Cliente 1579,ADSL,Femenino,19/3/1991,Andalucía,feb-20,"  49,92 € ",7,5
+Cliente 158,Móvil,Femenino,17/3/1954,Barcelona,feb-20,"  31,31 € ",8,9
+Cliente 1580,Móvil,Masculino,15/9/1967,Castilla La Mancha,feb-20,"  24,96 € ",5,8
+Cliente 1581,Móvil,Femenino,8/6/1974,Castilla y León,feb-20,"  54,59 € ",5,8
+Cliente 1582,Móvil,Femenino,4/5/1980,Andalucía,feb-20,"  37,37 € ",9,3
+Cliente 1583,Móvil + Fijo,Masculino,24/4/1962,Galicia,feb-20,"  60,00 € ",2,4
+Cliente 1584,Móvil,Femenino,1/1/1954,Madrid,feb-20,"  24,96 € ",9,2
+Cliente 1585,Voz IP,Femenino,29/12/1978,Castilla La Mancha,feb-20,"  89,61 € ",10,9
+Cliente 1586,Móvil + Fijo,Masculino,24/10/1973,Barcelona,feb-20,"  55,00 € ",4,4
+Cliente 1587,Móvil + Fijo,Femenino,20/3/1954,Madrid,feb-20,"  54,00 € ",1,3
+Cliente 1588,Móvil,Femenino,9/4/1993,Asturias,feb-20,"  29,00 € ",2,8
+Cliente 1589,ADSL,Masculino,12/2/1986,Baleares,feb-20,"  45,45 € ",9,6
+Cliente 159,Voz IP,Masculino,28/4/1983,Galicia,feb-20,"  88,00 € ",4,1
+Cliente 1590,Fibra,Femenino,21/10/1989,Madrid,feb-20,"  77,52 € ",10,9
+Cliente 1591,Móvil + Fijo,Masculino,6/8/1968,Barcelona,feb-20,"  55,12 € ",8,8
+Cliente 1592,ADSL,Masculino,20/7/1968,Madrid,feb-20,"  60,00 € ",0,3
+Cliente 1593,Fibra,Masculino,27/4/1950,Bilbao,feb-20,"  75,00 € ",0,7
+Cliente 1594,Móvil,Masculino,25/9/1966,Andalucía,feb-20,"  37,44 € ",7,8
+Cliente 1595,ADSL,Femenino,16/3/1962,Bilbao,feb-20,"  51,00 € ",0,9
+Cliente 1596,ADSL,Femenino,12/6/1956,Barcelona,feb-20,"  60,00 € ",2,3
+Cliente 1597,Móvil + Fijo,Femenino,27/6/1955,Madrid,feb-20,"  60,00 € ",3,2
+Cliente 1598,Fibra,Masculino,7/12/1990,Madrid,feb-20,"  81,12 € ",7,9
+Cliente 1599,Móvil,Femenino,18/7/1969,Barcelona,feb-20,"  21,21 € ",5,5
+Cliente 16,Móvil,Femenino,15/10/1991,Castilla y León,feb-20,"  39,00 € ",2,7
+Cliente 160,Móvil + Fijo,Masculino,30/11/1964,Santander,feb-20,"  50,00 € ",0,2
+Cliente 1600,Móvil + Fijo,Masculino,25/8/1992,Madrid,feb-20,"  56,00 € ",2,6
+Cliente 1601,Móvil,Femenino,11/7/1973,Castilla y León,feb-20,"  31,00 € ",2,6
+Cliente 1602,Móvil,Masculino,11/11/1987,Castilla y León,feb-20,"  35,70 € ",7,7
+Cliente 1603,Móvil,Femenino,21/6/1979,Castilla La Mancha,feb-20,"  49,35 € ",8,5
+Cliente 1604,Móvil,Masculino,9/10/1991,Castilla y León,feb-20,"  29,00 € ",0,7
+Cliente 1605,Móvil,Masculino,19/10/1956,Castilla y León,feb-20,"  22,00 € ",4,6
+Cliente 1606,Móvil,Masculino,8/1/1956,Andalucía,feb-20,"  31,00 € ",3,2
+Cliente 1607,Móvil,Masculino,28/4/1980,Castilla y León,feb-20,"  25,75 € ",8,3
+Cliente 1608,Fibra,Femenino,21/4/1976,Castilla y León,feb-20,"  91,00 € ",3,2
+Cliente 1609,ADSL,Masculino,14/3/1970,Andalucía,feb-20,"  48,48 € ",7,1
+Cliente 161,Móvil,Masculino,21/10/1958,Castilla La Mancha,feb-20,"  52,02 € ",5,8
+Cliente 1610,Móvil,Masculino,23/1/1981,Bilbao,feb-20,"  27,00 € ",3,8
+Cliente 1611,Móvil,Femenino,7/7/1966,Galicia,feb-20,"  48,00 € ",3,4
+Cliente 1612,Voz IP,Femenino,6/12/1975,Madrid,feb-20,"  88,40 € ",5,3
+Cliente 1613,Voz IP,Masculino,11/7/1964,Madrid,feb-20,"  73,50 € ",8,1
+Cliente 1614,Móvil,Femenino,8/4/1959,Santander,feb-20,"  29,12 € ",7,7
+Cliente 1615,Móvil,Femenino,23/11/1962,Barcelona,feb-20,"  37,74 € ",5,1
+Cliente 1616,Móvil,Femenino,10/2/1963,Galicia,feb-20,"  50,47 € ",6,8
+Cliente 1617,Voz IP,Femenino,10/7/1992,Andalucía,feb-20,"  13,52 € ",9,9
+Cliente 1618,Voz IP,Masculino,11/6/1965,Santander,feb-20,"  4,04 € ",9,4
+Cliente 1619,ADSL,Femenino,30/4/1969,Valencia,feb-20,"  60,00 € ",4,5
+Cliente 162,Móvil + Fijo,Femenino,14/1/1990,Madrid,feb-20,"  52,00 € ",0,6
+Cliente 1620,Fibra,Femenino,17/3/1966,Madrid,feb-20,"  89,61 € ",9,2
+Cliente 1621,Móvil + Fijo,Masculino,1/3/1951,Castilla y León,feb-20,"  53,00 € ",0,7
+Cliente 1622,Fibra,Masculino,20/3/1972,Madrid,feb-20,"  93,00 € ",4,5
+Cliente 1623,Móvil,Masculino,13/2/1955,Castilla La Mancha,feb-20,"  53,04 € ",5,8
+Cliente 1624,Móvil,Femenino,2/5/1957,Bilbao,feb-20,"  20,20 € ",7,9
+Cliente 1625,Móvil,Femenino,27/2/1962,Valencia,feb-20,"  45,00 € ",4,7
+Cliente 1626,Móvil,Masculino,4/9/1966,Asturias,feb-20,"  52,00 € ",3,5
+Cliente 1627,Móvil,Femenino,13/11/1991,Madrid,feb-20,"  38,48 € ",6,7
+Cliente 1628,Voz IP,Masculino,23/11/1982,Madrid,feb-20,"  9,00 € ",1,8
+Cliente 1629,Móvil,Femenino,29/1/1964,Baleares,feb-20,"  31,50 € ",8,8
+Cliente 163,Móvil + Fijo,Femenino,14/1/1956,Baleares,feb-20,"  59,00 € ",0,8
+Cliente 1630,Móvil + Fijo,Femenino,4/2/1981,Baleares,feb-20,"  54,06 € ",5,4
+Cliente 1631,ADSL,Masculino,25/7/1958,Bilbao,feb-20,"  56,00 € ",1,9
+Cliente 1632,Móvil + Fijo,Femenino,23/11/1968,Barcelona,feb-20,"  55,12 € ",6,9
+Cliente 1633,Móvil,Femenino,3/10/1975,Andalucía,feb-20,"  31,31 € ",8,2
+Cliente 1634,Móvil,Femenino,28/6/1974,Madrid,feb-20,"  24,24 € ",7,3
+Cliente 1635,Móvil,Masculino,28/1/1992,Valencia,feb-20,"  49,00 € ",1,3
+Cliente 1636,Fibra,Femenino,8/10/1952,Santander,feb-20,"  80,00 € ",3,7
+Cliente 1637,Móvil,Femenino,13/3/1978,Andalucía,feb-20,"  38,11 € ",9,2
+Cliente 1638,Móvil + Fijo,Masculino,28/9/1984,Barcelona,feb-20,"  58,80 € ",8,2
+Cliente 1639,Móvil,Femenino,16/10/1960,Baleares,feb-20,"  49,00 € ",1,1
+Cliente 164,Móvil,Femenino,17/7/1974,Barcelona,feb-20,"  53,00 € ",2,6
+Cliente 1640,Fibra,Femenino,15/6/1982,Castilla La Mancha,feb-20,"  73,00 € ",2,6
+Cliente 1641,Móvil,Femenino,2/1/1979,Barcelona,feb-20,"  58,00 € ",2,2
+Cliente 1642,ADSL,Masculino,21/12/1982,Galicia,feb-20,"  40,00 € ",3,1
+Cliente 1643,Móvil,Femenino,1/2/1980,Castilla La Mancha,feb-20,"  44,10 € ",7,2
+Cliente 1644,Fibra,Masculino,5/11/1976,Asturias,feb-20,"  88,88 € ",6,4
+Cliente 1645,Móvil + Fijo,Masculino,3/9/1991,Santander,feb-20,"  51,50 € ",8,6
+Cliente 1646,Móvil,Femenino,18/10/1989,Andalucía,feb-20,"  23,00 € ",1,6
+Cliente 1647,Fibra,Femenino,22/11/1976,Bilbao,feb-20,"  89,00 € ",4,6
+Cliente 1648,Móvil,Femenino,14/7/1962,Galicia,feb-20,"  56,16 € ",9,9
+Cliente 1649,Móvil,Femenino,8/9/1962,Bilbao,feb-20,"  39,78 € ",9,6
+Cliente 165,ADSL,Femenino,24/3/1969,Barcelona,feb-20,"  61,36 € ",10,2
+Cliente 1650,Fibra,Masculino,10/9/1990,Madrid,feb-20,"  84,46 € ",9,3
+Cliente 1651,Móvil,Femenino,21/2/1976,Valencia,feb-20,"  54,08 € ",5,5
+Cliente 1652,ADSL,Femenino,3/9/1955,Madrid,feb-20,"  46,35 € ",5,1
+Cliente 1653,ADSL,Masculino,29/4/1990,Castilla La Mancha,feb-20,"  49,98 € ",9,9
+Cliente 1654,Móvil + Fijo,Femenino,6/3/1957,Barcelona,feb-20,"  57,00 € ",4,2
+Cliente 1655,ADSL,Femenino,26/12/1955,Barcelona,feb-20,"  54,00 € ",4,9
+Cliente 1656,Móvil + Fijo,Masculino,11/3/1979,Madrid,feb-20,"  51,00 € ",4,1
+Cliente 1657,Móvil,Masculino,27/11/1972,Bilbao,feb-20,"  47,84 € ",6,2
+Cliente 1658,Móvil,Masculino,10/8/1955,Madrid,feb-20,"  58,58 € ",10,8
+Cliente 1659,Móvil + Fijo,Femenino,25/10/1973,Barcelona,feb-20,"  53,00 € ",1,2
+Cliente 166,Móvil,Femenino,13/12/1971,Baleares,feb-20,"  23,69 € ",8,8
+Cliente 1660,ADSL,Masculino,11/6/1963,Castilla y León,feb-20,"  58,00 € ",2,8
+Cliente 1661,Móvil + Fijo,Masculino,13/9/1970,Madrid,feb-20,"  58,71 € ",9,9
+Cliente 1662,Móvil,Masculino,6/3/1994,Santander,feb-20,"  23,00 € ",2,1
+Cliente 1663,Fibra,Masculino,13/2/1963,Barcelona,feb-20,"  86,10 € ",10,4
+Cliente 1664,ADSL,Masculino,29/11/1981,Bilbao,feb-20,"  60,90 € ",9,8
+Cliente 1665,Móvil + Fijo,Femenino,30/4/1951,Baleares,feb-20,"  59,16 € ",8,9
+Cliente 1666,Móvil,Femenino,28/6/1986,Baleares,feb-20,"  54,54 € ",10,2
+Cliente 1667,Móvil,Femenino,24/9/1954,Castilla La Mancha,feb-20,"  43,00 € ",3,8
+Cliente 1668,Móvil + Fijo,Femenino,30/6/1971,Galicia,feb-20,"  51,00 € ",1,9
+Cliente 1669,Móvil,Masculino,18/1/1966,Andalucía,feb-20,"  44,72 € ",6,5
+Cliente 167,Móvil,Masculino,7/2/1951,Valencia,feb-20,"  53,00 € ",2,8
+Cliente 1670,ADSL,Masculino,27/7/1954,Castilla y León,feb-20,"  49,49 € ",5,7
+Cliente 1671,Móvil + Fijo,Femenino,25/1/1978,Asturias,feb-20,"  53,00 € ",1,6
+Cliente 1672,Móvil,Masculino,14/9/1958,Asturias,feb-20,"  34,32 € ",7,2
+Cliente 1673,Móvil,Femenino,23/8/1957,Madrid,feb-20,"  55,00 € ",1,8
+Cliente 1674,Móvil,Masculino,17/6/1987,Valencia,feb-20,"  39,00 € ",0,4
+Cliente 1675,Móvil,Femenino,20/4/1964,Madrid,feb-20,"  38,85 € ",8,3
+Cliente 1676,Móvil + Fijo,Masculino,16/5/1961,Galicia,feb-20,"  55,00 € ",4,6
+Cliente 1677,Móvil,Masculino,8/2/1968,Madrid,feb-20,"  32,00 € ",4,1
+Cliente 1678,Móvil,Femenino,2/10/1968,Santander,feb-20,"  46,00 € ",3,7
+Cliente 1679,ADSL,Masculino,12/8/1975,Andalucía,feb-20,"  67,67 € ",9,7
+Cliente 168,Móvil,Masculino,20/11/1978,Santander,feb-20,"  52,00 € ",4,6
+Cliente 1680,Móvil + Fijo,Femenino,14/5/1978,Valencia,feb-20,"  56,00 € ",2,8
+Cliente 1681,Fibra,Masculino,2/6/1994,Santander,feb-20,"  82,00 € ",0,3
+Cliente 1682,ADSL,Femenino,27/5/1982,Madrid,feb-20,"  62,22 € ",5,6
+Cliente 1683,Móvil + Fijo,Femenino,14/7/1977,Valencia,feb-20,"  54,00 € ",0,6
+Cliente 1684,Móvil + Fijo,Femenino,18/12/1980,Santander,feb-20,"  58,00 € ",4,1
+Cliente 1685,Móvil,Masculino,17/2/1980,Asturias,feb-20,"  35,36 € ",5,5
+Cliente 1686,ADSL,Femenino,7/2/1961,Valencia,feb-20,"  55,08 € ",10,3
+Cliente 1687,Móvil,Femenino,25/5/1960,Santander,feb-20,"  20,60 € ",8,3
+Cliente 1688,Móvil,Masculino,10/1/1964,Asturias,feb-20,"  34,00 € ",2,7
+Cliente 1689,Móvil,Masculino,19/4/1987,Galicia,feb-20,"  29,00 € ",4,9
+Cliente 169,Móvil + Fijo,Femenino,29/10/1956,Madrid,feb-20,"  57,20 € ",7,7
+Cliente 1690,Móvil,Masculino,28/3/1984,Madrid,feb-20,"  39,14 € ",9,4
+Cliente 1691,ADSL,Femenino,12/4/1984,Andalucía,feb-20,"  43,26 € ",10,3
+Cliente 1692,Móvil + Fijo,Femenino,24/9/1952,Castilla y León,feb-20,"  52,00 € ",2,2
+Cliente 1693,Voz IP,Femenino,7/6/1980,Baleares,feb-20,"  62,00 € ",2,5
+Cliente 1694,Fibra,Femenino,5/4/1967,Valencia,feb-20,"  99,75 € ",9,4
+Cliente 1695,Móvil,Masculino,13/9/1961,Valencia,feb-20,"  37,00 € ",4,2
+Cliente 1696,Móvil,Masculino,1/10/1978,Madrid,feb-20,"  36,00 € ",0,6
+Cliente 1697,Móvil,Masculino,30/11/1983,Bilbao,feb-20,"  20,00 € ",0,9
+Cliente 1698,Móvil,Femenino,7/2/1990,Castilla La Mancha,feb-20,"  27,00 € ",2,9
+Cliente 1699,Móvil,Femenino,20/4/1959,Santander,feb-20,"  39,39 € ",10,2
+Cliente 17,Móvil,Femenino,31/7/1975,Barcelona,feb-20,"  48,41 € ",9,4
+Cliente 170,ADSL,Femenino,16/8/1958,Andalucía,feb-20,"  61,80 € ",6,4
+Cliente 1700,Móvil,Femenino,21/2/1972,Castilla y León,feb-20,"  49,00 € ",2,5
+Cliente 1701,Móvil + Fijo,Masculino,3/3/1957,Baleares,feb-20,"  50,00 € ",2,9
+Cliente 1702,Móvil,Femenino,19/11/1992,Barcelona,feb-20,"  45,00 € ",4,2
+Cliente 1703,Móvil + Fijo,Femenino,13/10/1993,Barcelona,feb-20,"  51,00 € ",2,3
+Cliente 1704,Móvil,Masculino,14/6/1962,Valencia,feb-20,"  23,00 € ",4,6
+Cliente 1705,Móvil,Femenino,21/10/1959,Madrid,feb-20,"  29,29 € ",8,8
+Cliente 1706,Móvil + Fijo,Femenino,16/12/1975,Madrid,feb-20,"  58,14 € ",7,3
+Cliente 1707,ADSL,Masculino,18/4/1969,Barcelona,feb-20,"  52,52 € ",10,3
+Cliente 1708,Voz IP,Masculino,26/10/1964,Madrid,feb-20,"  42,00 € ",3,9
+Cliente 1709,Móvil,Masculino,9/3/1988,Castilla La Mancha,feb-20,"  49,00 € ",2,2
+Cliente 171,Móvil,Masculino,7/11/1987,Valencia,feb-20,"  30,00 € ",0,9
+Cliente 1710,ADSL,Femenino,21/12/1979,Barcelona,feb-20,"  41,20 € ",9,1
+Cliente 1711,Móvil,Femenino,10/5/1964,Barcelona,feb-20,"  53,04 € ",10,8
+Cliente 1712,Móvil,Femenino,25/3/1970,Castilla y León,feb-20,"  38,00 € ",4,8
+Cliente 1713,Móvil,Masculino,28/1/1982,Castilla La Mancha,feb-20,"  33,00 € ",3,7
+Cliente 1714,ADSL,Masculino,24/3/1972,Andalucía,feb-20,"  60,00 € ",2,1
+Cliente 1715,ADSL,Femenino,11/10/1970,Baleares,feb-20,"  45,76 € ",8,8
+Cliente 1716,Móvil,Masculino,11/7/1978,Galicia,feb-20,"  38,48 € ",9,4
+Cliente 1717,Móvil + Fijo,Femenino,11/8/1987,Barcelona,feb-20,"  59,28 € ",7,6
+Cliente 1718,Móvil,Masculino,8/10/1972,Barcelona,feb-20,"  52,00 € ",2,6
+Cliente 1719,Móvil,Femenino,15/6/1988,Madrid,feb-20,"  38,00 € ",0,5
+Cliente 172,Móvil + Fijo,Femenino,14/4/1982,Madrid,feb-20,"  60,60 € ",5,1
+Cliente 1720,Móvil,Masculino,2/4/1989,Castilla y León,feb-20,"  54,06 € ",5,3
+Cliente 1721,ADSL,Masculino,28/11/1958,Galicia,feb-20,"  52,50 € ",10,5
+Cliente 1722,Móvil,Femenino,14/10/1970,Asturias,feb-20,"  31,00 € ",3,5
+Cliente 1723,ADSL,Masculino,22/10/1983,Barcelona,feb-20,"  44,88 € ",10,6
+Cliente 1724,Móvil,Masculino,14/4/1989,Santander,feb-20,"  50,00 € ",2,9
+Cliente 1725,Móvil,Masculino,9/3/1959,Galicia,feb-20,"  59,00 € ",1,1
+Cliente 1726,Móvil,Masculino,5/7/1983,Castilla La Mancha,feb-20,"  29,00 € ",3,9
+Cliente 1727,Móvil + Fijo,Femenino,3/8/1967,Bilbao,feb-20,"  59,59 € ",10,5
+Cliente 1728,Móvil,Femenino,18/9/1994,Barcelona,feb-20,"  32,55 € ",5,7
+Cliente 1729,Móvil,Masculino,6/10/1976,Galicia,feb-20,"  21,63 € ",5,2
+Cliente 173,Móvil,Masculino,8/6/1967,Andalucía,feb-20,"  48,48 € ",7,4
+Cliente 1730,Móvil,Femenino,19/9/1963,Barcelona,feb-20,"  28,00 € ",0,1
+Cliente 1731,Móvil,Femenino,19/6/1959,Castilla y León,feb-20,"  51,51 € ",7,7
+Cliente 1732,Móvil + Fijo,Masculino,16/11/1976,Valencia,feb-20,"  51,00 € ",1,6
+Cliente 1733,Móvil,Masculino,7/7/1969,Galicia,feb-20,"  29,00 € ",4,4
+Cliente 1734,Móvil,Femenino,14/6/1953,Bilbao,feb-20,"  20,80 € ",9,5
+Cliente 1735,Voz IP,Femenino,19/3/1983,Madrid,feb-20,"  45,00 € ",0,1
+Cliente 1736,ADSL,Masculino,11/8/1968,Bilbao,feb-20,"  43,68 € ",5,7
+Cliente 1737,Móvil + Fijo,Femenino,18/6/1979,Andalucía,feb-20,"  58,58 € ",6,3
+Cliente 1738,ADSL,Femenino,23/4/1958,Andalucía,feb-20,"  51,51 € ",8,9
+Cliente 1739,Móvil + Fijo,Femenino,18/7/1972,Valencia,feb-20,"  57,57 € ",10,8
+Cliente 174,Móvil,Masculino,6/8/1968,Bilbao,feb-20,"  32,24 € ",8,8
+Cliente 1740,Móvil,Masculino,18/3/1987,Valencia,feb-20,"  40,00 € ",2,4
+Cliente 1741,Móvil + Fijo,Masculino,23/3/1970,Santander,feb-20,"  60,77 € ",10,6
+Cliente 1742,Móvil + Fijo,Masculino,9/1/1993,Barcelona,feb-20,"  59,00 € ",1,2
+Cliente 1743,ADSL,Masculino,23/9/1983,Castilla La Mancha,feb-20,"  66,66 € ",8,6
+Cliente 1744,Fibra,Masculino,22/2/1973,Asturias,feb-20,"  83,00 € ",1,8
+Cliente 1745,Móvil + Fijo,Masculino,15/1/1989,Barcelona,feb-20,"  52,00 € ",2,2
+Cliente 1746,Móvil + Fijo,Masculino,30/1/1956,Barcelona,feb-20,"  57,00 € ",2,5
+Cliente 1747,Móvil + Fijo,Masculino,22/10/1962,Barcelona,feb-20,"  52,52 € ",7,7
+Cliente 1748,Móvil,Femenino,29/1/1981,Barcelona,feb-20,"  50,00 € ",4,7
+Cliente 1749,ADSL,Femenino,12/1/1993,Baleares,feb-20,"  53,04 € ",6,7
+Cliente 175,Móvil,Femenino,13/12/1973,Madrid,feb-20,"  32,96 € ",8,7
+Cliente 1750,Móvil,Femenino,21/4/1974,Santander,feb-20,"  22,22 € ",7,6
+Cliente 1751,Fibra,Femenino,23/9/1959,Madrid,feb-20,"  91,00 € ",1,9
+Cliente 1752,Móvil + Fijo,Masculino,9/8/1954,Madrid,feb-20,"  60,18 € ",10,5
+Cliente 1753,Móvil,Masculino,25/6/1951,Bilbao,feb-20,"  43,05 € ",6,5
+Cliente 1754,ADSL,Femenino,9/1/1984,Asturias,feb-20,"  54,00 € ",0,6
+Cliente 1755,Móvil + Fijo,Masculino,2/8/1955,Barcelona,feb-20,"  61,36 € ",8,4
+Cliente 1756,Fibra,Masculino,10/11/1985,Andalucía,feb-20,"  80,85 € ",5,1
+Cliente 1758,Móvil,Femenino,4/1/1970,Andalucía,feb-20,"  34,00 € ",1,6
+Cliente 1759,Móvil,Femenino,7/6/1986,Castilla y León,feb-20,"  31,93 € ",7,6
+Cliente 176,Voz IP,Femenino,16/6/1975,Baleares,feb-20,"  11,22 € ",10,3
+Cliente 1760,Móvil + Fijo,Femenino,31/8/1956,Bilbao,feb-20,"  56,00 € ",3,6
+Cliente 1762,Móvil,Masculino,17/1/1978,Madrid,feb-20,"  56,00 € ",0,4
+Cliente 1763,Voz IP,Femenino,1/10/1966,Madrid,feb-20,"  11,33 € ",9,1
+Cliente 1764,Móvil,Femenino,6/1/1985,Galicia,feb-20,"  28,28 € ",9,2
+Cliente 1765,Móvil,Masculino,5/12/1978,Madrid,feb-20,"  38,00 € ",1,3
+Cliente 1766,Móvil,Masculino,31/7/1969,Barcelona,feb-20,"  46,00 € ",1,3
+Cliente 1767,Móvil,Femenino,10/10/1968,Madrid,feb-20,"  31,31 € ",10,7
+Cliente 1768,Fibra,Femenino,2/4/1966,Barcelona,feb-20,"  91,00 € ",1,7
+Cliente 1769,Móvil,Masculino,8/6/1967,Barcelona,feb-20,"  27,81 € ",8,8
+Cliente 177,ADSL,Femenino,27/3/1977,Baleares,feb-20,"  54,00 € ",4,7
+Cliente 1770,Móvil,Masculino,11/5/1981,Barcelona,feb-20,"  53,04 € ",7,2
+Cliente 1771,Voz IP,Femenino,18/6/1976,Barcelona,feb-20,"  86,86 € ",5,1
+Cliente 1772,Móvil,Masculino,21/4/1951,Galicia,feb-20,"  30,00 € ",2,6
+Cliente 1773,Móvil,Femenino,21/10/1986,Galicia,feb-20,"  29,29 € ",8,4
+Cliente 1774,Voz IP,Masculino,19/12/1973,Madrid,feb-20,"  29,29 € ",6,5
+Cliente 1775,Móvil,Femenino,21/6/1983,Barcelona,feb-20,"  48,00 € ",4,4
+Cliente 1776,Móvil,Femenino,6/7/1982,Madrid,feb-20,"  42,00 € ",1,9
+Cliente 1778,Móvil,Femenino,2/11/1962,Castilla y León,feb-20,"  48,41 € ",10,3
+Cliente 1779,Fibra,Femenino,13/6/1959,Castilla La Mancha,feb-20,"  79,56 € ",7,5
+Cliente 178,Móvil,Femenino,11/10/1984,Valencia,feb-20,"  35,00 € ",1,9
+Cliente 1780,Móvil + Fijo,Masculino,7/10/1993,Castilla y León,feb-20,"  51,00 € ",4,8
+Cliente 1781,ADSL,Masculino,20/5/1964,Madrid,feb-20,"  64,00 € ",1,9
+Cliente 1782,ADSL,Masculino,3/7/1992,Asturias,feb-20,"  46,92 € ",8,2
+Cliente 1783,Móvil,Masculino,9/3/1964,Madrid,feb-20,"  51,00 € ",0,7
+Cliente 1784,ADSL,Masculino,8/9/1967,Valencia,feb-20,"  57,68 € ",7,1
+Cliente 1785,Móvil,Femenino,18/1/1977,Madrid,feb-20,"  38,00 € ",2,2
+Cliente 1786,Móvil + Fijo,Femenino,29/2/1952,Castilla La Mancha,feb-20,"  59,00 € ",2,4
+Cliente 1787,Móvil,Masculino,22/10/1983,Valencia,feb-20,"  32,00 € ",2,9
+Cliente 1788,ADSL,Masculino,26/7/1988,Barcelona,feb-20,"  59,16 € ",9,4
+Cliente 1789,ADSL,Masculino,25/9/1968,Madrid,feb-20,"  59,85 € ",10,1
+Cliente 179,ADSL,Femenino,23/6/1991,Madrid,feb-20,"  43,00 € ",2,1
+Cliente 1790,Móvil,Femenino,24/11/1960,Madrid,feb-20,"  33,33 € ",7,6
+Cliente 1791,ADSL,Masculino,26/6/1974,Baleares,feb-20,"  58,80 € ",10,6
+Cliente 1792,ADSL,Femenino,25/12/1974,Asturias,feb-20,"  65,52 € ",5,1
+Cliente 1793,Voz IP,Masculino,8/8/1961,Madrid,feb-20,"  10,00 € ",2,5
+Cliente 1794,Voz IP,Masculino,23/9/1977,Barcelona,feb-20,"  14,70 € ",6,6
+Cliente 1795,Móvil + Fijo,Masculino,9/5/1958,Castilla y León,feb-20,"  60,60 € ",5,4
+Cliente 1796,ADSL,Masculino,15/11/1969,Madrid,feb-20,"  50,50 € ",5,9
+Cliente 1797,Móvil,Femenino,21/9/1951,Andalucía,feb-20,"  36,40 € ",6,2
+Cliente 1798,Móvil,Masculino,10/10/1969,Baleares,feb-20,"  21,63 € ",5,2
+Cliente 1799,Fibra,Femenino,17/8/1973,Bilbao,feb-20,"  73,13 € ",10,1
+Cliente 18,Móvil + Fijo,Masculino,31/7/1992,Madrid,feb-20,"  55,00 € ",0,9
+Cliente 180,Fibra,Femenino,14/1/1959,Castilla La Mancha,feb-20,"  77,77 € ",9,9
+Cliente 1800,ADSL,Femenino,15/10/1957,Galicia,feb-20,"  45,15 € ",8,3
+Cliente 1801,Móvil + Fijo,Masculino,21/11/1983,Bilbao,feb-20,"  53,04 € ",7,9
+Cliente 1802,Móvil,Masculino,20/7/1981,Madrid,feb-20,"  22,88 € ",9,1
+Cliente 1803,Voz IP,Femenino,13/5/1985,Madrid,feb-20,"  38,11 € ",7,5
+Cliente 1804,Móvil,Femenino,16/8/1986,Valencia,feb-20,"  34,68 € ",9,4
+Cliente 1805,Móvil,Masculino,29/1/1972,Valencia,feb-20,"  53,55 € ",7,4
+Cliente 1806,Móvil + Fijo,Femenino,18/9/1958,Galicia,feb-20,"  50,00 € ",3,6
+Cliente 1807,Voz IP,Femenino,28/2/1969,Barcelona,feb-20,"  90,90 € ",7,5
+Cliente 1808,Móvil,Femenino,10/6/1955,Barcelona,feb-20,"  26,00 € ",4,4
+Cliente 1809,Móvil,Masculino,28/1/1955,Madrid,feb-20,"  23,10 € ",7,8
+Cliente 181,ADSL,Femenino,24/9/1959,Andalucía,feb-20,"  47,00 € ",0,3
+Cliente 1811,Fibra,Femenino,7/8/1972,Andalucía,feb-20,"  93,00 € ",4,4
+Cliente 1812,Voz IP,Masculino,7/3/1966,Castilla La Mancha,feb-20,"  67,00 € ",2,8
+Cliente 1813,Fibra,Masculino,6/8/1990,Valencia,feb-20,"  80,00 € ",3,5
+Cliente 1814,Móvil,Masculino,16/7/1968,Barcelona,feb-20,"  27,27 € ",5,9
+Cliente 1815,Fibra,Masculino,24/6/1989,Galicia,feb-20,"  74,00 € ",3,5
+Cliente 1816,Fibra,Masculino,20/5/1974,Santander,feb-20,"  95,88 € ",10,7
+Cliente 1817,Móvil,Masculino,10/5/1978,Galicia,feb-20,"  56,10 € ",7,2
+Cliente 1818,Móvil + Fijo,Masculino,18/11/1988,Barcelona,feb-20,"  55,65 € ",6,7
+Cliente 1819,ADSL,Femenino,27/1/1982,Castilla y León,feb-20,"  40,00 € ",2,8
+Cliente 182,Móvil + Fijo,Masculino,8/2/1955,Asturias,feb-20,"  55,00 € ",2,9
+Cliente 1820,Voz IP,Femenino,29/5/1973,Andalucía,feb-20,"  41,00 € ",2,7
+Cliente 1821,Móvil + Fijo,Masculino,24/5/1987,Baleares,feb-20,"  59,16 € ",8,9
+Cliente 1822,ADSL,Masculino,5/10/1984,Madrid,feb-20,"  45,76 € ",6,3
+Cliente 1823,Móvil + Fijo,Femenino,2/11/1975,Bilbao,feb-20,"  59,00 € ",1,9
+Cliente 1824,Móvil + Fijo,Femenino,8/2/1971,Baleares,feb-20,"  55,65 € ",9,4
+Cliente 1825,Móvil,Masculino,19/2/1972,Madrid,feb-20,"  27,00 € ",2,3
+Cliente 1826,Voz IP,Masculino,2/5/1953,Galicia,feb-20,"  19,00 € ",4,7
+Cliente 1827,Móvil + Fijo,Masculino,20/3/1968,Barcelona,feb-20,"  56,16 € ",10,7
+Cliente 1828,Móvil,Femenino,31/8/1987,Castilla La Mancha,feb-20,"  34,00 € ",4,8
+Cliente 1829,Móvil,Masculino,26/4/1994,Galicia,feb-20,"  33,99 € ",6,8
+Cliente 183,Móvil,Masculino,27/4/1973,Asturias,feb-20,"  50,96 € ",7,5
+Cliente 1830,Móvil + Fijo,Femenino,11/11/1950,Bilbao,feb-20,"  51,00 € ",6,6
+Cliente 1831,Móvil,Masculino,10/1/1980,Barcelona,feb-20,"  20,00 € ",0,1
+Cliente 1832,Móvil,Femenino,18/4/1970,Andalucía,feb-20,"  31,50 € ",10,9
+Cliente 1833,Móvil,Femenino,27/11/1983,Castilla La Mancha,feb-20,"  43,00 € ",1,6
+Cliente 1834,ADSL,Femenino,16/2/1953,Barcelona,feb-20,"  53,00 € ",4,1
+Cliente 1835,Móvil,Femenino,9/11/1971,Andalucía,feb-20,"  39,00 € ",2,1
+Cliente 1836,ADSL,Masculino,3/5/1970,Baleares,feb-20,"  42,42 € ",10,8
+Cliente 1837,Móvil,Femenino,3/4/1957,Bilbao,feb-20,"  29,58 € ",7,5
+Cliente 1838,Móvil + Fijo,Femenino,17/4/1964,Andalucía,feb-20,"  58,24 € ",7,6
+Cliente 1839,Móvil,Masculino,9/9/1952,Barcelona,feb-20,"  20,00 € ",4,7
+Cliente 184,Voz IP,Masculino,20/11/1983,Castilla y León,feb-20,"  37,80 € ",8,2
+Cliente 1840,Fibra,Femenino,31/7/1951,Barcelona,feb-20,"  94,50 € ",7,1
+Cliente 1841,Móvil,Femenino,17/12/1952,Baleares,feb-20,"  46,00 € ",4,6
+Cliente 1842,Móvil + Fijo,Masculino,9/11/1978,Madrid,feb-20,"  58,71 € ",9,2
+Cliente 1843,Voz IP,Masculino,11/12/1981,Castilla La Mancha,feb-20,"  64,00 € ",4,1
+Cliente 1844,ADSL,Masculino,24/11/1950,Barcelona,feb-20,"  49,00 € ",4,5
+Cliente 1846,Móvil,Masculino,7/10/1989,Barcelona,feb-20,"  48,00 € ",4,3
+Cliente 1847,Voz IP,Femenino,12/2/1954,Galicia,feb-20,"  56,10 € ",8,7
+Cliente 1848,Móvil,Femenino,7/1/1963,Bilbao,feb-20,"  57,00 € ",2,4
+Cliente 1849,Móvil + Fijo,Femenino,3/4/1954,Castilla La Mancha,feb-20,"  52,00 € ",1,3
+Cliente 185,Móvil,Femenino,20/10/1981,Asturias,feb-20,"  33,00 € ",1,1
+Cliente 1850,Móvil + Fijo,Masculino,11/9/1983,Valencia,feb-20,"  52,00 € ",3,8
+Cliente 1851,Móvil,Masculino,31/1/1974,Baleares,feb-20,"  53,53 € ",10,6
+Cliente 1852,Móvil,Femenino,2/3/1986,Galicia,feb-20,"  36,00 € ",2,8
+Cliente 1853,Móvil,Masculino,14/11/1983,Santander,feb-20,"  42,00 € ",1,2
+Cliente 1854,Móvil + Fijo,Femenino,11/6/1956,Castilla y León,feb-20,"  52,50 € ",8,4
+Cliente 1855,Móvil,Femenino,13/3/1985,Madrid,feb-20,"  48,96 € ",7,2
+Cliente 1856,Móvil,Femenino,4/8/1965,Galicia,feb-20,"  56,16 € ",6,3
+Cliente 1857,Móvil,Femenino,17/12/1993,Valencia,feb-20,"  29,00 € ",2,1
+Cliente 1858,Móvil,Masculino,13/10/1983,Valencia,feb-20,"  22,44 € ",9,7
+Cliente 1859,Voz IP,Masculino,16/9/1990,Santander,feb-20,"  3,12 € ",6,9
+Cliente 186,Móvil + Fijo,Masculino,2/3/1969,Santander,feb-20,"  53,00 € ",3,1
+Cliente 1860,Voz IP,Masculino,19/11/1962,Barcelona,feb-20,"  55,12 € ",8,4
+Cliente 1861,ADSL,Femenino,10/12/1967,Barcelona,feb-20,"  65,00 € ",1,9
+Cliente 1862,Móvil,Femenino,6/12/1955,Andalucía,feb-20,"  35,70 € ",6,8
+Cliente 1863,Móvil,Femenino,21/2/1991,Barcelona,feb-20,"  30,30 € ",5,9
+Cliente 1864,Móvil + Fijo,Masculino,17/3/1981,Galicia,feb-20,"  54,06 € ",9,3
+Cliente 1865,Móvil,Femenino,13/4/1971,Barcelona,feb-20,"  57,57 € ",5,7
+Cliente 1866,Móvil,Masculino,9/11/1985,Asturias,feb-20,"  26,52 € ",7,3
+Cliente 1867,Móvil,Masculino,9/9/1973,Bilbao,feb-20,"  58,71 € ",5,9
+Cliente 1868,ADSL,Masculino,22/10/1961,Andalucía,feb-20,"  51,00 € ",0,8
+Cliente 1869,Voz IP,Femenino,10/10/1965,Barcelona,feb-20,"  78,00 € ",4,9
+Cliente 187,ADSL,Masculino,29/1/1973,Barcelona,feb-20,"  50,00 € ",3,1
+Cliente 1870,Móvil,Femenino,18/5/1968,Bilbao,feb-20,"  34,00 € ",2,8
+Cliente 1871,Fibra,Masculino,5/8/1970,Santander,feb-20,"  80,00 € ",0,4
+Cliente 1872,Móvil,Masculino,27/6/1993,Castilla La Mancha,feb-20,"  43,00 € ",1,7
+Cliente 1873,Móvil,Masculino,18/2/1955,Castilla y León,feb-20,"  54,00 € ",3,1
+Cliente 1874,Móvil,Femenino,28/3/1992,Madrid,feb-20,"  28,35 € ",9,3
+Cliente 1875,ADSL,Masculino,28/1/1987,Madrid,feb-20,"  48,00 € ",3,5
+Cliente 1876,ADSL,Femenino,2/5/1975,Madrid,feb-20,"  45,00 € ",0,8
+Cliente 1877,Móvil + Fijo,Masculino,29/8/1963,Castilla y León,feb-20,"  51,00 € ",4,8
+Cliente 1878,ADSL,Femenino,10/8/1969,Castilla y León,feb-20,"  60,60 € ",7,1
+Cliente 1879,Móvil + Fijo,Masculino,15/3/1958,Castilla y León,feb-20,"  54,00 € ",2,2
+Cliente 1880,ADSL,Femenino,15/1/1952,Baleares,feb-20,"  53,53 € ",10,9
+Cliente 1881,Móvil,Masculino,13/8/1980,Castilla y León,feb-20,"  34,00 € ",1,3
+Cliente 1882,Fibra,Masculino,17/12/1975,Santander,feb-20,"  80,00 € ",1,9
+Cliente 1884,Móvil,Femenino,26/11/1951,Barcelona,feb-20,"  22,22 € ",10,9
+Cliente 1885,Móvil + Fijo,Femenino,30/1/1964,Baleares,feb-20,"  56,10 € ",8,5
+Cliente 1886,Móvil,Femenino,28/3/1977,Baleares,feb-20,"  55,62 € ",5,5
+Cliente 1887,ADSL,Masculino,9/3/1973,Valencia,feb-20,"  70,38 € ",7,5
+Cliente 1888,Fibra,Femenino,27/6/1993,Andalucía,feb-20,"  77,00 € ",3,1
+Cliente 1889,Fibra,Masculino,12/4/1950,Valencia,feb-20,"  91,91 € ",7,1
+Cliente 189,ADSL,Femenino,1/2/1962,Castilla La Mancha,feb-20,"  44,72 € ",5,1
+Cliente 1890,Móvil + Fijo,Femenino,21/1/1953,Madrid,feb-20,"  55,12 € ",6,3
+Cliente 1891,Móvil,Masculino,7/3/1962,Castilla y León,feb-20,"  45,76 € ",10,7
+Cliente 1892,Móvil,Femenino,7/2/1992,Galicia,feb-20,"  51,51 € ",6,7
+Cliente 1893,Fibra,Masculino,17/6/1951,Barcelona,feb-20,"  75,75 € ",5,4
+Cliente 1894,Voz IP,Femenino,21/2/1965,Andalucía,feb-20,"  84,00 € ",1,9
+Cliente 1895,Móvil,Femenino,16/9/1974,Santander,feb-20,"  32,55 € ",8,4
+Cliente 1896,Móvil,Masculino,6/6/1969,Andalucía,feb-20,"  55,00 € ",0,6
+Cliente 1897,ADSL,Masculino,26/10/1967,Bilbao,feb-20,"  44,72 € ",5,3
+Cliente 1898,Móvil,Masculino,4/9/1991,Baleares,feb-20,"  58,00 € ",0,2
+Cliente 1899,Móvil + Fijo,Femenino,21/7/1978,Bilbao,feb-20,"  52,00 € ",4,9
+Cliente 19,ADSL,Femenino,30/3/1982,Barcelona,feb-20,"  65,00 € ",3,9
+Cliente 190,Móvil,Femenino,11/4/1974,Barcelona,feb-20,"  56,56 € ",9,2
+Cliente 1900,Móvil + Fijo,Femenino,16/3/1956,Bilbao,feb-20,"  55,12 € ",7,5
+Cliente 1901,Móvil,Masculino,16/1/1979,Barcelona,feb-20,"  28,84 € ",10,3
+Cliente 1902,Móvil,Masculino,5/2/1960,Madrid,feb-20,"  60,18 € ",6,3
+Cliente 1903,Móvil,Masculino,18/6/1979,Asturias,feb-20,"  30,90 € ",7,2
+Cliente 1904,Móvil,Femenino,8/5/1958,Barcelona,feb-20,"  38,48 € ",5,7
+Cliente 1905,ADSL,Femenino,23/4/1964,Santander,feb-20,"  53,00 € ",0,7
+Cliente 1906,Fibra,Masculino,8/8/1960,Madrid,feb-20,"  87,00 € ",1,7
+Cliente 1907,Móvil,Masculino,8/5/1969,Madrid,feb-20,"  54,08 € ",7,3
+Cliente 1908,ADSL,Masculino,17/11/1962,Andalucía,feb-20,"  61,36 € ",5,2
+Cliente 1909,Móvil,Masculino,1/8/1972,Santander,feb-20,"  45,32 € ",6,7
+Cliente 191,ADSL,Femenino,4/3/1971,Madrid,feb-20,"  66,95 € ",8,1
+Cliente 1910,Móvil + Fijo,Femenino,4/4/1956,Madrid,feb-20,"  53,00 € ",0,9
+Cliente 1911,ADSL,Masculino,11/12/1961,Asturias,feb-20,"  64,00 € ",4,6
+Cliente 1912,Voz IP,Femenino,10/12/1992,Madrid,feb-20,"  58,58 € ",5,3
+Cliente 1913,ADSL,Femenino,21/12/1989,Asturias,feb-20,"  49,44 € ",10,2
+Cliente 1914,ADSL,Femenino,25/2/1970,Barcelona,feb-20,"  69,00 € ",3,7
+Cliente 1915,Móvil,Masculino,24/8/1989,Barcelona,feb-20,"  52,00 € ",10,4
+Cliente 1916,Móvil + Fijo,Femenino,2/12/1994,Barcelona,feb-20,"  54,00 € ",2,2
+Cliente 1917,Móvil,Masculino,17/2/1973,Andalucía,feb-20,"  29,12 € ",5,5
+Cliente 1918,ADSL,Masculino,20/12/1983,Castilla La Mancha,feb-20,"  41,00 € ",3,1
+Cliente 1919,Móvil,Masculino,3/10/1980,Baleares,feb-20,"  44,00 € ",4,9
+Cliente 192,Móvil,Masculino,22/8/1954,Galicia,feb-20,"  33,28 € ",8,6
+Cliente 1920,Móvil,Femenino,28/7/1982,Barcelona,feb-20,"  25,00 € ",4,8
+Cliente 1921,ADSL,Masculino,13/3/1963,Baleares,feb-20,"  52,00 € ",0,4
+Cliente 1922,Voz IP,Masculino,5/7/1964,Barcelona,feb-20,"  47,00 € ",3,3
+Cliente 1923,Móvil + Fijo,Femenino,25/6/1952,Castilla La Mancha,feb-20,"  57,00 € ",0,6
+Cliente 1924,Móvil,Femenino,18/9/1981,Galicia,feb-20,"  33,00 € ",1,7
+Cliente 1925,ADSL,Femenino,10/8/1975,Santander,feb-20,"  50,47 € ",10,1
+Cliente 1926,Móvil,Masculino,10/10/1968,Castilla La Mancha,feb-20,"  57,75 € ",9,7
+Cliente 1927,Móvil + Fijo,Masculino,12/11/1963,Asturias,feb-20,"  55,12 € ",10,1
+Cliente 1928,Móvil,Femenino,19/3/1970,Madrid,feb-20,"  27,00 € ",2,4
+Cliente 1929,ADSL,Masculino,9/11/1986,Madrid,feb-20,"  59,00 € ",0,7
+Cliente 193,Móvil + Fijo,Masculino,5/8/1992,Asturias,feb-20,"  59,74 € ",8,8
+Cliente 1930,Móvil,Masculino,5/3/1950,Madrid,feb-20,"  48,30 € ",7,1
+Cliente 1931,Móvil + Fijo,Femenino,17/8/1951,Santander,feb-20,"  50,00 € ",0,9
+Cliente 1932,ADSL,Masculino,13/6/1972,Castilla La Mancha,feb-20,"  61,80 € ",8,2
+Cliente 1933,Voz IP,Masculino,4/4/1958,Asturias,feb-20,"  25,20 € ",10,9
+Cliente 1934,Móvil,Femenino,1/9/1993,Barcelona,feb-20,"  48,88 € ",5,3
+Cliente 1935,Móvil,Masculino,21/10/1975,Valencia,feb-20,"  58,71 € ",6,8
+Cliente 1936,Móvil,Femenino,7/1/1956,Santander,feb-20,"  61,80 € ",7,8
+Cliente 1937,Móvil,Femenino,30/11/1955,Madrid,feb-20,"  32,00 € ",1,1
+Cliente 1938,Móvil,Masculino,22/2/1979,Andalucía,feb-20,"  45,45 € ",9,3
+Cliente 1939,ADSL,Femenino,4/12/1974,Baleares,feb-20,"  55,55 € ",9,3
+Cliente 194,Móvil + Fijo,Masculino,7/11/1986,Barcelona,feb-20,"  59,00 € ",3,4
+Cliente 1940,ADSL,Femenino,2/9/1951,Castilla y León,feb-20,"  67,00 € ",4,7
+Cliente 1941,Móvil,Femenino,20/1/1973,Galicia,feb-20,"  37,44 € ",8,2
+Cliente 1942,ADSL,Femenino,6/12/1957,Valencia,feb-20,"  51,50 € ",6,6
+Cliente 1943,Móvil + Fijo,Masculino,27/2/1950,Baleares,feb-20,"  57,75 € ",7,6
+Cliente 1944,Móvil,Masculino,20/12/1952,Asturias,feb-20,"  44,00 € ",4,5
+Cliente 1945,Móvil + Fijo,Masculino,10/9/1974,Castilla La Mancha,feb-20,"  52,50 € ",7,4
+Cliente 1946,Móvil,Masculino,30/10/1988,Asturias,feb-20,"  43,00 € ",3,8
+Cliente 1947,Móvil + Fijo,Masculino,29/12/1977,Madrid,feb-20,"  62,40 € ",7,6
+Cliente 1948,Fibra,Masculino,20/12/1954,Galicia,feb-20,"  95,68 € ",10,3
+Cliente 1949,Móvil + Fijo,Femenino,2/3/1961,Baleares,feb-20,"  51,51 € ",7,2
+Cliente 195,Móvil + Fijo,Femenino,6/10/1951,Barcelona,feb-20,"  55,00 € ",0,7
+Cliente 1950,ADSL,Femenino,5/5/1950,Galicia,feb-20,"  56,10 € ",9,7
+Cliente 1951,Móvil,Femenino,1/7/1970,Bilbao,feb-20,"  32,64 € ",9,7
+Cliente 1952,Móvil,Femenino,19/4/1955,Bilbao,feb-20,"  61,36 € ",7,9
+Cliente 1953,Móvil,Masculino,30/11/1962,Bilbao,feb-20,"  23,92 € ",7,7
+Cliente 1954,Móvil + Fijo,Masculino,27/12/1970,Andalucía,feb-20,"  57,68 € ",5,8
+Cliente 1955,Móvil,Femenino,31/10/1986,Barcelona,feb-20,"  39,52 € ",10,5
+Cliente 1956,ADSL,Masculino,12/2/1991,Baleares,feb-20,"  43,00 € ",1,1
+Cliente 1957,Móvil + Fijo,Masculino,19/4/1954,Santander,feb-20,"  58,71 € ",5,5
+Cliente 1958,Móvil,Masculino,8/4/1960,Santander,feb-20,"  60,00 € ",1,1
+Cliente 1959,ADSL,Femenino,28/9/1963,Baleares,feb-20,"  47,00 € ",3,4
+Cliente 196,Móvil,Femenino,23/5/1968,Castilla y León,feb-20,"  21,84 € ",7,5
+Cliente 1960,Móvil,Masculino,17/11/1952,Barcelona,feb-20,"  35,00 € ",2,2
+Cliente 1961,Móvil + Fijo,Femenino,27/12/1992,Madrid,feb-20,"  55,00 € ",4,8
+Cliente 1962,Móvil,Masculino,6/3/1967,Santander,feb-20,"  53,04 € ",7,4
+Cliente 1963,Móvil,Masculino,5/5/1982,Barcelona,feb-20,"  24,48 € ",9,8
+Cliente 1964,Móvil,Masculino,9/12/1962,Galicia,feb-20,"  23,69 € ",6,2
+Cliente 1965,Móvil + Fijo,Masculino,14/8/1978,Madrid,feb-20,"  52,00 € ",10,8
+Cliente 1966,Móvil + Fijo,Masculino,11/7/1951,Asturias,feb-20,"  58,24 € ",5,7
+Cliente 1967,ADSL,Femenino,1/1/1953,Santander,feb-20,"  55,00 € ",0,1
+Cliente 1968,Móvil,Masculino,25/12/1960,Madrid,feb-20,"  46,00 € ",1,3
+Cliente 1969,ADSL,Masculino,17/3/1958,Andalucía,feb-20,"  57,00 € ",1,3
+Cliente 197,ADSL,Masculino,27/7/1979,Baleares,feb-20,"  51,00 € ",1,3
+Cliente 1970,Móvil + Fijo,Femenino,30/12/1962,Barcelona,feb-20,"  57,00 € ",1,9
+Cliente 1971,Fibra,Femenino,5/12/1958,Barcelona,feb-20,"  99,00 € ",2,2
+Cliente 1972,Móvil,Masculino,14/7/1986,Valencia,feb-20,"  28,28 € ",9,1
+Cliente 1973,Voz IP,Masculino,18/1/1987,Valencia,feb-20,"  83,00 € ",2,7
+Cliente 1974,Móvil + Fijo,Femenino,4/12/1969,Barcelona,feb-20,"  57,75 € ",6,1
+Cliente 1975,Móvil,Femenino,9/10/1982,Galicia,feb-20,"  60,00 € ",3,9
+Cliente 1976,Móvil,Masculino,12/2/1974,Andalucía,feb-20,"  50,00 € ",4,3
+Cliente 1977,Fibra,Masculino,20/11/1974,Bilbao,feb-20,"  91,00 € ",4,5
+Cliente 1978,ADSL,Masculino,21/6/1968,Valencia,feb-20,"  71,76 € ",8,7
+Cliente 1979,ADSL,Femenino,3/6/1975,Castilla y León,feb-20,"  54,00 € ",3,9
+Cliente 198,Fibra,Masculino,28/9/1991,Galicia,feb-20,"  91,67 € ",7,5
+Cliente 1980,Móvil,Femenino,12/8/1963,Castilla La Mancha,feb-20,"  40,00 € ",2,9
+Cliente 1981,Móvil + Fijo,Masculino,30/4/1972,Castilla y León,feb-20,"  55,55 € ",9,3
+Cliente 1982,Fibra,Femenino,13/3/1992,Barcelona,feb-20,"  94,00 € ",1,2
+Cliente 1983,Móvil,Masculino,6/8/1993,Asturias,feb-20,"  55,55 € ",7,2
+Cliente 1984,Móvil,Masculino,30/5/1951,Castilla y León,feb-20,"  53,00 € ",4,1
+Cliente 1985,Móvil,Femenino,2/1/1994,Asturias,feb-20,"  54,06 € ",6,8
+Cliente 1986,ADSL,Masculino,26/8/1950,Baleares,feb-20,"  62,00 € ",3,3
+Cliente 1987,Móvil + Fijo,Femenino,8/2/1971,Bilbao,feb-20,"  52,53 € ",9,5
+Cliente 1988,Móvil,Masculino,14/10/1982,Madrid,feb-20,"  36,00 € ",2,7
+Cliente 1989,Móvil,Femenino,19/9/1984,Galicia,feb-20,"  56,10 € ",9,5
+Cliente 199,Móvil,Masculino,11/6/1973,Baleares,feb-20,"  51,00 € ",9,5
+Cliente 1990,Móvil,Masculino,12/5/1987,Asturias,feb-20,"  25,00 € ",4,1
+Cliente 1991,ADSL,Femenino,23/1/1985,Castilla La Mancha,feb-20,"  48,00 € ",4,1
+Cliente 1992,Móvil + Fijo,Masculino,17/9/1989,Andalucía,feb-20,"  51,00 € ",1,2
+Cliente 1993,Fibra,Femenino,14/1/1969,Galicia,feb-20,"  84,46 € ",6,5
+Cliente 1994,Móvil,Femenino,25/11/1994,Barcelona,feb-20,"  37,08 € ",10,8
+Cliente 1995,Móvil,Masculino,1/12/1975,Madrid,feb-20,"  58,00 € ",4,1
+Cliente 1996,Móvil,Masculino,16/6/1951,Barcelona,feb-20,"  29,00 € ",3,5
+Cliente 1997,ADSL,Femenino,5/12/1952,Santander,feb-20,"  70,00 € ",0,8
+Cliente 1998,Móvil + Fijo,Masculino,27/10/1950,Castilla La Mancha,feb-20,"  58,00 € ",0,8
+Cliente 1999,Móvil + Fijo,Masculino,21/5/1960,Galicia,feb-20,"  60,00 € ",4,1
+Cliente 2,Móvil,Masculino,10/6/1978,Madrid,feb-20,"  54,06 € ",8,4
+Cliente 20,Móvil,Masculino,3/7/1967,Madrid,feb-20,"  52,00 € ",6,3
+Cliente 200,ADSL,Femenino,25/5/1993,Madrid,feb-20,"  47,00 € ",4,2
+Cliente 2000,Móvil,Masculino,11/7/1959,Barcelona,feb-20,"  48,41 € ",10,3
+Cliente 201,ADSL,Femenino,10/8/1993,Galicia,feb-20,"  57,00 € ",3,9
+Cliente 202,Móvil + Fijo,Femenino,6/8/1967,Madrid,feb-20,"  52,00 € ",0,4
+Cliente 203,Móvil,Femenino,14/4/1987,Madrid,feb-20,"  40,00 € ",2,1
+Cliente 204,ADSL,Femenino,24/4/1977,Barcelona,feb-20,"  62,00 € ",1,8
+Cliente 205,ADSL,Masculino,16/11/1986,Barcelona,feb-20,"  56,56 € ",5,3
+Cliente 206,Móvil + Fijo,Masculino,15/2/1979,Castilla y León,feb-20,"  60,00 € ",3,4
+Cliente 207,Móvil,Masculino,12/12/1974,Valencia,feb-20,"  29,00 € ",4,5
+Cliente 208,Voz IP,Femenino,6/12/1975,Madrid,feb-20,"  69,30 € ",10,5
+Cliente 209,ADSL,Masculino,8/2/1983,Valencia,feb-20,"  68,00 € ",4,4
+Cliente 21,Fibra,Femenino,4/7/1954,Galicia,feb-20,"  98,00 € ",2,7
+Cliente 210,Móvil,Femenino,3/7/1986,Castilla La Mancha,feb-20,"  61,36 € ",9,3
+Cliente 211,Móvil,Femenino,6/11/1968,Madrid,feb-20,"  44,72 € ",10,7
+Cliente 212,Fibra,Masculino,27/2/1988,Santander,feb-20,"  91,00 € ",4,7
+Cliente 213,Móvil + Fijo,Femenino,9/5/1975,Andalucía,feb-20,"  55,12 € ",6,4
+Cliente 214,Fibra,Masculino,22/5/1985,Barcelona,feb-20,"  74,74 € ",10,7
+Cliente 215,Móvil,Femenino,23/7/1953,Barcelona,feb-20,"  51,00 € ",4,2
+Cliente 216,Voz IP,Femenino,29/6/1993,Valencia,feb-20,"  72,00 € ",0,3
+Cliente 217,Voz IP,Femenino,25/2/1994,Barcelona,feb-20,"  100,00 € ",1,6
+Cliente 218,Móvil,Femenino,6/10/1984,Bilbao,feb-20,"  25,00 € ",4,9
+Cliente 219,Móvil,Masculino,2/9/1989,Barcelona,feb-20,"  35,00 € ",1,9
+Cliente 22,Móvil + Fijo,Masculino,28/3/1950,Galicia,feb-20,"  53,00 € ",4,7
+Cliente 220,ADSL,Femenino,14/10/1984,Castilla y León,feb-20,"  61,00 € ",0,9
+Cliente 221,ADSL,Femenino,5/9/1985,Baleares,feb-20,"  66,00 € ",4,5
+Cliente 222,ADSL,Femenino,23/3/1971,Barcelona,feb-20,"  59,85 € ",5,2
+Cliente 223,Fibra,Masculino,13/8/1960,Madrid,feb-20,"  97,00 € ",3,1
+Cliente 224,Móvil + Fijo,Femenino,29/6/1959,Santander,feb-20,"  59,00 € ",2,8
+Cliente 225,ADSL,Masculino,17/2/1974,Castilla La Mancha,feb-20,"  45,00 € ",3,4
+Cliente 226,ADSL,Masculino,29/10/1973,Castilla y León,feb-20,"  54,00 € ",4,9
+Cliente 227,Móvil + Fijo,Femenino,13/12/1971,Barcelona,feb-20,"  55,00 € ",0,4
+Cliente 228,ADSL,Femenino,13/10/1963,Madrid,feb-20,"  40,00 € ",1,6
+Cliente 229,Móvil,Femenino,4/7/1971,Madrid,feb-20,"  42,42 € ",10,6
+Cliente 23,Móvil + Fijo,Masculino,28/3/1972,Bilbao,feb-20,"  60,32 € ",8,1
+Cliente 230,Móvil,Masculino,27/2/1970,Castilla y León,feb-20,"  43,00 € ",4,5
+Cliente 231,ADSL,Masculino,13/1/1964,Asturias,feb-20,"  45,90 € ",6,6
+Cliente 232,Móvil + Fijo,Masculino,15/8/1989,Madrid,feb-20,"  58,14 € ",6,4
+Cliente 233,Móvil,Femenino,12/8/1985,Santander,feb-20,"  39,00 € ",2,7
+Cliente 234,Móvil,Femenino,1/4/1956,Barcelona,feb-20,"  35,36 € ",5,6
+Cliente 235,Móvil,Masculino,7/2/1983,Galicia,feb-20,"  47,00 € ",2,5
+Cliente 236,Móvil + Fijo,Masculino,13/11/1950,Santander,feb-20,"  58,00 € ",2,5
+Cliente 237,Móvil,Masculino,8/7/1978,Bilbao,feb-20,"  58,80 € ",8,5
+Cliente 238,Móvil,Masculino,6/1/1987,Andalucía,feb-20,"  40,40 € ",10,8
+Cliente 239,ADSL,Masculino,23/3/1983,Andalucía,feb-20,"  49,00 € ",0,2
+Cliente 24,Móvil,Masculino,14/6/1965,Castilla y León,feb-20,"  40,40 € ",7,5
+Cliente 240,Fibra,Femenino,16/1/1972,Asturias,feb-20,"  87,00 € ",0,2
+Cliente 241,Móvil,Femenino,28/11/1986,Castilla y León,feb-20,"  30,60 € ",8,4
+Cliente 242,Móvil + Fijo,Femenino,16/9/1985,Castilla y León,feb-20,"  53,56 € ",10,7
+Cliente 243,Móvil,Femenino,7/11/1979,Bilbao,feb-20,"  23,00 € ",4,8
+Cliente 244,Móvil,Femenino,29/11/1977,Asturias,feb-20,"  47,00 € ",3,6
+Cliente 245,Móvil + Fijo,Masculino,14/7/1958,Andalucía,feb-20,"  59,28 € ",8,3
+Cliente 246,ADSL,Masculino,26/2/1959,Santander,feb-20,"  44,00 € ",1,2
+Cliente 247,Móvil + Fijo,Masculino,26/12/1987,Madrid,feb-20,"  50,00 € ",1,5
+Cliente 248,ADSL,Femenino,10/2/1953,Bilbao,feb-20,"  55,00 € ",1,8
+Cliente 249,Móvil,Femenino,9/2/1965,Galicia,feb-20,"  29,12 € ",5,4
+Cliente 25,Móvil + Fijo,Femenino,1/6/1989,Madrid,feb-20,"  54,00 € ",3,1
+Cliente 250,Móvil,Masculino,26/7/1974,Andalucía,feb-20,"  43,00 € ",3,8
+Cliente 251,Móvil,Masculino,12/7/1953,Baleares,feb-20,"  41,20 € ",9,8
+Cliente 252,Móvil,Masculino,27/10/1974,Castilla y León,feb-20,"  54,00 € ",1,8
+Cliente 253,ADSL,Femenino,13/7/1985,Valencia,feb-20,"  71,76 € ",8,9
+Cliente 254,Móvil,Masculino,14/5/1955,Galicia,feb-20,"  48,30 € ",10,9
+Cliente 255,Móvil + Fijo,Femenino,13/4/1984,Madrid,feb-20,"  54,08 € ",8,1
+Cliente 256,ADSL,Femenino,3/12/1953,Madrid,feb-20,"  66,00 € ",4,6
+Cliente 257,Móvil + Fijo,Masculino,6/1/1970,Andalucía,feb-20,"  59,74 € ",8,9
+Cliente 258,Móvil,Masculino,16/8/1988,Barcelona,feb-20,"  53,00 € ",2,3
+Cliente 259,Móvil,Masculino,19/5/1956,Madrid,feb-20,"  27,00 € ",0,9
+Cliente 26,Móvil,Femenino,18/6/1956,Santander,feb-20,"  51,00 € ",1,2
+Cliente 260,Móvil,Masculino,15/4/1960,Bilbao,feb-20,"  25,25 € ",7,7
+Cliente 261,ADSL,Femenino,17/12/1963,Castilla La Mancha,feb-20,"  40,00 € ",1,1
+Cliente 262,ADSL,Femenino,8/6/1964,Asturias,feb-20,"  54,00 € ",4,3
+Cliente 263,Móvil,Masculino,9/7/1985,Galicia,feb-20,"  60,18 € ",9,2
+Cliente 264,Voz IP,Femenino,22/10/1956,Castilla La Mancha,feb-20,"  96,82 € ",9,2
+Cliente 265,Móvil + Fijo,Femenino,23/5/1953,Asturias,feb-20,"  61,36 € ",7,6
+Cliente 266,Móvil + Fijo,Masculino,26/9/1959,Asturias,feb-20,"  56,00 € ",4,1
+Cliente 267,Móvil,Femenino,25/5/1990,Castilla y León,feb-20,"  43,26 € ",5,3
+Cliente 268,Móvil,Masculino,10/6/1952,Madrid,feb-20,"  58,00 € ",3,3
+Cliente 269,Móvil,Femenino,8/3/1978,Barcelona,feb-20,"  47,94 € ",9,3
+Cliente 27,Móvil,Femenino,15/8/1955,Baleares,feb-20,"  21,42 € ",8,4
+Cliente 270,Móvil,Femenino,26/4/1989,Asturias,feb-20,"  30,00 € ",1,2
+Cliente 271,ADSL,Femenino,7/6/1980,Madrid,feb-20,"  68,00 € ",1,9
+Cliente 272,ADSL,Masculino,11/11/1976,Baleares,feb-20,"  71,40 € ",9,9
+Cliente 273,Móvil,Femenino,15/4/1993,Baleares,feb-20,"  37,08 € ",9,5
+Cliente 274,ADSL,Femenino,20/8/1958,Castilla y León,feb-20,"  70,72 € ",6,9
+Cliente 275,Móvil,Femenino,2/8/1994,Santander,feb-20,"  58,14 € ",10,5
+Cliente 276,Móvil,Femenino,25/6/1989,Barcelona,feb-20,"  29,12 € ",7,1
+Cliente 277,Voz IP,Masculino,25/3/1981,Galicia,feb-20,"  58,00 € ",2,3
+Cliente 278,Móvil + Fijo,Femenino,6/12/1956,Castilla La Mancha,feb-20,"  54,60 € ",8,2
+Cliente 279,Fibra,Femenino,28/8/1973,Castilla y León,feb-20,"  85,28 € ",5,7
+Cliente 28,ADSL,Masculino,29/11/1979,Andalucía,feb-20,"  54,08 € ",10,1
+Cliente 280,Móvil,Femenino,22/10/1985,Valencia,feb-20,"  35,36 € ",9,3
+Cliente 281,Móvil,Masculino,25/3/1989,Galicia,feb-20,"  59,85 € ",10,2
+Cliente 282,Móvil + Fijo,Femenino,11/10/1979,Bilbao,feb-20,"  58,24 € ",9,8
+Cliente 283,Móvil,Femenino,15/3/1986,Castilla y León,feb-20,"  57,75 € ",10,1
+Cliente 284,ADSL,Femenino,13/9/1980,Castilla y León,feb-20,"  64,48 € ",6,4
+Cliente 285,Móvil,Masculino,28/7/1955,Madrid,feb-20,"  48,96 € ",8,1
+Cliente 286,ADSL,Femenino,4/9/1951,Castilla La Mancha,feb-20,"  57,75 € ",7,2
+Cliente 287,ADSL,Masculino,16/5/1979,Baleares,feb-20,"  49,00 € ",2,5
+Cliente 288,Móvil + Fijo,Femenino,24/11/1975,Baleares,feb-20,"  52,52 € ",7,9
+Cliente 289,Móvil,Masculino,15/3/1967,Valencia,feb-20,"  38,00 € ",1,2
+Cliente 29,ADSL,Masculino,21/10/1969,Barcelona,feb-20,"  66,95 € ",10,3
+Cliente 290,ADSL,Masculino,1/12/1969,Baleares,feb-20,"  68,64 € ",6,6
+Cliente 291,ADSL,Masculino,9/2/1993,Baleares,feb-20,"  56,65 € ",10,8
+Cliente 292,Móvil,Masculino,5/4/1963,Asturias,feb-20,"  52,00 € ",3,5
+Cliente 293,Móvil,Femenino,12/5/1992,Madrid,feb-20,"  26,00 € ",1,1
+Cliente 294,Móvil,Masculino,10/1/1978,Valencia,feb-20,"  59,59 € ",5,3
+Cliente 295,Móvil + Fijo,Femenino,17/1/1950,Andalucía,feb-20,"  55,65 € ",5,7
+Cliente 296,Móvil,Masculino,10/8/1994,Valencia,feb-20,"  32,32 € ",6,8
+Cliente 297,Móvil,Femenino,3/11/1969,Castilla y León,feb-20,"  21,00 € ",2,1
+Cliente 298,ADSL,Femenino,17/4/1962,Castilla y León,feb-20,"  69,68 € ",5,4
+Cliente 299,Móvil + Fijo,Femenino,21/1/1980,Bilbao,feb-20,"  55,65 € ",8,8
+Cliente 3,Móvil,Femenino,6/12/1980,Galicia,feb-20,"  26,00 € ",0,7
+Cliente 30,Móvil + Fijo,Masculino,15/1/1978,Asturias,feb-20,"  56,16 € ",7,6
+Cliente 300,ADSL,Femenino,20/10/1956,Castilla La Mancha,feb-20,"  40,00 € ",4,6
+Cliente 301,Móvil + Fijo,Femenino,13/11/1952,Castilla La Mancha,feb-20,"  58,00 € ",1,9
+Cliente 302,Móvil,Femenino,29/12/1980,Asturias,feb-20,"  35,70 € ",5,1
+Cliente 303,Móvil,Masculino,21/1/1970,Madrid,feb-20,"  49,92 € ",8,7
+Cliente 304,Móvil,Masculino,23/1/1961,Baleares,feb-20,"  57,20 € ",7,5
+Cliente 305,Fibra,Masculino,14/4/1981,Madrid,feb-20,"  82,16 € ",9,1
+Cliente 306,Fibra,Femenino,21/2/1957,Bilbao,feb-20,"  72,00 € ",1,3
+Cliente 307,Móvil,Masculino,5/7/1950,Galicia,feb-20,"  56,56 € ",9,4
+Cliente 308,Móvil,Femenino,29/11/1951,Andalucía,feb-20,"  36,72 € ",8,3
+Cliente 309,Móvil,Femenino,15/11/1951,Baleares,feb-20,"  24,00 € ",3,3
+Cliente 31,Móvil,Masculino,19/9/1964,Galicia,feb-20,"  22,44 € ",8,5
+Cliente 310,ADSL,Masculino,4/8/1981,Valencia,feb-20,"  65,28 € ",7,9
+Cliente 311,Móvil + Fijo,Masculino,9/2/1950,Bilbao,feb-20,"  58,14 € ",10,7
+Cliente 312,ADSL,Masculino,31/12/1968,Castilla y León,feb-20,"  58,58 € ",8,7
+Cliente 313,Móvil,Femenino,4/4/1964,Andalucía,feb-20,"  22,88 € ",6,3
+Cliente 314,Móvil + Fijo,Masculino,12/2/1981,Galicia,feb-20,"  60,00 € ",4,5
+Cliente 315,Móvil,Femenino,19/2/1960,Bilbao,feb-20,"  37,44 € ",10,1
+Cliente 316,Móvil,Femenino,24/7/1989,Madrid,feb-20,"  56,65 € ",6,9
+Cliente 317,ADSL,Masculino,9/7/1952,Santander,feb-20,"  42,00 € ",6,1
+Cliente 318,ADSL,Femenino,13/9/1959,Castilla y León,feb-20,"  50,00 € ",2,5
+Cliente 319,Voz IP,Masculino,4/8/1961,Barcelona,feb-20,"  24,00 € ",0,3
+Cliente 32,Fibra,Masculino,3/7/1950,Castilla La Mancha,feb-20,"  81,00 € ",2,1
+Cliente 320,Móvil,Femenino,10/12/1973,Valencia,feb-20,"  25,50 € ",7,4
+Cliente 321,Móvil,Masculino,27/6/1965,Madrid,feb-20,"  28,84 € ",9,3
+Cliente 322,Móvil + Fijo,Femenino,29/11/1972,Barcelona,feb-20,"  59,16 € ",10,6
+Cliente 323,ADSL,Masculino,6/4/1985,Andalucía,feb-20,"  51,00 € ",2,6
+Cliente 324,Móvil + Fijo,Masculino,23/6/1951,Castilla y León,feb-20,"  59,16 € ",9,5
+Cliente 325,Móvil,Masculino,8/7/1979,Valencia,feb-20,"  31,93 € ",6,4
+Cliente 326,ADSL,Femenino,14/9/1987,Valencia,feb-20,"  46,00 € ",4,5
+Cliente 327,Móvil,Masculino,24/3/1957,Barcelona,feb-20,"  49,49 € ",10,4
+Cliente 328,Móvil + Fijo,Femenino,19/4/1956,Valencia,feb-20,"  57,00 € ",0,9
+Cliente 329,Móvil,Femenino,14/4/1954,Barcelona,feb-20,"  55,00 € ",2,4
+Cliente 33,ADSL,Femenino,10/7/1963,Baleares,feb-20,"  53,53 € ",10,3
+Cliente 330,Móvil,Femenino,12/10/1994,Valencia,feb-20,"  44,44 € ",10,2
+Cliente 331,Móvil + Fijo,Femenino,2/7/1977,Castilla La Mancha,feb-20,"  60,00 € ",1,1
+Cliente 332,Móvil,Masculino,12/7/1957,Bilbao,feb-20,"  53,56 € ",6,9
+Cliente 333,Móvil + Fijo,Femenino,5/10/1983,Andalucía,feb-20,"  58,71 € ",7,5
+Cliente 334,Móvil,Masculino,6/3/1973,Barcelona,feb-20,"  46,00 € ",1,9
+Cliente 335,Móvil + Fijo,Femenino,9/9/1987,Madrid,feb-20,"  50,00 € ",0,8
+Cliente 336,Móvil + Fijo,Femenino,27/11/1984,Valencia,feb-20,"  60,00 € ",4,9
+Cliente 337,Móvil + Fijo,Femenino,7/9/1961,Andalucía,feb-20,"  58,00 € ",3,1
+Cliente 338,ADSL,Femenino,11/9/1952,Barcelona,feb-20,"  51,00 € ",7,7
+Cliente 339,Móvil,Femenino,22/2/1959,Galicia,feb-20,"  57,00 € ",3,1
+Cliente 34,Móvil + Fijo,Femenino,12/5/1956,Castilla y León,feb-20,"  59,00 € ",2,3
+Cliente 340,Móvil,Femenino,6/9/1969,Asturias,feb-20,"  43,26 € ",8,4
+Cliente 341,Móvil + Fijo,Femenino,20/12/1989,Barcelona,feb-20,"  52,00 € ",0,8
+Cliente 342,Móvil + Fijo,Masculino,16/11/1979,Bilbao,feb-20,"  52,00 € ",3,8
+Cliente 343,Móvil + Fijo,Femenino,24/1/1955,Barcelona,feb-20,"  56,00 € ",0,9
+Cliente 344,Voz IP,Masculino,13/1/1966,Baleares,feb-20,"  91,52 € ",10,3
+Cliente 345,Fibra,Femenino,26/2/1964,Madrid,feb-20,"  100,98 € ",10,1
+Cliente 346,ADSL,Femenino,8/11/1953,Madrid,feb-20,"  71,07 € ",7,8
+Cliente 347,ADSL,Masculino,20/1/1967,Baleares,feb-20,"  52,00 € ",3,8
+Cliente 348,Móvil,Masculino,23/3/1957,Castilla y León,feb-20,"  27,00 € ",2,1
+Cliente 349,ADSL,Masculino,14/10/1973,Baleares,feb-20,"  54,00 € ",3,6
+Cliente 35,ADSL,Masculino,17/10/1983,Madrid,feb-20,"  53,00 € ",2,6
+Cliente 350,ADSL,Masculino,14/7/1989,Barcelona,feb-20,"  50,50 € ",7,7
+Cliente 351,Móvil,Masculino,11/12/1983,Galicia,feb-20,"  37,00 € ",4,7
+Cliente 352,Voz IP,Femenino,8/6/1959,Galicia,feb-20,"  99,84 € ",10,9
+Cliente 353,Móvil,Femenino,13/2/1952,Santander,feb-20,"  34,00 € ",1,9
+Cliente 354,Fibra,Femenino,23/2/1977,Galicia,feb-20,"  83,00 € ",1,9
+Cliente 355,Móvil,Femenino,26/6/1968,Galicia,feb-20,"  45,76 € ",9,9
+Cliente 356,Móvil + Fijo,Masculino,21/1/1969,Santander,feb-20,"  55,00 € ",2,1
+Cliente 357,Voz IP,Femenino,18/4/1989,Barcelona,feb-20,"  23,00 € ",3,9
+Cliente 358,Móvil,Masculino,9/3/1958,Andalucía,feb-20,"  38,85 € ",6,1
+Cliente 359,Voz IP,Masculino,9/2/1974,Barcelona,feb-20,"  26,00 € ",2,4
+Cliente 36,Móvil,Masculino,17/6/1968,Asturias,feb-20,"  43,00 € ",2,5
+Cliente 360,Fibra,Femenino,22/5/1961,Andalucía,feb-20,"  104,00 € ",7,9
+Cliente 361,Móvil,Femenino,17/3/1956,Barcelona,feb-20,"  47,94 € ",7,6
+Cliente 362,Móvil,Femenino,21/12/1970,Andalucía,feb-20,"  47,00 € ",4,9
+Cliente 363,Móvil,Femenino,1/6/1974,Andalucía,feb-20,"  34,00 € ",1,6
+Cliente 364,ADSL,Femenino,1/6/1975,Castilla y León,feb-20,"  45,76 € ",6,7
+Cliente 365,Móvil + Fijo,Femenino,7/6/1986,Galicia,feb-20,"  53,04 € ",10,5
+Cliente 366,Móvil,Masculino,8/12/1952,Castilla La Mancha,feb-20,"  45,00 € ",4,7
+Cliente 367,ADSL,Femenino,1/5/1960,Madrid,feb-20,"  42,64 € ",9,9
+Cliente 368,Móvil,Femenino,7/5/1970,Santander,feb-20,"  21,00 € ",2,6
+Cliente 369,Móvil + Fijo,Femenino,21/3/1954,Andalucía,feb-20,"  58,71 € ",7,6
+Cliente 37,Móvil,Femenino,24/12/1978,Andalucía,feb-20,"  47,94 € ",10,7
+Cliente 370,Móvil,Masculino,16/11/1951,Galicia,feb-20,"  41,00 € ",2,3
+Cliente 371,Móvil,Femenino,1/11/1978,Barcelona,feb-20,"  45,00 € ",1,8
+Cliente 372,ADSL,Masculino,27/1/1973,Valencia,feb-20,"  49,44 € ",5,2
+Cliente 373,Móvil + Fijo,Femenino,14/4/1966,Asturias,feb-20,"  56,00 € ",3,7
+Cliente 374,Móvil + Fijo,Femenino,19/2/1961,Bilbao,feb-20,"  55,08 € ",9,5
+Cliente 375,Fibra,Masculino,12/8/1972,Castilla La Mancha,feb-20,"  84,24 € ",6,5
+Cliente 376,Móvil,Femenino,26/12/1976,Barcelona,feb-20,"  39,00 € ",0,5
+Cliente 377,ADSL,Masculino,9/4/1960,Barcelona,feb-20,"  57,00 € ",1,7
+Cliente 378,Móvil,Masculino,10/4/1950,Valencia,feb-20,"  40,95 € ",7,8
+Cliente 379,Móvil,Masculino,30/4/1970,Barcelona,feb-20,"  20,60 € ",8,4
+Cliente 38,Fibra,Femenino,11/2/1978,Barcelona,feb-20,"  89,61 € ",6,1
+Cliente 380,Voz IP,Masculino,13/9/1976,Castilla La Mancha,feb-20,"  39,78 € ",10,6
+Cliente 381,Fibra,Femenino,7/6/1952,Barcelona,feb-20,"  85,28 € ",5,4
+Cliente 382,Móvil,Femenino,14/1/1978,Galicia,feb-20,"  26,00 € ",3,3
+Cliente 383,Móvil,Femenino,2/6/1962,Baleares,feb-20,"  55,62 € ",7,6
+Cliente 384,ADSL,Masculino,6/5/1984,Bilbao,feb-20,"  53,00 € ",4,2
+Cliente 385,Móvil,Femenino,9/10/1954,Castilla y León,feb-20,"  38,48 € ",8,7
+Cliente 386,Móvil,Femenino,5/10/1972,Valencia,feb-20,"  30,00 € ",1,6
+Cliente 387,Móvil,Masculino,28/11/1968,Andalucía,feb-20,"  37,00 € ",0,4
+Cliente 388,Móvil,Femenino,14/6/1988,Bilbao,feb-20,"  40,56 € ",8,1
+Cliente 389,Móvil + Fijo,Femenino,7/9/1976,Galicia,feb-20,"  59,00 € ",0,9
+Cliente 39,ADSL,Masculino,16/11/1957,Baleares,feb-20,"  64,00 € ",2,9
+Cliente 390,Fibra,Masculino,11/11/1970,Bilbao,feb-20,"  82,00 € ",0,1
+Cliente 391,Móvil + Fijo,Masculino,25/3/1992,Madrid,feb-20,"  60,00 € ",1,2
+Cliente 392,Móvil,Femenino,11/11/1987,Madrid,feb-20,"  47,25 € ",6,6
+Cliente 393,ADSL,Masculino,14/7/1953,Valencia,feb-20,"  55,08 € ",9,5
+Cliente 394,Móvil,Femenino,12/6/1976,Andalucía,feb-20,"  54,00 € ",0,3
+Cliente 395,Móvil,Masculino,15/11/1964,Castilla y León,feb-20,"  28,84 € ",7,3
+Cliente 396,Móvil,Masculino,7/2/1990,Barcelona,feb-20,"  45,00 € ",1,1
+Cliente 397,ADSL,Masculino,1/7/1978,Barcelona,feb-20,"  49,00 € ",1,1
+Cliente 398,Móvil,Femenino,25/1/1950,Barcelona,feb-20,"  58,80 € ",5,4
+Cliente 399,Móvil,Femenino,24/6/1976,Madrid,feb-20,"  44,72 € ",7,2
+Cliente 4,Móvil,Femenino,25/8/1963,Valencia,feb-20,"  52,00 € ",3,1
+Cliente 40,Móvil,Masculino,26/11/1953,Bilbao,feb-20,"  53,04 € ",6,2
+Cliente 400,Móvil + Fijo,Masculino,26/12/1980,Asturias,feb-20,"  58,24 € ",10,5
+Cliente 401,Voz IP,Masculino,18/4/1960,Bilbao,feb-20,"  95,00 € ",0,1
+Cliente 402,Móvil,Masculino,22/10/1981,Baleares,feb-20,"  54,60 € ",7,6
+Cliente 403,Móvil + Fijo,Femenino,25/8/1958,Madrid,feb-20,"  53,00 € ",1,8
+Cliente 404,ADSL,Masculino,20/4/1966,Madrid,feb-20,"  42,00 € ",4,8
+Cliente 405,Móvil,Femenino,19/10/1951,Castilla La Mancha,feb-20,"  55,00 € ",2,7
+Cliente 406,ADSL,Femenino,18/4/1965,Barcelona,feb-20,"  59,16 € ",7,8
+Cliente 407,Móvil,Femenino,25/1/1984,Barcelona,feb-20,"  39,00 € ",3,5
+Cliente 408,Móvil + Fijo,Masculino,28/9/1992,Madrid,feb-20,"  50,00 € ",0,2
+Cliente 409,Móvil,Masculino,5/8/1960,Asturias,feb-20,"  37,08 € ",5,8
+Cliente 41,Móvil,Femenino,21/9/1951,Andalucía,feb-20,"  20,00 € ",2,7
+Cliente 410,Fibra,Masculino,6/3/1951,Barcelona,feb-20,"  99,84 € ",8,5
+Cliente 411,ADSL,Masculino,6/3/1989,Barcelona,feb-20,"  53,04 € ",8,6
+Cliente 412,Móvil + Fijo,Femenino,31/10/1951,Baleares,feb-20,"  59,28 € ",10,5
+Cliente 413,Móvil + Fijo,Femenino,11/8/1984,Madrid,feb-20,"  59,28 € ",9,3
+Cliente 414,Móvil,Masculino,8/4/1985,Valencia,feb-20,"  29,00 € ",1,9
+Cliente 415,ADSL,Femenino,12/1/1956,Asturias,feb-20,"  69,01 € ",9,3
+Cliente 416,Móvil,Femenino,27/7/1981,Barcelona,feb-20,"  60,00 € ",2,4
+Cliente 417,Móvil,Masculino,5/12/1962,Andalucía,feb-20,"  57,68 € ",10,9
+Cliente 418,Móvil + Fijo,Femenino,3/12/1962,Galicia,feb-20,"  52,00 € ",0,9
+Cliente 419,Móvil + Fijo,Masculino,14/11/1974,Castilla y León,feb-20,"  58,00 € ",1,9
+Cliente 42,Móvil + Fijo,Masculino,6/5/1964,Andalucía,feb-20,"  50,00 € ",2,7
+Cliente 420,Móvil,Femenino,8/6/1977,Barcelona,feb-20,"  41,20 € ",5,7
+Cliente 421,Móvil + Fijo,Femenino,9/5/1983,Madrid,feb-20,"  58,00 € ",3,2
+Cliente 422,Móvil,Femenino,12/12/1955,Barcelona,feb-20,"  56,16 € ",7,9
+Cliente 423,Voz IP,Masculino,24/7/1955,Castilla La Mancha,feb-20,"  58,24 € ",8,3
+Cliente 424,Móvil,Masculino,27/1/1971,Galicia,feb-20,"  30,00 € ",3,2
+Cliente 425,Móvil,Masculino,24/5/1971,Valencia,feb-20,"  30,60 € ",9,7
+Cliente 426,ADSL,Femenino,9/9/1957,Andalucía,feb-20,"  45,32 € ",8,6
+Cliente 427,Móvil,Femenino,19/12/1973,Andalucía,feb-20,"  29,29 € ",9,3
+Cliente 428,Móvil + Fijo,Femenino,15/12/1980,Bilbao,feb-20,"  53,00 € ",1,3
+Cliente 429,Móvil + Fijo,Femenino,17/8/1972,Castilla La Mancha,feb-20,"  57,68 € ",9,9
+Cliente 43,Móvil,Masculino,28/1/1959,Bilbao,feb-20,"  48,88 € ",6,8
+Cliente 430,Móvil,Masculino,12/12/1975,Asturias,feb-20,"  49,00 € ",0,8
+Cliente 431,Móvil + Fijo,Femenino,5/4/1955,Asturias,feb-20,"  56,10 € ",5,3
+Cliente 432,Móvil,Femenino,16/1/1960,Castilla y León,feb-20,"  29,87 € ",6,2
+Cliente 433,Móvil,Masculino,2/7/1992,Valencia,feb-20,"  20,80 € ",6,8
+Cliente 434,Móvil + Fijo,Masculino,21/9/1964,Castilla La Mancha,feb-20,"  52,00 € ",0,4
+Cliente 435,Móvil + Fijo,Femenino,5/9/1985,Baleares,feb-20,"  56,16 € ",10,1
+Cliente 436,Móvil,Femenino,14/9/1958,Castilla La Mancha,feb-20,"  47,38 € ",6,8
+Cliente 437,ADSL,Femenino,22/3/1950,Barcelona,feb-20,"  70,04 € ",9,5
+Cliente 438,ADSL,Femenino,31/1/1964,Valencia,feb-20,"  67,67 € ",9,3
+Cliente 439,Móvil,Masculino,31/12/1978,Barcelona,feb-20,"  45,15 € ",5,1
+Cliente 44,ADSL,Masculino,13/3/1974,Baleares,feb-20,"  45,76 € ",5,3
+Cliente 440,Fibra,Masculino,2/3/1978,Madrid,feb-20,"  104,00 € ",5,8
+Cliente 441,Móvil + Fijo,Femenino,12/10/1993,Valencia,feb-20,"  57,12 € ",9,4
+Cliente 442,Móvil,Masculino,27/2/1985,Santander,feb-20,"  38,00 € ",1,2
+Cliente 443,Móvil + Fijo,Masculino,13/8/1993,Madrid,feb-20,"  55,00 € ",1,6
+Cliente 444,ADSL,Femenino,17/6/1953,Valencia,feb-20,"  70,00 € ",3,8
+Cliente 445,Móvil,Femenino,9/4/1960,Castilla La Mancha,feb-20,"  50,00 € ",0,3
+Cliente 446,Móvil + Fijo,Masculino,16/6/1957,Madrid,feb-20,"  53,00 € ",2,3
+Cliente 447,Móvil + Fijo,Masculino,18/4/1951,Castilla y León,feb-20,"  60,00 € ",0,7
+Cliente 448,Fibra,Femenino,28/2/1966,Madrid,feb-20,"  94,00 € ",3,1
+Cliente 449,Móvil + Fijo,Femenino,2/12/1993,Castilla y León,feb-20,"  58,71 € ",8,4
+Cliente 45,Móvil,Femenino,20/3/1965,Madrid,feb-20,"  43,00 € ",1,9
+Cliente 450,ADSL,Masculino,27/3/1955,Bilbao,feb-20,"  54,00 € ",4,9
+Cliente 451,ADSL,Femenino,7/10/1966,Galicia,feb-20,"  46,00 € ",0,9
+Cliente 452,Voz IP,Masculino,23/6/1978,Castilla y León,feb-20,"  28,00 € ",2,1
+Cliente 453,Móvil,Femenino,9/7/1967,Valencia,feb-20,"  22,00 € ",0,3
+Cliente 454,Móvil,Femenino,24/7/1966,Galicia,feb-20,"  57,20 € ",5,5
+Cliente 455,Móvil,Masculino,2/6/1980,Valencia,feb-20,"  38,85 € ",7,7
+Cliente 456,Móvil,Femenino,4/10/1964,Castilla y León,feb-20,"  50,00 € ",1,4
+Cliente 457,Móvil,Masculino,25/9/1966,Madrid,feb-20,"  51,00 € ",7,8
+Cliente 458,Móvil + Fijo,Femenino,5/5/1979,Barcelona,feb-20,"  56,10 € ",9,5
+Cliente 459,Móvil + Fijo,Masculino,22/5/1979,Baleares,feb-20,"  54,06 € ",6,2
+Cliente 46,Fibra,Femenino,4/9/1976,Barcelona,feb-20,"  96,00 € ",1,5
+Cliente 460,Móvil + Fijo,Femenino,21/12/1952,Castilla y León,feb-20,"  59,00 € ",3,7
+Cliente 461,Móvil,Masculino,23/4/1962,Valencia,feb-20,"  33,33 € ",7,4
+Cliente 462,ADSL,Femenino,6/2/1984,Castilla y León,feb-20,"  45,00 € ",3,8
+Cliente 463,ADSL,Femenino,7/11/1991,Barcelona,feb-20,"  48,88 € ",10,1
+Cliente 464,ADSL,Masculino,3/2/1976,Castilla y León,feb-20,"  43,05 € ",6,5
+Cliente 465,Móvil + Fijo,Masculino,7/2/1981,Galicia,feb-20,"  52,50 € ",9,9
+Cliente 466,ADSL,Masculino,14/12/1959,Barcelona,feb-20,"  61,00 € ",3,4
+Cliente 467,ADSL,Masculino,12/6/1991,Castilla La Mancha,feb-20,"  62,40 € ",8,7
+Cliente 468,ADSL,Femenino,4/2/1969,Baleares,feb-20,"  66,00 € ",4,3
+Cliente 469,Móvil,Masculino,13/7/1961,Andalucía,feb-20,"  36,72 € ",7,5
+Cliente 47,Móvil,Masculino,6/9/1983,Andalucía,feb-20,"  32,55 € ",9,5
+Cliente 470,Móvil,Femenino,16/4/1981,Andalucía,feb-20,"  39,90 € ",5,9
+Cliente 471,Móvil,Femenino,3/4/1991,Madrid,feb-20,"  60,32 € ",9,8
+Cliente 472,ADSL,Femenino,28/10/1953,Madrid,feb-20,"  44,00 € ",2,9
+Cliente 473,Móvil,Femenino,29/7/1954,Santander,feb-20,"  28,35 € ",8,6
+Cliente 474,Móvil,Femenino,5/3/1955,Galicia,feb-20,"  29,87 € ",9,4
+Cliente 475,ADSL,Masculino,28/8/1985,Galicia,feb-20,"  65,00 € ",3,2
+Cliente 476,Móvil,Masculino,26/11/1977,Valencia,feb-20,"  57,00 € ",4,7
+Cliente 477,Móvil,Masculino,25/6/1973,Santander,feb-20,"  25,75 € ",7,4
+Cliente 478,Fibra,Masculino,28/12/1970,Barcelona,feb-20,"  88,00 € ",1,5
+Cliente 479,ADSL,Femenino,3/3/1958,Madrid,feb-20,"  54,08 € ",9,7
+Cliente 48,Móvil,Femenino,22/12/1981,Galicia,feb-20,"  30,00 € ",3,8
+Cliente 480,Móvil,Femenino,15/9/1963,Madrid,feb-20,"  38,00 € ",3,4
+Cliente 481,Fibra,Masculino,27/8/1955,Galicia,feb-20,"  88,20 € ",10,9
+Cliente 482,Móvil + Fijo,Masculino,20/11/1964,Barcelona,feb-20,"  55,00 € ",1,9
+Cliente 483,Móvil,Femenino,23/12/1983,Asturias,feb-20,"  45,00 € ",0,8
+Cliente 484,ADSL,Masculino,14/12/1973,Barcelona,feb-20,"  70,70 € ",10,7
+Cliente 485,ADSL,Masculino,14/7/1983,Baleares,feb-20,"  58,71 € ",5,8
+Cliente 486,Móvil + Fijo,Femenino,11/5/1954,Barcelona,feb-20,"  51,51 € ",8,1
+Cliente 487,Móvil,Masculino,1/11/1956,Santander,feb-20,"  48,00 € ",1,4
+Cliente 488,Móvil + Fijo,Femenino,5/2/1988,Asturias,feb-20,"  58,80 € ",9,5
+Cliente 489,ADSL,Femenino,30/8/1991,Madrid,feb-20,"  54,00 € ",0,4
+Cliente 49,Móvil,Femenino,25/8/1962,Bilbao,feb-20,"  38,85 € ",9,6
+Cliente 490,Voz IP,Masculino,4/11/1987,Madrid,feb-20,"  29,29 € ",6,5
+Cliente 491,Móvil + Fijo,Femenino,22/12/1964,Valencia,feb-20,"  58,00 € ",3,8
+Cliente 492,Fibra,Masculino,22/12/1968,Galicia,feb-20,"  86,52 € ",10,8
+Cliente 493,Voz IP,Femenino,22/12/1974,Andalucía,feb-20,"  77,25 € ",10,2
+Cliente 494,Móvil,Femenino,5/4/1954,Castilla y León,feb-20,"  28,08 € ",6,3
+Cliente 495,Móvil,Femenino,14/2/1981,Baleares,feb-20,"  58,14 € ",10,6
+Cliente 496,ADSL,Masculino,22/3/1992,Santander,feb-20,"  46,00 € ",0,5
+Cliente 497,Voz IP,Femenino,5/10/1962,Valencia,feb-20,"  64,64 € ",5,9
+Cliente 498,ADSL,Femenino,5/3/1990,Madrid,feb-20,"  68,25 € ",10,9
+Cliente 499,Móvil + Fijo,Femenino,1/10/1972,Andalucía,feb-20,"  57,00 € ",3,8
+Cliente 5,Móvil + Fijo,Masculino,22/4/1990,Madrid,feb-20,"  58,00 € ",3,9
+Cliente 50,ADSL,Femenino,12/3/1986,Madrid,feb-20,"  61,95 € ",5,8
+Cliente 500,Móvil,Femenino,22/3/1951,Andalucía,feb-20,"  25,00 € ",2,1
+Cliente 501,Móvil,Masculino,28/10/1954,Castilla y León,feb-20,"  50,47 € ",7,2
+Cliente 502,Móvil,Masculino,5/4/1989,Santander,feb-20,"  59,74 € ",9,2
+Cliente 503,Móvil,Femenino,1/1/1966,Barcelona,feb-20,"  43,43 € ",5,9
+Cliente 504,Móvil,Femenino,24/9/1992,Barcelona,feb-20,"  21,00 € ",0,4
+Cliente 505,Fibra,Masculino,10/7/1983,Barcelona,feb-20,"  84,00 € ",7,4
+Cliente 506,Voz IP,Femenino,5/9/1980,Madrid,feb-20,"  26,00 € ",1,5
+Cliente 507,Móvil + Fijo,Femenino,11/5/1966,Castilla La Mancha,feb-20,"  61,36 € ",9,4
+Cliente 508,Móvil,Masculino,27/8/1964,Barcelona,feb-20,"  25,00 € ",4,5
+Cliente 509,ADSL,Masculino,4/10/1983,Castilla La Mancha,feb-20,"  44,00 € ",1,4
+Cliente 51,Móvil,Femenino,14/9/1976,Barcelona,feb-20,"  26,25 € ",7,6
+Cliente 510,Fibra,Femenino,5/10/1953,Andalucía,feb-20,"  92,82 € ",5,6
+Cliente 511,Móvil,Masculino,10/3/1983,Barcelona,feb-20,"  54,06 € ",9,7
+Cliente 512,Voz IP,Femenino,3/4/1952,Barcelona,feb-20,"  42,00 € ",10,3
+Cliente 513,ADSL,Masculino,15/7/1970,Bilbao,feb-20,"  59,28 € ",9,5
+Cliente 514,Móvil + Fijo,Femenino,24/1/1954,Barcelona,feb-20,"  56,00 € ",4,6
+Cliente 515,Móvil + Fijo,Femenino,13/3/1976,Madrid,feb-20,"  57,00 € ",0,4
+Cliente 516,Móvil,Femenino,22/9/1950,Castilla La Mancha,feb-20,"  32,00 € ",4,6
+Cliente 517,Móvil + Fijo,Femenino,17/2/1971,Santander,feb-20,"  60,00 € ",3,9
+Cliente 518,Móvil,Femenino,1/7/1985,Baleares,feb-20,"  37,00 € ",0,2
+Cliente 519,Voz IP,Masculino,20/7/1977,Bilbao,feb-20,"  16,16 € ",10,1
+Cliente 52,Móvil,Femenino,11/2/1960,Valencia,feb-20,"  34,32 € ",9,6
+Cliente 520,Móvil,Femenino,8/8/1991,Castilla La Mancha,feb-20,"  29,40 € ",10,9
+Cliente 521,Móvil,Masculino,30/10/1965,Madrid,feb-20,"  36,72 € ",9,3
+Cliente 522,Móvil,Masculino,21/12/1972,Santander,feb-20,"  47,00 € ",3,4
+Cliente 523,ADSL,Femenino,20/2/1987,Asturias,feb-20,"  46,20 € ",8,2
+Cliente 524,Móvil,Masculino,7/8/1969,Madrid,feb-20,"  44,00 € ",1,6
+Cliente 525,ADSL,Femenino,1/5/1956,Asturias,feb-20,"  45,00 € ",3,5
+Cliente 526,Móvil + Fijo,Masculino,18/9/1987,Madrid,feb-20,"  59,16 € ",8,7
+Cliente 527,Móvil + Fijo,Masculino,29/10/1964,Madrid,feb-20,"  60,00 € ",4,1
+Cliente 528,Móvil + Fijo,Femenino,26/12/1957,Baleares,feb-20,"  58,00 € ",2,9
+Cliente 529,Voz IP,Femenino,17/6/1961,Baleares,feb-20,"  82,82 € ",7,9
+Cliente 53,Móvil,Masculino,12/9/1992,Castilla La Mancha,feb-20,"  25,75 € ",9,1
+Cliente 530,Voz IP,Femenino,14/10/1977,Castilla La Mancha,feb-20,"  77,25 € ",7,7
+Cliente 531,Móvil + Fijo,Masculino,27/11/1955,Santander,feb-20,"  54,60 € ",7,2
+Cliente 532,Móvil + Fijo,Masculino,8/1/1968,Barcelona,feb-20,"  53,04 € ",8,4
+Cliente 533,Móvil,Femenino,25/8/1960,Castilla y León,feb-20,"  27,00 € ",0,8
+Cliente 534,Voz IP,Masculino,19/9/1961,Madrid,feb-20,"  42,00 € ",1,4
+Cliente 535,Móvil,Femenino,18/1/1954,Andalucía,feb-20,"  51,45 € ",9,6
+Cliente 536,ADSL,Masculino,30/4/1955,Andalucía,feb-20,"  47,25 € ",6,4
+Cliente 537,Móvil,Femenino,11/10/1966,Castilla La Mancha,feb-20,"  33,28 € ",8,4
+Cliente 538,Móvil + Fijo,Masculino,9/7/1957,Bilbao,feb-20,"  55,12 € ",6,1
+Cliente 539,Móvil,Masculino,11/3/1955,Castilla y León,feb-20,"  41,20 € ",9,6
+Cliente 54,Móvil,Femenino,2/3/1958,Barcelona,feb-20,"  30,00 € ",4,2
+Cliente 540,Móvil,Femenino,30/8/1975,Santander,feb-20,"  54,00 € ",4,8
+Cliente 541,ADSL,Femenino,11/7/1960,Galicia,feb-20,"  70,38 € ",5,5
+Cliente 542,Móvil + Fijo,Masculino,28/2/1992,Valencia,feb-20,"  57,68 € ",6,5
+Cliente 543,Móvil + Fijo,Femenino,26/8/1986,Valencia,feb-20,"  57,20 € ",8,1
+Cliente 544,Móvil,Femenino,23/12/1951,Baleares,feb-20,"  33,00 € ",1,6
+Cliente 545,Fibra,Femenino,12/2/1963,Madrid,feb-20,"  82,82 € ",8,9
+Cliente 546,ADSL,Femenino,10/9/1960,Madrid,feb-20,"  61,00 € ",1,6
+Cliente 547,Móvil,Femenino,10/5/1971,Madrid,feb-20,"  25,50 € ",8,6
+Cliente 548,Móvil,Femenino,23/4/1967,Valencia,feb-20,"  25,50 € ",9,1
+Cliente 549,Móvil,Femenino,18/4/1981,Bilbao,feb-20,"  43,00 € ",4,9
+Cliente 55,Móvil + Fijo,Femenino,6/8/1983,Asturias,feb-20,"  56,00 € ",0,1
+Cliente 550,Móvil,Femenino,16/2/1984,Madrid,feb-20,"  22,00 € ",2,5
+Cliente 551,Fibra,Femenino,27/11/1992,Andalucía,feb-20,"  81,81 € ",10,1
+Cliente 552,Móvil + Fijo,Femenino,27/3/1955,Madrid,feb-20,"  58,24 € ",7,9
+Cliente 553,Móvil,Masculino,9/9/1968,Asturias,feb-20,"  21,00 € ",4,9
+Cliente 554,Móvil,Femenino,28/12/1976,Castilla y León,feb-20,"  57,00 € ",3,8
+Cliente 555,Móvil + Fijo,Masculino,20/9/1956,Castilla La Mancha,feb-20,"  61,20 € ",6,5
+Cliente 556,Móvil,Femenino,19/11/1977,Galicia,feb-20,"  53,04 € ",6,2
+Cliente 557,Móvil + Fijo,Masculino,19/9/1991,Galicia,feb-20,"  60,60 € ",7,7
+Cliente 558,Móvil,Femenino,31/3/1991,Santander,feb-20,"  39,00 € ",1,5
+Cliente 559,Móvil,Masculino,15/4/1959,Asturias,feb-20,"  20,00 € ",2,8
+Cliente 56,Móvil + Fijo,Femenino,23/4/1952,Barcelona,feb-20,"  53,55 € ",9,5
+Cliente 560,Móvil,Femenino,19/8/1952,Andalucía,feb-20,"  21,00 € ",2,1
+Cliente 561,Móvil + Fijo,Femenino,22/1/1982,Santander,feb-20,"  53,00 € ",1,5
+Cliente 562,Móvil + Fijo,Masculino,14/3/1961,Baleares,feb-20,"  60,32 € ",6,2
+Cliente 563,ADSL,Masculino,12/12/1970,Bilbao,feb-20,"  49,92 € ",8,6
+Cliente 564,Fibra,Femenino,30/3/1954,Barcelona,feb-20,"  81,00 € ",1,8
+Cliente 565,Móvil,Masculino,2/5/1971,Andalucía,feb-20,"  26,00 € ",0,4
+Cliente 566,Móvil + Fijo,Femenino,12/3/1979,Madrid,feb-20,"  60,60 € ",6,3
+Cliente 567,Móvil + Fijo,Masculino,30/10/1988,Madrid,feb-20,"  58,71 € ",7,1
+Cliente 568,Móvil + Fijo,Femenino,7/5/1993,Castilla y León,feb-20,"  59,00 € ",2,9
+Cliente 569,Móvil + Fijo,Femenino,26/1/1987,Madrid,feb-20,"  56,00 € ",3,9
+Cliente 57,Móvil,Masculino,15/6/1958,Santander,feb-20,"  27,54 € ",7,1
+Cliente 570,Móvil + Fijo,Femenino,7/10/1971,Baleares,feb-20,"  54,54 € ",9,4
+Cliente 571,Móvil,Masculino,14/10/1958,Madrid,feb-20,"  51,45 € ",9,5
+Cliente 572,Móvil + Fijo,Femenino,3/12/1965,Baleares,feb-20,"  57,57 € ",7,1
+Cliente 573,Fibra,Femenino,3/1/1964,Baleares,feb-20,"  72,72 € ",7,5
+Cliente 574,ADSL,Femenino,10/8/1992,Baleares,feb-20,"  57,20 € ",7,6
+Cliente 575,ADSL,Femenino,24/10/1975,Bilbao,feb-20,"  69,30 € ",8,1
+Cliente 576,Móvil + Fijo,Femenino,4/11/1971,Galicia,feb-20,"  55,00 € ",1,8
+Cliente 577,Fibra,Femenino,19/5/1968,Valencia,feb-20,"  78,00 € ",4,3
+Cliente 578,Móvil,Masculino,18/12/1990,Baleares,feb-20,"  39,39 € ",9,2
+Cliente 579,Móvil,Femenino,26/4/1951,Castilla y León,feb-20,"  53,00 € ",2,3
+Cliente 58,Móvil,Masculino,23/3/1986,Barcelona,feb-20,"  34,32 € ",7,1
+Cliente 580,ADSL,Femenino,20/7/1971,Baleares,feb-20,"  48,96 € ",9,8
+Cliente 581,Móvil,Masculino,30/5/1989,Andalucía,feb-20,"  32,24 € ",8,6
+Cliente 582,ADSL,Masculino,9/8/1963,Barcelona,feb-20,"  49,00 € ",4,6
+Cliente 583,ADSL,Femenino,26/12/1970,Asturias,feb-20,"  41,20 € ",5,3
+Cliente 584,Móvil,Masculino,21/6/1982,Galicia,feb-20,"  33,00 € ",1,3
+Cliente 585,ADSL,Femenino,26/3/1955,Madrid,feb-20,"  57,00 € ",0,8
+Cliente 586,ADSL,Masculino,29/7/1978,Barcelona,feb-20,"  43,05 € ",9,8
+Cliente 587,Móvil,Femenino,1/2/1968,Madrid,feb-20,"  29,00 € ",3,8
+Cliente 588,Móvil,Masculino,28/11/1990,Bilbao,feb-20,"  40,00 € ",1,5
+Cliente 589,Móvil + Fijo,Femenino,13/11/1988,Valencia,feb-20,"  56,00 € ",2,6
+Cliente 59,Móvil,Femenino,4/11/1964,Galicia,feb-20,"  54,00 € ",1,2
+Cliente 590,Móvil + Fijo,Femenino,26/4/1979,Barcelona,feb-20,"  51,00 € ",4,4
+Cliente 591,Móvil,Femenino,5/1/1974,Baleares,feb-20,"  59,00 € ",1,5
+Cliente 592,Móvil,Femenino,15/12/1959,Santander,feb-20,"  37,80 € ",9,9
+Cliente 593,Móvil,Femenino,1/1/1983,Santander,feb-20,"  46,92 € ",10,8
+Cliente 594,ADSL,Femenino,5/6/1971,Barcelona,feb-20,"  58,71 € ",8,8
+Cliente 595,Móvil,Femenino,26/3/1968,Barcelona,feb-20,"  23,00 € ",1,3
+Cliente 596,Móvil,Femenino,29/6/1978,Barcelona,feb-20,"  41,00 € ",4,1
+Cliente 597,Móvil,Masculino,18/4/1973,Barcelona,feb-20,"  52,00 € ",3,1
+Cliente 598,Móvil + Fijo,Masculino,22/7/1951,Castilla La Mancha,feb-20,"  55,12 € ",8,3
+Cliente 599,Fibra,Masculino,22/7/1951,Galicia,feb-20,"  72,10 € ",9,1
+Cliente 6,Móvil + Fijo,Masculino,17/4/1950,Andalucía,feb-20,"  56,16 € ",9,9
+Cliente 60,Móvil + Fijo,Femenino,27/5/1952,Barcelona,feb-20,"  51,00 € ",1,4
+Cliente 600,Voz IP,Masculino,6/3/1974,Andalucía,feb-20,"  25,20 € ",6,3
+Cliente 601,Móvil,Femenino,14/4/1988,Bilbao,feb-20,"  24,96 € ",10,9
+Cliente 602,Móvil,Masculino,21/3/1954,Baleares,feb-20,"  22,66 € ",10,3
+Cliente 603,Móvil + Fijo,Masculino,24/8/1973,Baleares,feb-20,"  54,54 € ",8,1
+Cliente 604,ADSL,Femenino,27/5/1987,Santander,feb-20,"  57,00 € ",4,5
+Cliente 605,ADSL,Femenino,17/1/1953,Andalucía,feb-20,"  66,30 € ",8,1
+Cliente 606,Móvil + Fijo,Femenino,12/6/1967,Madrid,feb-20,"  53,00 € ",3,9
+Cliente 607,Móvil,Femenino,3/8/1956,Asturias,feb-20,"  55,00 € ",1,1
+Cliente 608,Móvil,Masculino,5/6/1959,Bilbao,feb-20,"  33,00 € ",2,9
+Cliente 609,Móvil,Femenino,29/9/1974,Valencia,feb-20,"  47,00 € ",4,4
+Cliente 61,ADSL,Masculino,4/7/1962,Valencia,feb-20,"  63,00 € ",4,4
+Cliente 610,ADSL,Femenino,9/11/1970,Andalucía,feb-20,"  66,30 € ",6,8
+Cliente 611,ADSL,Masculino,17/7/1968,Valencia,feb-20,"  41,00 € ",3,5
+Cliente 612,Móvil + Fijo,Femenino,15/7/1994,Barcelona,feb-20,"  53,56 € ",7,9
+Cliente 613,Móvil,Femenino,10/1/1955,Andalucía,feb-20,"  52,00 € ",1,9
+Cliente 614,ADSL,Femenino,30/10/1978,Valencia,feb-20,"  59,00 € ",4,7
+Cliente 615,Móvil,Masculino,31/5/1953,Madrid,feb-20,"  43,26 € ",9,3
+Cliente 616,Móvil,Femenino,12/5/1978,Santander,feb-20,"  56,00 € ",2,5
+Cliente 617,Voz IP,Masculino,7/7/1975,Madrid,feb-20,"  96,00 € ",0,5
+Cliente 618,Móvil + Fijo,Masculino,22/11/1974,Bilbao,feb-20,"  54,59 € ",5,8
+Cliente 619,Móvil,Masculino,19/9/1990,Galicia,feb-20,"  43,00 € ",1,1
+Cliente 62,Móvil + Fijo,Masculino,4/5/1985,Santander,feb-20,"  50,00 € ",4,1
+Cliente 620,Móvil,Masculino,24/10/1989,Andalucía,feb-20,"  39,39 € ",7,4
+Cliente 621,Voz IP,Masculino,21/11/1983,Baleares,feb-20,"  3,00 € ",4,5
+Cliente 622,Móvil,Masculino,22/10/1966,Barcelona,feb-20,"  27,00 € ",4,4
+Cliente 623,ADSL,Masculino,27/2/1994,Barcelona,feb-20,"  68,68 € ",5,5
+Cliente 624,Móvil + Fijo,Femenino,8/12/1992,Andalucía,feb-20,"  52,53 € ",7,2
+Cliente 625,ADSL,Masculino,25/12/1951,Andalucía,feb-20,"  59,16 € ",5,1
+Cliente 626,ADSL,Femenino,4/8/1982,Barcelona,feb-20,"  44,29 € ",10,2
+Cliente 627,Fibra,Femenino,21/11/1990,Baleares,feb-20,"  85,28 € ",8,6
+Cliente 628,Móvil + Fijo,Masculino,10/2/1983,Asturias,feb-20,"  57,68 € ",6,7
+Cliente 629,Móvil,Masculino,4/1/1977,Asturias,feb-20,"  57,20 € ",8,4
+Cliente 63,Móvil,Femenino,2/4/1984,Madrid,feb-20,"  39,00 € ",4,8
+Cliente 630,ADSL,Femenino,20/11/1952,Valencia,feb-20,"  70,04 € ",10,2
+Cliente 631,Móvil + Fijo,Masculino,1/10/1954,Bilbao,feb-20,"  61,95 € ",10,4
+Cliente 632,Móvil,Masculino,20/8/1988,Valencia,feb-20,"  36,36 € ",8,4
+Cliente 633,Móvil,Masculino,4/5/1967,Barcelona,feb-20,"  45,00 € ",3,8
+Cliente 634,Móvil,Masculino,18/7/1986,Baleares,feb-20,"  36,00 € ",3,5
+Cliente 635,ADSL,Masculino,12/7/1983,Barcelona,feb-20,"  47,84 € ",6,9
+Cliente 636,Fibra,Femenino,1/3/1950,Santander,feb-20,"  87,00 € ",2,9
+Cliente 637,Móvil + Fijo,Masculino,15/7/1964,Baleares,feb-20,"  53,00 € ",2,5
+Cliente 638,Móvil,Femenino,24/5/1953,Madrid,feb-20,"  35,02 € ",10,4
+Cliente 639,Fibra,Femenino,8/11/1972,Galicia,feb-20,"  78,00 € ",9,6
+Cliente 64,Móvil,Masculino,8/9/1983,Castilla y León,feb-20,"  53,00 € ",2,5
+Cliente 640,Móvil,Femenino,2/2/1986,Andalucía,feb-20,"  44,72 € ",6,9
+Cliente 641,Móvil,Femenino,21/1/1956,Barcelona,feb-20,"  31,50 € ",7,9
+Cliente 642,Móvil + Fijo,Masculino,11/11/1992,Castilla La Mancha,feb-20,"  60,77 € ",10,2
+Cliente 643,ADSL,Masculino,27/3/1988,Galicia,feb-20,"  51,00 € ",3,6
+Cliente 644,Móvil + Fijo,Femenino,17/3/1962,Baleares,feb-20,"  58,00 € ",0,7
+Cliente 645,Móvil + Fijo,Masculino,24/1/1988,Barcelona,feb-20,"  59,16 € ",9,9
+Cliente 646,Móvil,Femenino,16/11/1959,Madrid,feb-20,"  25,00 € ",1,6
+Cliente 647,Móvil,Femenino,20/3/1965,Bilbao,feb-20,"  28,00 € ",0,1
+Cliente 648,Fibra,Masculino,5/9/1982,Castilla La Mancha,feb-20,"  70,00 € ",2,9
+Cliente 649,Móvil + Fijo,Femenino,14/6/1950,Valencia,feb-20,"  52,00 € ",2,5
+Cliente 65,Móvil,Masculino,20/12/1971,Baleares,feb-20,"  29,87 € ",6,4
+Cliente 650,Móvil,Masculino,29/6/1961,Barcelona,feb-20,"  38,00 € ",0,1
+Cliente 651,Móvil,Femenino,3/8/1974,Santander,feb-20,"  30,60 € ",8,9
+Cliente 652,Fibra,Masculino,25/9/1954,Santander,feb-20,"  97,85 € ",10,9
+Cliente 653,ADSL,Femenino,30/12/1992,Castilla y León,feb-20,"  52,00 € ",0,3
+Cliente 654,Móvil + Fijo,Femenino,5/12/1965,Santander,feb-20,"  51,00 € ",9,6
+Cliente 655,Móvil + Fijo,Femenino,8/10/1984,Barcelona,feb-20,"  59,00 € ",4,9
+Cliente 656,Móvil + Fijo,Femenino,19/4/1976,Santander,feb-20,"  51,00 € ",2,1
+Cliente 657,Móvil + Fijo,Femenino,1/3/1983,Asturias,feb-20,"  52,53 € ",6,8
+Cliente 658,ADSL,Femenino,15/12/1960,Madrid,feb-20,"  58,71 € ",9,9
+Cliente 659,ADSL,Femenino,26/8/1964,Castilla La Mancha,feb-20,"  59,00 € ",1,8
+Cliente 66,Voz IP,Masculino,25/3/1966,Santander,feb-20,"  18,54 € ",9,7
+Cliente 660,Fibra,Masculino,26/9/1962,Castilla La Mancha,feb-20,"  98,70 € ",6,6
+Cliente 661,Móvil,Masculino,3/5/1970,Galicia,feb-20,"  43,00 € ",3,8
+Cliente 662,ADSL,Femenino,29/3/1988,Bilbao,feb-20,"  52,00 € ",3,8
+Cliente 663,Móvil,Femenino,17/9/1973,Barcelona,feb-20,"  32,55 € ",7,1
+Cliente 664,Móvil,Femenino,10/2/1969,Valencia,feb-20,"  48,41 € ",10,5
+Cliente 665,Móvil,Femenino,15/1/1971,Andalucía,feb-20,"  40,00 € ",1,8
+Cliente 666,Móvil,Femenino,18/2/1955,Barcelona,feb-20,"  41,41 € ",5,6
+Cliente 667,Móvil,Masculino,24/10/1956,Madrid,feb-20,"  32,00 € ",4,1
+Cliente 668,Móvil,Masculino,13/12/1993,Barcelona,feb-20,"  60,90 € ",9,4
+Cliente 669,Móvil,Femenino,16/6/1971,Baleares,feb-20,"  25,00 € ",2,7
+Cliente 67,Móvil,Masculino,3/10/1987,Barcelona,feb-20,"  29,29 € ",7,8
+Cliente 670,Móvil,Masculino,12/11/1985,Barcelona,feb-20,"  59,00 € ",2,9
+Cliente 671,Móvil,Femenino,15/3/1953,Madrid,feb-20,"  26,00 € ",9,4
+Cliente 672,Voz IP,Masculino,25/7/1967,Castilla La Mancha,feb-20,"  49,00 € ",0,2
+Cliente 673,Móvil + Fijo,Femenino,5/10/1958,Valencia,feb-20,"  59,00 € ",4,1
+Cliente 674,Móvil,Masculino,31/8/1962,Madrid,feb-20,"  51,00 € ",4,8
+Cliente 675,Voz IP,Femenino,21/6/1975,Baleares,feb-20,"  89,89 € ",6,3
+Cliente 676,Móvil,Femenino,19/9/1988,Barcelona,feb-20,"  21,00 € ",3,2
+Cliente 677,Móvil,Masculino,18/2/1958,Barcelona,feb-20,"  35,36 € ",7,6
+Cliente 678,Móvil,Masculino,18/3/1961,Castilla La Mancha,feb-20,"  26,00 € ",2,6
+Cliente 679,Móvil,Masculino,6/3/1990,Galicia,feb-20,"  34,00 € ",0,8
+Cliente 68,Móvil + Fijo,Femenino,9/7/1982,Asturias,feb-20,"  51,00 € ",4,2
+Cliente 680,Fibra,Femenino,27/6/1977,Madrid,feb-20,"  89,76 € ",7,8
+Cliente 681,Móvil,Femenino,16/5/1980,Barcelona,feb-20,"  52,00 € ",4,4
+Cliente 682,Voz IP,Masculino,25/9/1990,Castilla y León,feb-20,"  60,18 € ",9,4
+Cliente 683,Móvil,Femenino,29/4/1981,Asturias,feb-20,"  22,00 € ",0,3
+Cliente 684,Móvil,Femenino,14/11/1990,Andalucía,feb-20,"  33,60 € ",7,7
+Cliente 685,Fibra,Masculino,16/9/1970,Baleares,feb-20,"  82,95 € ",9,3
+Cliente 686,Fibra,Femenino,5/12/1957,Madrid,feb-20,"  83,83 € ",5,8
+Cliente 687,Móvil,Femenino,20/7/1979,Castilla La Mancha,feb-20,"  21,00 € ",0,8
+Cliente 688,Móvil + Fijo,Masculino,24/7/1968,Galicia,feb-20,"  61,20 € ",9,3
+Cliente 689,Móvil,Femenino,29/3/1974,Asturias,feb-20,"  25,00 € ",1,5
+Cliente 69,Móvil + Fijo,Masculino,8/9/1975,Santander,feb-20,"  59,74 € ",5,3
+Cliente 690,Móvil,Femenino,16/6/1983,Barcelona,feb-20,"  56,16 € ",8,4
+Cliente 691,Móvil + Fijo,Femenino,2/3/1955,Baleares,feb-20,"  51,00 € ",6,6
+Cliente 692,Móvil,Femenino,9/6/1982,Valencia,feb-20,"  33,00 € ",0,3
+Cliente 693,Móvil,Femenino,26/10/1987,Galicia,feb-20,"  25,00 € ",0,9
+Cliente 694,ADSL,Femenino,2/10/1975,Andalucía,feb-20,"  51,45 € ",7,7
+Cliente 695,Móvil,Femenino,10/6/1979,Bilbao,feb-20,"  33,33 € ",8,6
+Cliente 696,Móvil,Masculino,19/4/1966,Madrid,feb-20,"  41,20 € ",7,1
+Cliente 697,ADSL,Masculino,25/8/1955,Asturias,feb-20,"  66,15 € ",8,2
+Cliente 698,Voz IP,Masculino,13/7/1979,Castilla La Mancha,feb-20,"  6,00 € ",2,8
+Cliente 699,ADSL,Masculino,20/6/1992,Barcelona,feb-20,"  56,70 € ",8,1
+Cliente 7,Móvil,Masculino,6/10/1990,Andalucía,feb-20,"  35,00 € ",3,2
+Cliente 70,Móvil,Masculino,2/9/1991,Bilbao,feb-20,"  33,33 € ",9,7
+Cliente 700,Fibra,Femenino,9/3/1991,Madrid,feb-20,"  76,22 € ",8,2
+Cliente 701,Móvil,Femenino,4/1/1954,Andalucía,feb-20,"  44,44 € ",10,1
+Cliente 702,Móvil,Femenino,22/5/1958,Bilbao,feb-20,"  55,12 € ",5,8
+Cliente 703,Móvil,Femenino,22/6/1991,Castilla La Mancha,feb-20,"  42,00 € ",1,7
+Cliente 704,ADSL,Masculino,7/9/1980,Andalucía,feb-20,"  43,00 € ",4,2
+Cliente 705,ADSL,Femenino,6/9/1985,Madrid,feb-20,"  62,62 € ",8,4
+Cliente 706,Móvil,Masculino,18/9/1958,Madrid,feb-20,"  21,00 € ",1,5
+Cliente 707,Móvil,Femenino,29/9/1994,Baleares,feb-20,"  56,00 € ",1,5
+Cliente 708,ADSL,Masculino,4/9/1971,Castilla La Mancha,feb-20,"  41,00 € ",3,4
+Cliente 709,Móvil,Masculino,16/7/1951,Barcelona,feb-20,"  43,05 € ",7,6
+Cliente 71,Fibra,Femenino,19/5/1985,Galicia,feb-20,"  90,64 € ",5,3
+Cliente 710,Móvil,Femenino,14/2/1963,Barcelona,feb-20,"  49,00 € ",1,7
+Cliente 711,Móvil,Femenino,24/3/1952,Castilla y León,feb-20,"  31,00 € ",0,3
+Cliente 712,Móvil,Masculino,9/10/1992,Galicia,feb-20,"  21,00 € ",1,9
+Cliente 713,ADSL,Femenino,26/4/1971,Asturias,feb-20,"  42,00 € ",3,5
+Cliente 714,Móvil + Fijo,Masculino,10/2/1957,Asturias,feb-20,"  51,00 € ",3,9
+Cliente 715,ADSL,Femenino,16/9/1952,Barcelona,feb-20,"  47,00 € ",0,9
+Cliente 716,Móvil,Masculino,19/2/1968,Santander,feb-20,"  44,29 € ",8,3
+Cliente 717,Móvil,Masculino,4/9/1969,Baleares,feb-20,"  40,40 € ",5,3
+Cliente 718,ADSL,Femenino,1/11/1976,Asturias,feb-20,"  50,00 € ",0,9
+Cliente 719,Móvil,Masculino,14/2/1985,Bilbao,feb-20,"  21,00 € ",3,2
+Cliente 72,Móvil,Femenino,21/4/1989,Galicia,feb-20,"  61,20 € ",10,5
+Cliente 720,Móvil,Femenino,8/6/1976,Andalucía,feb-20,"  45,00 € ",2,1
+Cliente 721,Móvil,Femenino,22/3/1959,Castilla La Mancha,feb-20,"  25,00 € ",3,2
+Cliente 722,Fibra,Masculino,29/1/1994,Madrid,feb-20,"  93,93 € ",7,2
+Cliente 723,ADSL,Masculino,19/9/1969,Asturias,feb-20,"  65,52 € ",9,1
+Cliente 724,ADSL,Femenino,5/6/1968,Baleares,feb-20,"  52,53 € ",8,4
+Cliente 725,Voz IP,Masculino,31/1/1992,Madrid,feb-20,"  48,48 € ",6,1
+Cliente 726,Móvil,Femenino,21/2/1960,Andalucía,feb-20,"  22,00 € ",4,6
+Cliente 727,Fibra,Femenino,12/5/1966,Bilbao,feb-20,"  91,80 € ",9,9
+Cliente 728,Móvil + Fijo,Femenino,30/1/1991,Barcelona,feb-20,"  50,00 € ",3,9
+Cliente 729,Móvil,Masculino,2/1/1994,Baleares,feb-20,"  58,00 € ",2,4
+Cliente 73,Móvil,Masculino,18/2/1989,Bilbao,feb-20,"  21,84 € ",6,2
+Cliente 730,Móvil + Fijo,Masculino,3/7/1987,Madrid,feb-20,"  53,00 € ",0,9
+Cliente 731,Móvil,Masculino,18/5/1975,Madrid,feb-20,"  36,40 € ",9,4
+Cliente 732,Móvil,Femenino,9/11/1974,Galicia,feb-20,"  22,05 € ",6,9
+Cliente 733,Móvil,Femenino,17/3/1970,Bilbao,feb-20,"  22,00 € ",1,8
+Cliente 734,ADSL,Femenino,28/8/1964,Asturias,feb-20,"  54,54 € ",7,8
+Cliente 735,Móvil,Femenino,4/6/1992,Castilla La Mancha,feb-20,"  22,22 € ",8,7
+Cliente 736,Móvil,Femenino,2/4/1972,Asturias,feb-20,"  34,00 € ",4,3
+Cliente 737,ADSL,Femenino,22/7/1972,Barcelona,feb-20,"  65,52 € ",9,9
+Cliente 738,ADSL,Femenino,1/5/1981,Castilla y León,feb-20,"  49,92 € ",8,7
+Cliente 739,Fibra,Masculino,9/7/1977,Castilla y León,feb-20,"  98,98 € ",5,6
+Cliente 74,ADSL,Masculino,26/6/1978,Castilla y León,feb-20,"  41,00 € ",2,7
+Cliente 740,Voz IP,Masculino,15/1/1960,Asturias,feb-20,"  37,00 € ",2,5
+Cliente 741,Móvil + Fijo,Masculino,29/6/1964,Castilla La Mancha,feb-20,"  55,00 € ",3,7
+Cliente 742,Móvil + Fijo,Femenino,13/10/1989,Madrid,feb-20,"  51,00 € ",9,4
+Cliente 743,Móvil,Masculino,16/1/1951,Galicia,feb-20,"  53,00 € ",2,7
+Cliente 744,ADSL,Masculino,2/3/1951,Galicia,feb-20,"  52,00 € ",4,7
+Cliente 745,Móvil,Femenino,30/8/1986,Valencia,feb-20,"  49,00 € ",3,1
+Cliente 746,ADSL,Femenino,17/6/1979,Galicia,feb-20,"  50,00 € ",0,5
+Cliente 747,Móvil,Femenino,25/1/1965,Madrid,feb-20,"  54,00 € ",1,5
+Cliente 748,Móvil,Femenino,7/1/1956,Santander,feb-20,"  22,88 € ",7,8
+Cliente 749,Móvil + Fijo,Masculino,30/3/1980,Baleares,feb-20,"  52,50 € ",6,6
+Cliente 75,Móvil,Femenino,13/8/1971,Baleares,feb-20,"  36,00 € ",2,1
+Cliente 750,Móvil,Masculino,16/9/1965,Castilla La Mancha,feb-20,"  46,20 € ",6,6
+Cliente 751,Móvil + Fijo,Femenino,6/8/1952,Madrid,feb-20,"  55,00 € ",1,7
+Cliente 752,Móvil,Masculino,12/10/1982,Andalucía,feb-20,"  61,20 € ",8,2
+Cliente 753,Voz IP,Masculino,30/6/1971,Andalucía,feb-20,"  96,72 € ",10,3
+Cliente 754,Móvil + Fijo,Masculino,27/12/1951,Castilla La Mancha,feb-20,"  53,55 € ",6,5
+Cliente 755,Móvil,Masculino,3/12/1957,Asturias,feb-20,"  40,80 € ",10,2
+Cliente 756,Voz IP,Masculino,27/10/1950,Barcelona,feb-20,"  8,08 € ",6,4
+Cliente 757,Móvil,Femenino,31/5/1962,Galicia,feb-20,"  46,80 € ",7,9
+Cliente 758,Voz IP,Femenino,30/7/1962,Andalucía,feb-20,"  37,44 € ",8,4
+Cliente 759,ADSL,Femenino,2/7/1961,Barcelona,feb-20,"  60,00 € ",2,6
+Cliente 76,ADSL,Femenino,18/4/1960,Barcelona,feb-20,"  40,00 € ",1,7
+Cliente 760,Voz IP,Masculino,19/9/1983,Castilla y León,feb-20,"  48,30 € ",10,1
+Cliente 761,Móvil + Fijo,Masculino,13/4/1966,Barcelona,feb-20,"  59,85 € ",6,8
+Cliente 762,ADSL,Femenino,19/11/1982,Santander,feb-20,"  47,00 € ",4,2
+Cliente 763,Móvil,Masculino,31/5/1975,Andalucía,feb-20,"  54,54 € ",8,1
+Cliente 764,Fibra,Femenino,20/4/1972,Castilla y León,feb-20,"  76,00 € ",2,2
+Cliente 765,Móvil,Masculino,13/5/1962,Madrid,feb-20,"  37,00 € ",1,2
+Cliente 766,Móvil,Masculino,19/5/1969,Bilbao,feb-20,"  24,15 € ",9,6
+Cliente 767,Fibra,Femenino,30/12/1981,Madrid,feb-20,"  93,45 € ",10,2
+Cliente 768,Móvil,Femenino,11/11/1992,Castilla y León,feb-20,"  54,00 € ",4,6
+Cliente 769,Móvil,Masculino,2/9/1954,Santander,feb-20,"  45,15 € ",10,5
+Cliente 77,ADSL,Femenino,19/3/1952,Baleares,feb-20,"  61,00 € ",4,3
+Cliente 770,Móvil,Masculino,29/1/1985,Barcelona,feb-20,"  26,00 € ",1,2
+Cliente 771,Móvil,Femenino,27/4/1953,Asturias,feb-20,"  58,00 € ",1,9
+Cliente 772,Móvil,Femenino,10/3/1979,Barcelona,feb-20,"  50,47 € ",7,6
+Cliente 773,Móvil + Fijo,Femenino,3/8/1978,Baleares,feb-20,"  58,71 € ",9,4
+Cliente 774,Móvil,Masculino,30/9/1976,Castilla y León,feb-20,"  26,00 € ",4,6
+Cliente 775,Móvil + Fijo,Femenino,8/3/1984,Madrid,feb-20,"  59,85 € ",6,9
+Cliente 776,ADSL,Femenino,21/12/1983,Galicia,feb-20,"  53,55 € ",9,5
+Cliente 777,ADSL,Femenino,12/12/1990,Castilla y León,feb-20,"  57,00 € ",1,4
+Cliente 778,Móvil + Fijo,Femenino,5/1/1992,Castilla La Mancha,feb-20,"  60,77 € ",7,2
+Cliente 779,Móvil,Masculino,28/3/1979,Castilla y León,feb-20,"  40,00 € ",3,3
+Cliente 78,Fibra,Femenino,13/3/1957,Barcelona,feb-20,"  83,00 € ",4,1
+Cliente 780,Fibra,Femenino,1/6/1993,Madrid,feb-20,"  84,24 € ",8,2
+Cliente 781,Móvil,Masculino,9/10/1971,Madrid,feb-20,"  30,00 € ",2,8
+Cliente 782,Móvil,Masculino,22/11/1951,Barcelona,feb-20,"  21,42 € ",7,3
+Cliente 783,Móvil,Masculino,6/3/1963,Castilla La Mancha,feb-20,"  45,45 € ",8,9
+Cliente 784,ADSL,Femenino,8/12/1964,Barcelona,feb-20,"  46,92 € ",9,3
+Cliente 785,Móvil,Femenino,10/8/1953,Santander,feb-20,"  56,00 € ",1,5
+Cliente 786,Fibra,Masculino,31/3/1954,Castilla y León,feb-20,"  80,00 € ",1,7
+Cliente 787,Móvil,Masculino,28/7/1960,Santander,feb-20,"  27,00 € ",2,4
+Cliente 788,Móvil,Masculino,20/6/1950,Barcelona,feb-20,"  26,00 € ",7,4
+Cliente 789,ADSL,Masculino,19/5/1984,Barcelona,feb-20,"  68,00 € ",3,3
+Cliente 79,Móvil + Fijo,Masculino,25/4/1989,Baleares,feb-20,"  55,08 € ",10,3
+Cliente 790,Móvil,Masculino,27/2/1982,Madrid,feb-20,"  42,00 € ",0,1
+Cliente 791,Móvil,Masculino,9/2/1992,Madrid,feb-20,"  56,16 € ",7,1
+Cliente 792,Móvil + Fijo,Femenino,12/5/1954,Castilla La Mancha,feb-20,"  58,80 € ",9,4
+Cliente 793,Móvil + Fijo,Masculino,4/9/1959,Barcelona,feb-20,"  54,54 € ",6,1
+Cliente 794,Móvil + Fijo,Masculino,11/4/1969,Galicia,feb-20,"  58,00 € ",3,3
+Cliente 795,Móvil,Femenino,22/7/1955,Castilla y León,feb-20,"  58,00 € ",0,2
+Cliente 796,Móvil,Masculino,12/1/1961,Castilla y León,feb-20,"  50,00 € ",0,7
+Cliente 797,ADSL,Masculino,1/6/1980,Madrid,feb-20,"  58,14 € ",6,3
+Cliente 798,ADSL,Femenino,10/6/1966,Santander,feb-20,"  53,04 € ",6,4
+Cliente 799,Móvil + Fijo,Femenino,7/3/1970,Andalucía,feb-20,"  56,56 € ",7,2
+Cliente 8,Móvil,Masculino,28/12/1965,Castilla y León,feb-20,"  24,00 € ",4,9
+Cliente 80,Móvil,Masculino,2/7/1993,Bilbao,feb-20,"  47,84 € ",8,7
+Cliente 800,Móvil + Fijo,Masculino,11/2/1958,Castilla y León,feb-20,"  53,00 € ",3,2
+Cliente 801,Móvil,Masculino,24/1/1968,Barcelona,feb-20,"  29,58 € ",5,7
+Cliente 802,ADSL,Masculino,31/12/1955,Madrid,feb-20,"  66,56 € ",5,6
+Cliente 803,Móvil + Fijo,Masculino,17/11/1966,Galicia,feb-20,"  60,90 € ",8,6
+Cliente 804,Fibra,Femenino,15/8/1964,Valencia,feb-20,"  93,00 € ",4,3
+Cliente 805,Móvil + Fijo,Masculino,14/10/1958,Santander,feb-20,"  54,60 € ",5,3
+Cliente 806,Móvil,Femenino,20/8/1965,Santander,feb-20,"  25,00 € ",3,3
+Cliente 807,Voz IP,Masculino,1/8/1981,Bilbao,feb-20,"  47,00 € ",0,2
+Cliente 808,Móvil + Fijo,Masculino,19/11/1959,Galicia,feb-20,"  61,95 € ",10,5
+Cliente 809,Móvil + Fijo,Femenino,2/4/1960,Castilla y León,feb-20,"  58,71 € ",6,7
+Cliente 81,Móvil + Fijo,Femenino,12/8/1963,Madrid,feb-20,"  57,75 € ",5,7
+Cliente 810,Voz IP,Femenino,14/10/1979,Bilbao,feb-20,"  42,00 € ",10,3
+Cliente 811,Móvil,Masculino,1/2/1973,Andalucía,feb-20,"  26,78 € ",9,2
+Cliente 812,Voz IP,Femenino,9/4/1957,Castilla La Mancha,feb-20,"  43,00 € ",3,3
+Cliente 813,Móvil,Femenino,16/7/1963,Castilla y León,feb-20,"  31,31 € ",9,5
+Cliente 814,ADSL,Masculino,31/12/1966,Castilla La Mancha,feb-20,"  41,20 € ",10,9
+Cliente 815,Móvil,Masculino,7/1/1952,Bilbao,feb-20,"  30,60 € ",5,1
+Cliente 816,Móvil,Femenino,5/9/1969,Asturias,feb-20,"  57,20 € ",9,9
+Cliente 817,Móvil,Femenino,29/6/1991,Baleares,feb-20,"  20,40 € ",8,4
+Cliente 818,Móvil,Femenino,7/11/1962,Madrid,feb-20,"  31,00 € ",3,8
+Cliente 819,Móvil,Masculino,20/3/1975,Madrid,feb-20,"  48,41 € ",6,4
+Cliente 82,Móvil,Femenino,18/3/1951,Andalucía,feb-20,"  33,00 € ",2,1
+Cliente 820,ADSL,Masculino,26/7/1962,Galicia,feb-20,"  48,48 € ",10,9
+Cliente 821,Móvil + Fijo,Masculino,14/5/1994,Andalucía,feb-20,"  50,00 € ",3,3
+Cliente 822,ADSL,Femenino,2/8/1965,Madrid,feb-20,"  53,04 € ",9,3
+Cliente 823,ADSL,Femenino,9/2/1978,Andalucía,feb-20,"  48,00 € ",2,5
+Cliente 824,ADSL,Femenino,6/1/1977,Asturias,feb-20,"  61,00 € ",1,8
+Cliente 825,ADSL,Femenino,4/10/1964,Andalucía,feb-20,"  62,00 € ",1,6
+Cliente 826,Móvil,Masculino,19/4/1965,Valencia,feb-20,"  30,45 € ",5,9
+Cliente 827,Móvil,Femenino,19/1/1962,Andalucía,feb-20,"  44,10 € ",6,9
+Cliente 828,ADSL,Femenino,16/7/1969,Bilbao,feb-20,"  58,71 € ",10,2
+Cliente 829,Móvil + Fijo,Femenino,18/11/1976,Barcelona,feb-20,"  60,00 € ",4,3
+Cliente 83,Móvil + Fijo,Masculino,8/11/1956,Castilla y León,feb-20,"  58,80 € ",7,7
+Cliente 830,Fibra,Masculino,13/6/1994,Castilla La Mancha,feb-20,"  76,76 € ",9,5
+Cliente 831,Móvil,Femenino,31/10/1972,Barcelona,feb-20,"  30,30 € ",9,1
+Cliente 832,ADSL,Femenino,30/4/1958,Asturias,feb-20,"  57,20 € ",8,3
+Cliente 833,Móvil,Femenino,15/3/1991,Galicia,feb-20,"  41,00 € ",3,3
+Cliente 834,ADSL,Masculino,7/7/1978,Castilla y León,feb-20,"  42,00 € ",3,6
+Cliente 835,Móvil,Masculino,4/11/1988,Bilbao,feb-20,"  52,52 € ",9,7
+Cliente 836,Móvil,Masculino,6/6/1957,Baleares,feb-20,"  30,00 € ",2,1
+Cliente 837,Voz IP,Masculino,19/8/1986,Castilla y León,feb-20,"  45,45 € ",6,9
+Cliente 838,Voz IP,Femenino,11/10/1958,Madrid,feb-20,"  17,85 € ",9,2
+Cliente 839,Móvil + Fijo,Femenino,11/1/1992,Valencia,feb-20,"  52,50 € ",8,9
+Cliente 84,Móvil,Femenino,17/12/1958,Castilla La Mancha,feb-20,"  33,66 € ",6,5
+Cliente 840,Móvil,Masculino,29/11/1958,Valencia,feb-20,"  39,00 € ",2,5
+Cliente 841,ADSL,Femenino,13/1/1968,Madrid,feb-20,"  56,00 € ",2,1
+Cliente 842,Fibra,Masculino,23/2/1967,Madrid,feb-20,"  86,00 € ",1,1
+Cliente 843,Móvil,Femenino,27/8/1983,Galicia,feb-20,"  49,92 € ",10,1
+Cliente 844,ADSL,Masculino,11/8/1951,Bilbao,feb-20,"  45,90 € ",9,7
+Cliente 845,ADSL,Masculino,23/12/1988,Bilbao,feb-20,"  44,88 € ",10,7
+Cliente 846,ADSL,Masculino,17/3/1991,Andalucía,feb-20,"  49,98 € ",7,4
+Cliente 847,Móvil + Fijo,Femenino,19/3/1991,Madrid,feb-20,"  57,00 € ",2,7
+Cliente 848,Voz IP,Femenino,7/4/1979,Santander,feb-20,"  99,99 € ",8,8
+Cliente 849,ADSL,Femenino,10/4/1987,Baleares,feb-20,"  45,00 € ",1,6
+Cliente 85,Móvil,Femenino,15/11/1989,Castilla La Mancha,feb-20,"  36,00 € ",0,9
+Cliente 850,Móvil,Femenino,24/12/1978,Bilbao,feb-20,"  32,00 € ",3,1
+Cliente 851,Móvil,Masculino,19/5/1989,Asturias,feb-20,"  32,00 € ",3,4
+Cliente 852,Fibra,Femenino,12/2/1950,Andalucía,feb-20,"  92,00 € ",3,6
+Cliente 853,Móvil,Femenino,4/9/1994,Baleares,feb-20,"  26,00 € ",5,1
+Cliente 854,Móvil + Fijo,Femenino,18/12/1978,Barcelona,feb-20,"  59,00 € ",0,9
+Cliente 855,ADSL,Masculino,3/5/1960,Galicia,feb-20,"  46,46 € ",10,2
+Cliente 856,Móvil,Masculino,1/6/1961,Bilbao,feb-20,"  28,56 € ",5,1
+Cliente 857,Móvil,Femenino,1/11/1961,Bilbao,feb-20,"  40,40 € ",8,4
+Cliente 858,ADSL,Femenino,5/10/1993,Andalucía,feb-20,"  53,00 € ",4,6
+Cliente 859,Móvil,Masculino,25/4/1965,Madrid,feb-20,"  24,24 € ",6,6
+Cliente 86,Móvil,Masculino,28/6/1994,Valencia,feb-20,"  38,38 € ",6,4
+Cliente 860,Móvil,Femenino,18/10/1988,Baleares,feb-20,"  54,08 € ",9,6
+Cliente 861,ADSL,Masculino,21/4/1972,Santander,feb-20,"  41,00 € ",2,9
+Cliente 862,Móvil + Fijo,Femenino,21/5/1992,Valencia,feb-20,"  59,00 € ",4,3
+Cliente 863,Móvil,Femenino,21/7/1956,Santander,feb-20,"  28,00 € ",4,1
+Cliente 864,Móvil,Femenino,23/7/1972,Madrid,feb-20,"  54,00 € ",0,6
+Cliente 865,Móvil + Fijo,Femenino,6/8/1962,Bilbao,feb-20,"  51,00 € ",2,6
+Cliente 866,Móvil,Femenino,29/6/1972,Barcelona,feb-20,"  60,32 € ",8,1
+Cliente 867,ADSL,Masculino,6/11/1965,Madrid,feb-20,"  44,00 € ",2,9
+Cliente 868,Móvil + Fijo,Masculino,3/1/1968,Asturias,feb-20,"  60,60 € ",9,5
+Cliente 869,Voz IP,Masculino,5/6/1966,Barcelona,feb-20,"  79,80 € ",10,7
+Cliente 87,Móvil + Fijo,Masculino,20/8/1990,Madrid,feb-20,"  57,00 € ",4,5
+Cliente 870,Móvil,Masculino,21/12/1956,Barcelona,feb-20,"  57,00 € ",3,3
+Cliente 871,Móvil,Masculino,12/9/1981,Castilla La Mancha,feb-20,"  61,36 € ",9,4
+Cliente 872,Voz IP,Femenino,31/8/1973,Valencia,feb-20,"  11,00 € ",1,7
+Cliente 873,Móvil + Fijo,Masculino,8/4/1962,Madrid,feb-20,"  52,00 € ",0,3
+Cliente 874,Voz IP,Femenino,16/6/1977,Andalucía,feb-20,"  27,54 € ",8,9
+Cliente 875,ADSL,Masculino,6/4/1966,Valencia,feb-20,"  62,62 € ",5,4
+Cliente 876,ADSL,Masculino,2/7/1954,Andalucía,feb-20,"  60,32 € ",6,1
+Cliente 877,Móvil + Fijo,Femenino,1/5/1994,Santander,feb-20,"  52,00 € ",5,2
+Cliente 878,Fibra,Femenino,15/10/1981,Castilla y León,feb-20,"  94,00 € ",1,5
+Cliente 879,Móvil + Fijo,Femenino,26/1/1959,Baleares,feb-20,"  53,53 € ",7,5
+Cliente 88,Móvil,Femenino,24/7/1965,Valencia,feb-20,"  52,53 € ",6,9
+Cliente 880,Móvil + Fijo,Masculino,27/12/1991,Andalucía,feb-20,"  51,00 € ",2,1
+Cliente 881,Móvil,Masculino,23/2/1992,Galicia,feb-20,"  39,00 € ",0,8
+Cliente 882,Móvil + Fijo,Femenino,26/8/1982,Andalucía,feb-20,"  53,00 € ",0,4
+Cliente 883,ADSL,Masculino,25/5/1987,Madrid,feb-20,"  45,45 € ",9,2
+Cliente 884,Móvil + Fijo,Masculino,2/12/1953,Madrid,feb-20,"  52,00 € ",0,3
+Cliente 885,ADSL,Femenino,1/2/1992,Madrid,feb-20,"  50,00 € ",2,9
+Cliente 886,Móvil + Fijo,Masculino,18/1/1959,Valencia,feb-20,"  60,32 € ",8,3
+Cliente 887,Voz IP,Femenino,2/6/1981,Madrid,feb-20,"  78,75 € ",10,1
+Cliente 888,Móvil + Fijo,Masculino,29/9/1954,Baleares,feb-20,"  60,60 € ",9,2
+Cliente 889,ADSL,Femenino,3/1/1983,Barcelona,feb-20,"  53,55 € ",6,5
+Cliente 89,Móvil + Fijo,Femenino,1/9/1991,Barcelona,feb-20,"  54,08 € ",6,8
+Cliente 890,Móvil,Masculino,7/7/1963,Galicia,feb-20,"  29,00 € ",1,3
+Cliente 891,ADSL,Femenino,30/5/1982,Barcelona,feb-20,"  40,80 € ",8,9
+Cliente 892,Móvil,Masculino,13/6/1990,Galicia,feb-20,"  53,04 € ",10,2
+Cliente 893,Móvil,Femenino,9/8/1967,Baleares,feb-20,"  36,00 € ",4,2
+Cliente 894,Móvil + Fijo,Masculino,21/8/1981,Castilla y León,feb-20,"  55,65 € ",8,4
+Cliente 895,Voz IP,Femenino,1/3/1953,Madrid,feb-20,"  64,89 € ",10,6
+Cliente 896,ADSL,Masculino,11/7/1953,Baleares,feb-20,"  55,65 € ",5,3
+Cliente 897,Móvil + Fijo,Masculino,23/7/1990,Galicia,feb-20,"  57,75 € ",10,5
+Cliente 898,Móvil + Fijo,Femenino,27/8/1980,Bilbao,feb-20,"  60,00 € ",2,1
+Cliente 899,ADSL,Masculino,16/7/1953,Bilbao,feb-20,"  43,00 € ",0,9
+Cliente 9,Móvil,Masculino,19/5/1973,Valencia,feb-20,"  23,69 € ",5,3
+Cliente 90,Fibra,Masculino,4/11/1994,Madrid,feb-20,"  99,00 € ",3,5
+Cliente 900,Móvil,Masculino,28/12/1992,Barcelona,feb-20,"  52,00 € ",2,6
+Cliente 901,Móvil + Fijo,Masculino,6/5/1965,Baleares,feb-20,"  54,08 € ",7,6
+Cliente 902,Fibra,Masculino,8/7/1986,Madrid,feb-20,"  87,36 € ",9,3
+Cliente 903,ADSL,Femenino,1/9/1964,Asturias,feb-20,"  50,40 € ",10,4
+Cliente 904,Móvil,Femenino,1/7/1966,Barcelona,feb-20,"  33,00 € ",4,2
+Cliente 905,ADSL,Femenino,11/6/1979,Asturias,feb-20,"  68,00 € ",3,2
+Cliente 906,ADSL,Masculino,24/2/1978,Bilbao,feb-20,"  53,04 € ",7,1
+Cliente 907,Móvil,Masculino,6/9/1953,Valencia,feb-20,"  37,00 € ",0,6
+Cliente 908,Móvil + Fijo,Masculino,15/10/1988,Barcelona,feb-20,"  58,58 € ",5,8
+Cliente 909,Móvil,Femenino,13/8/1986,Barcelona,feb-20,"  61,95 € ",9,6
+Cliente 91,Móvil + Fijo,Masculino,16/10/1979,Castilla y León,feb-20,"  59,00 € ",4,4
+Cliente 910,Móvil,Femenino,10/3/1973,Castilla La Mancha,feb-20,"  49,98 € ",5,7
+Cliente 911,Fibra,Femenino,7/6/1994,Barcelona,feb-20,"  71,00 € ",2,3
+Cliente 912,ADSL,Femenino,3/1/1988,Baleares,feb-20,"  70,00 € ",2,7
+Cliente 913,Móvil + Fijo,Femenino,26/4/1985,Asturias,feb-20,"  56,00 € ",2,1
+Cliente 914,Móvil,Femenino,26/4/1957,Baleares,feb-20,"  57,00 € ",4,8
+Cliente 915,ADSL,Masculino,1/11/1974,Andalucía,feb-20,"  53,00 € ",0,6
+Cliente 916,Móvil + Fijo,Masculino,7/3/1976,Barcelona,feb-20,"  50,50 € ",5,5
+Cliente 917,Móvil,Femenino,7/11/1950,Barcelona,feb-20,"  46,00 € ",2,6
+Cliente 918,Móvil,Femenino,27/5/1960,Barcelona,feb-20,"  34,00 € ",2,7
+Cliente 919,Móvil,Femenino,22/5/1966,Bilbao,feb-20,"  27,00 € ",2,9
+Cliente 92,Móvil,Femenino,28/5/1969,Barcelona,feb-20,"  37,74 € ",10,3
+Cliente 920,Móvil,Masculino,17/7/1960,Asturias,feb-20,"  60,77 € ",5,1
+Cliente 921,ADSL,Masculino,29/10/1962,Asturias,feb-20,"  55,65 € ",10,4
+Cliente 922,Móvil,Masculino,12/4/1978,Santander,feb-20,"  51,00 € ",1,3
+Cliente 923,Voz IP,Masculino,17/5/1983,Andalucía,feb-20,"  46,00 € ",4,6
+Cliente 924,Móvil,Femenino,18/8/1958,Asturias,feb-20,"  51,00 € ",8,1
+Cliente 925,ADSL,Masculino,22/4/1994,Asturias,feb-20,"  63,44 € ",9,8
+Cliente 926,Móvil,Femenino,6/10/1950,Baleares,feb-20,"  52,00 € ",8,2
+Cliente 927,Móvil + Fijo,Femenino,25/1/1977,Valencia,feb-20,"  54,00 € ",1,9
+Cliente 928,Móvil,Masculino,22/11/1975,Madrid,feb-20,"  55,08 € ",7,4
+Cliente 929,Móvil + Fijo,Masculino,28/3/1988,Barcelona,feb-20,"  55,65 € ",6,2
+Cliente 93,Fibra,Femenino,16/10/1978,Madrid,feb-20,"  101,97 € ",5,9
+Cliente 930,Móvil,Masculino,7/2/1984,Bilbao,feb-20,"  31,50 € ",5,2
+Cliente 931,Móvil,Masculino,14/1/1957,Andalucía,feb-20,"  52,50 € ",6,9
+Cliente 932,Fibra,Masculino,7/4/1981,Barcelona,feb-20,"  78,00 € ",4,6
+Cliente 933,Móvil,Masculino,18/3/1986,Andalucía,feb-20,"  29,12 € ",8,4
+Cliente 934,Móvil,Femenino,26/6/1972,Andalucía,feb-20,"  26,00 € ",0,3
+Cliente 935,Móvil,Femenino,20/2/1976,Barcelona,feb-20,"  59,16 € ",7,6
+Cliente 936,Móvil,Masculino,1/9/1971,Madrid,feb-20,"  38,76 € ",5,1
+Cliente 937,Móvil,Femenino,28/2/1977,Valencia,feb-20,"  53,55 € ",7,8
+Cliente 938,Móvil + Fijo,Femenino,5/8/1967,Andalucía,feb-20,"  57,12 € ",5,2
+Cliente 939,Móvil,Femenino,28/2/1964,Andalucía,feb-20,"  48,00 € ",0,4
+Cliente 94,Móvil + Fijo,Masculino,4/2/1955,Andalucía,feb-20,"  59,00 € ",2,5
+Cliente 940,Fibra,Masculino,13/2/1956,Castilla La Mancha,feb-20,"  101,85 € ",7,2
+Cliente 941,Móvil + Fijo,Femenino,25/1/1979,Madrid,feb-20,"  60,60 € ",10,2
+Cliente 942,ADSL,Masculino,5/12/1970,Barcelona,feb-20,"  64,00 € ",2,3
+Cliente 943,Móvil,Femenino,20/11/1984,Madrid,feb-20,"  59,59 € ",9,9
+Cliente 944,Móvil,Femenino,6/12/1964,Madrid,feb-20,"  24,24 € ",8,2
+Cliente 945,ADSL,Femenino,16/11/1956,Castilla La Mancha,feb-20,"  57,00 € ",1,1
+Cliente 946,Móvil,Masculino,19/3/1989,Madrid,feb-20,"  37,00 € ",4,1
+Cliente 947,Móvil,Masculino,11/1/1970,Santander,feb-20,"  58,24 € ",8,9
+Cliente 948,ADSL,Femenino,25/2/1980,Madrid,feb-20,"  63,00 € ",4,5
+Cliente 949,ADSL,Masculino,26/4/1959,Valencia,feb-20,"  49,00 € ",1,7
+Cliente 95,Voz IP,Masculino,20/7/1969,Castilla La Mancha,feb-20,"  72,45 € ",5,9
+Cliente 950,Móvil,Masculino,1/10/1986,Asturias,feb-20,"  46,20 € ",8,5
+Cliente 951,ADSL,Femenino,24/12/1990,Barcelona,feb-20,"  63,00 € ",5,4
+Cliente 952,Móvil,Femenino,19/9/1979,Barcelona,feb-20,"  55,08 € ",6,7
+Cliente 953,Móvil,Femenino,10/12/1952,Galicia,feb-20,"  43,00 € ",4,5
+Cliente 954,ADSL,Femenino,6/8/1950,Castilla La Mancha,feb-20,"  49,00 € ",4,2
+Cliente 955,Móvil + Fijo,Masculino,13/4/1984,Asturias,feb-20,"  54,08 € ",5,2
+Cliente 956,Móvil + Fijo,Masculino,9/2/1965,Valencia,feb-20,"  60,18 € ",8,5
+Cliente 957,Móvil,Masculino,6/1/1983,Valencia,feb-20,"  56,10 € ",10,8
+Cliente 958,Móvil,Masculino,9/6/1992,Asturias,feb-20,"  56,70 € ",9,6
+Cliente 959,Móvil,Femenino,29/6/1989,Madrid,feb-20,"  27,00 € ",4,5
+Cliente 96,ADSL,Femenino,19/7/1992,Barcelona,feb-20,"  41,41 € ",7,2
+Cliente 960,Móvil + Fijo,Femenino,5/9/1965,Valencia,feb-20,"  61,36 € ",9,8
+Cliente 961,ADSL,Masculino,21/2/1978,Galicia,feb-20,"  52,02 € ",9,1
+Cliente 962,Móvil,Femenino,13/12/1966,Madrid,feb-20,"  39,00 € ",3,3
+Cliente 963,ADSL,Femenino,16/1/1960,Asturias,feb-20,"  63,00 € ",2,1
+Cliente 964,Móvil + Fijo,Femenino,4/12/1974,Castilla y León,feb-20,"  53,00 € ",4,3
+Cliente 965,Móvil + Fijo,Femenino,27/7/1986,Galicia,feb-20,"  57,68 € ",9,2
+Cliente 966,Móvil,Masculino,24/9/1973,Asturias,feb-20,"  34,32 € ",8,1
+Cliente 967,Móvil,Masculino,30/11/1973,Madrid,feb-20,"  60,90 € ",5,2
+Cliente 968,ADSL,Femenino,16/6/1952,Barcelona,feb-20,"  42,00 € ",0,4
+Cliente 969,ADSL,Masculino,11/8/1963,Castilla La Mancha,feb-20,"  55,00 € ",2,9
+Cliente 97,ADSL,Femenino,21/9/1975,Baleares,feb-20,"  47,84 € ",10,2
+Cliente 970,ADSL,Femenino,4/12/1988,Barcelona,feb-20,"  46,00 € ",2,9
+Cliente 971,Fibra,Femenino,26/10/1988,Castilla La Mancha,feb-20,"  89,00 € ",2,6
+Cliente 972,Móvil + Fijo,Masculino,6/6/1956,Castilla La Mancha,feb-20,"  60,60 € ",8,6
+Cliente 973,ADSL,Femenino,5/9/1959,Asturias,feb-20,"  55,00 € ",0,7
+Cliente 974,Móvil,Femenino,10/4/1980,Asturias,feb-20,"  22,00 € ",2,5
+Cliente 975,ADSL,Masculino,4/12/1958,Madrid,feb-20,"  53,00 € ",2,8
+Cliente 976,Móvil,Femenino,27/1/1958,Barcelona,feb-20,"  36,72 € ",8,3
+Cliente 977,Móvil + Fijo,Masculino,25/12/1967,Asturias,feb-20,"  51,00 € ",2,9
+Cliente 978,Móvil + Fijo,Masculino,6/11/1975,Madrid,feb-20,"  52,00 € ",4,2
+Cliente 979,ADSL,Masculino,17/11/1965,Castilla La Mancha,feb-20,"  46,46 € ",8,3
+Cliente 98,Móvil,Femenino,1/8/1985,Castilla La Mancha,feb-20,"  45,90 € ",5,8
+Cliente 980,Fibra,Masculino,18/7/1991,Asturias,feb-20,"  76,00 € ",3,1
+Cliente 981,Voz IP,Masculino,10/11/1994,Valencia,feb-20,"  48,00 € ",0,6
+Cliente 982,ADSL,Masculino,3/12/1977,Barcelona,feb-20,"  47,47 € ",6,1
+Cliente 983,Móvil,Femenino,15/2/1973,Madrid,feb-20,"  53,00 € ",0,8
+Cliente 984,Móvil + Fijo,Femenino,4/10/1992,Bilbao,feb-20,"  58,71 € ",5,2
+Cliente 985,Fibra,Masculino,26/3/1970,Madrid,feb-20,"  103,95 € ",10,3
+Cliente 986,Móvil,Femenino,24/10/1961,Madrid,feb-20,"  55,65 € ",7,4
+Cliente 987,Fibra,Masculino,19/7/1982,Castilla y León,feb-20,"  77,25 € ",5,9
+Cliente 988,Móvil,Masculino,27/10/1956,Galicia,feb-20,"  48,00 € ",4,8
+Cliente 989,Móvil,Femenino,8/7/1952,Barcelona,feb-20,"  34,34 € ",5,2
+Cliente 99,Móvil,Femenino,14/11/1986,Castilla La Mancha,feb-20,"  34,00 € ",1,9
+Cliente 990,ADSL,Femenino,26/2/1990,Madrid,feb-20,"  47,47 € ",8,2
+Cliente 991,Móvil,Masculino,28/11/1977,Castilla La Mancha,feb-20,"  51,00 € ",9,3
+Cliente 992,Móvil,Femenino,22/2/1979,Barcelona,feb-20,"  20,00 € ",0,2
+Cliente 993,Móvil + Fijo,Masculino,22/3/1960,Valencia,feb-20,"  54,00 € ",1,2
+Cliente 994,ADSL,Masculino,19/3/1985,Barcelona,feb-20,"  57,12 € ",5,7
+Cliente 995,Móvil + Fijo,Femenino,23/10/1950,Bilbao,feb-20,"  60,18 € ",7,5
+Cliente 996,Móvil,Femenino,16/9/1963,Barcelona,feb-20,"  44,00 € ",2,8
+Cliente 997,Móvil,Femenino,27/8/1976,Baleares,feb-20,"  50,40 € ",5,4
+Cliente 998,Móvil,Masculino,27/11/1964,Barcelona,feb-20,"  50,00 € ",0,8
+Cliente 999,Móvil,Femenino,20/3/1957,Valencia,feb-20,"  37,37 € ",5,7
+Cliente 2000,Móvil,Masculino,19/9/1979,Barcelona,feb-20,"  58,00 € ",8,2
+Cliente 2001,Móvil,Femenino,10/12/1952,Galicia,feb-20,"  47,00 € ",3,3
+Cliente 2002,ADSL,Masculino,6/8/1950,Castilla La Mancha,feb-20,"  46,00 € ",6,4
+Cliente 2003,Móvil + Fijo,Masculino,13/4/1984,Asturias,feb-20,"  35,00 € ",2,4
+Cliente 2004,Móvil + Fijo,Femenino,9/2/1965,Valencia,feb-20,"  52,00 € ",10,1
+Cliente 2005,Móvil,Masculino,6/1/1983,Valencia,feb-20,"  38,00 € ",3,5
+Cliente 2006,Móvil,Femenino,9/6/1992,Asturias,feb-20,"  38,00 € ",9,8
+Cliente 2007,Móvil,Masculino,29/6/1989,Madrid,feb-20,"  50,00 € ",2,8
+Cliente 2008,ADSL,Femenino,19/7/1992,Barcelona,feb-20,"  57,00 € ",1,1
+Cliente 2009,Móvil + Fijo,Masculino,5/9/1965,Valencia,feb-20,"  55,00 € ",1,6
+Cliente 2010,ADSL,Masculino,21/2/1978,Galicia,feb-20,"  38,00 € ",5,1
+Cliente 2011,Móvil,Femenino,13/12/1966,Madrid,feb-20,"  53,00 € ",6,7
+Cliente 2012,ADSL,Masculino,16/1/1960,Asturias,feb-20,"  45,00 € ",10,3
+Cliente 2013,Móvil + Fijo,Femenino,4/12/1974,Castilla y León,feb-20,"  32,00 € ",4,3
+Cliente 2014,Móvil + Fijo,Masculino,27/7/1986,Galicia,feb-20,"  53,00 € ",7,4
+Cliente 2015,Móvil,Masculino,24/9/1973,Asturias,feb-20,"  35,00 € ",9,4
+Cliente 2016,Móvil,Femenino,30/11/1973,Madrid,feb-20,"  45,00 € ",9,6
+Cliente 2017,ADSL,Femenino,16/6/1952,Barcelona,feb-20,"  36,00 € ",8,8
+Cliente 2018,ADSL,Masculino,11/8/1963,Castilla La Mancha,feb-20,"  49,00 € ",3,1
+Cliente 2019,ADSL,Masculino,21/9/1975,Baleares,feb-20,"  47,00 € ",3,6
+Cliente 2020,ADSL,Femenino,4/12/1988,Barcelona,feb-20,"  44,00 € ",9,4
+Cliente 2021,Fibra,Masculino,26/10/1988,Castilla La Mancha,feb-20,"  40,00 € ",2,3
+Cliente 2022,Móvil + Fijo,Femenino,6/6/1956,Castilla La Mancha,feb-20,"  49,00 € ",6,6
+Cliente 2023,ADSL,Femenino,5/9/1959,Asturias,feb-20,"  53,00 € ",9,2
+Cliente 2024,Móvil,Masculino,10/4/1980,Asturias,feb-20,"  41,00 € ",8,1
+Cliente 2025,ADSL,Femenino,4/12/1958,Madrid,feb-20,"  56,00 € ",6,7
+Cliente 2026,Móvil,Masculino,27/1/1958,Barcelona,feb-20,"  37,00 € ",2,3
+Cliente 2027,Móvil + Fijo,Femenino,25/12/1967,Asturias,feb-20,"  53,00 € ",2,9
+Cliente 2028,Móvil + Fijo,Masculino,6/11/1975,Madrid,feb-20,"  43,00 € ",1,8
+Cliente 2029,ADSL,Femenino,17/11/1965,Castilla La Mancha,feb-20,"  50,00 € ",10,4
+Cliente 2030,Móvil,Femenino,1/8/1985,Castilla La Mancha,feb-20,"  52,00 € ",9,4
+Cliente 2031,Fibra,Masculino,18/7/1991,Asturias,feb-20,"  39,00 € ",10,2
+Cliente 2032,Voz IP,Femenino,10/11/1994,Valencia,feb-20,"  56,00 € ",7,3
+Cliente 2033,ADSL,Masculino,3/12/1977,Barcelona,feb-20,"  49,00 € ",2,1
+Cliente 2034,Móvil,Femenino,15/2/1973,Madrid,feb-20,"  56,00 € ",8,4
+Cliente 2035,Móvil + Fijo,Masculino,4/10/1992,Bilbao,feb-20,"  54,00 € ",1,2
+Cliente 2036,Fibra,Masculino,26/3/1970,Madrid,feb-20,"  33,00 € ",0,2
+Cliente 2037,Móvil,Femenino,24/10/1961,Madrid,feb-20,"  38,00 € ",3,7
+Cliente 2038,Fibra,Masculino,19/7/1982,Castilla y León,feb-20,"  58,00 € ",3,8
+Cliente 2039,Móvil,Femenino,27/10/1956,Galicia,feb-20,"  60,00 € ",3,3
+Cliente 2040,Móvil,Masculino,8/7/1952,Barcelona,feb-20,"  39,00 € ",5,1
+Cliente 2041,Móvil,Masculino,14/11/1986,Castilla La Mancha,feb-20,"  47,00 € ",0,1
+Cliente 2042,ADSL,Femenino,26/2/1990,Madrid,feb-20,"  59,00 € ",10,2
+Cliente 2043,Móvil,Masculino,28/11/1977,Castilla La Mancha,feb-20,"  56,00 € ",5,6
+Cliente 2044,Móvil,Femenino,22/2/1979,Barcelona,feb-20,"  33,00 € ",8,2
+Cliente 2045,Móvil + Fijo,Masculino,22/3/1960,Valencia,feb-20,"  48,00 € ",4,6
+Cliente 2046,ADSL,Femenino,19/3/1985,Barcelona,feb-20,"  31,00 € ",6,6
+Cliente 2047,Móvil + Fijo,Masculino,23/10/1950,Bilbao,feb-20,"  33,00 € ",6,2
+Cliente 2048,Móvil,Femenino,16/9/1963,Barcelona,feb-20,"  51,00 € ",9,2
+Cliente 2049,Móvil,Masculino,27/8/1976,Baleares,feb-20,"  44,00 € ",2,5
+Cliente 2050,Móvil,Femenino,17/10/1954,Barcelona,feb-20,"  58,00 € ",4,9
